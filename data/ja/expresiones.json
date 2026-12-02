@@ -1,0 +1,51 @@
+{
+  "lang": "ja",
+  "level": "coloquial",
+  "expressions": [
+    {
+      "id": "ja-yabai",
+      "phrase": "やばい",
+      "reading": "やばい",
+      "romaji": "yabai",
+      "literal": "Peligroso, terrible",
+      "meaning": "¡Increíble! / ¡Qué fuerte! / ¡Uf, no puede ser!",
+      "register": "casual",
+      "useWhen": "Para reaccionar a algo que te impresiona, sea bueno o malo, con amigos o compañeros cercanos",
+      "avoidWith": ["jefe", "profesores", "personas mayores", "clientes"],
+      "example": {
+        "ja": "そのラーメン、やばい！",
+        "es": "¡Ese ramen está increíble!"
+      }
+    },
+    {
+      "id": "ja-meccha",
+      "phrase": "めっちゃ",
+      "reading": "めっちゃ",
+      "romaji": "meccha",
+      "literal": "Forma coloquial de めちゃくちゃ (desordenadamente)",
+      "meaning": "Muy / súper / un montón",
+      "register": "casual",
+      "useWhen": "Para intensificar un adjetivo o verbo en la charla diaria",
+      "avoidWith": ["jefe", "profesores", "personas mayores", "clientes"],
+      "example": {
+        "ja": "今日はめっちゃ眠い。",
+        "es": "Hoy tengo muchísimo sueño."
+      }
+    },
+    {
+      "id": "ja-chotto-matte",
+      "phrase": "ちょっと待って",
+      "reading": "ちょっとまって",
+      "romaji": "chotto matte",
+      "literal": "Espera un poco",
+      "meaning": "¡Espera! / ¡Un momento!",
+      "register": "casual",
+      "useWhen": "Cuando alguien te apura o quieres detener algo que está pasando",
+      "avoidWith": ["jefe", "profesores", "personas mayores", "clientes"],
+      "example": {
+        "ja": "ちょっと待って、今行く！",
+        "es": "¡Espera, ya voy!"
+      }
+    }
+  ]
+}

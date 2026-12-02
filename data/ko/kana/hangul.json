@@ -1,0 +1,238 @@
+{
+  "set": "hangul",
+  "level": "basico",
+  "characters": [
+    {
+      "char": "ㅏ",
+      "romaji": "a",
+      "group": "vowels",
+      "word": "아기",
+      "wordReading": "agi",
+      "meaning": "bebé"
+    },
+    {
+      "char": "ㅑ",
+      "romaji": "ya",
+      "group": "vowels",
+      "word": "야구",
+      "wordReading": "yagu",
+      "meaning": "béisbol"
+    },
+    {
+      "char": "ㅓ",
+      "romaji": "eo",
+      "group": "vowels",
+      "word": "어머니",
+      "wordReading": "eomeoni",
+      "meaning": "madre"
+    },
+    {
+      "char": "ㅕ",
+      "romaji": "yeo",
+      "group": "vowels",
+      "word": "여자",
+      "wordReading": "yeoja",
+      "meaning": "mujer"
+    },
+    {
+      "char": "ㅗ",
+      "romaji": "o",
+      "group": "vowels",
+      "word": "오이",
+      "wordReading": "oi",
+      "meaning": "pepino"
+    },
+    {
+      "char": "ㅛ",
+      "romaji": "yo",
+      "group": "vowels",
+      "word": "요리",
+      "wordReading": "yori",
+      "meaning": "cocina / cocinar"
+    },
+    {
+      "char": "ㅜ",
+      "romaji": "u",
+      "group": "vowels",
+      "word": "우유",
+      "wordReading": "uyu",
+      "meaning": "leche"
+    },
+    {
+      "char": "ㅠ",
+      "romaji": "yu",
+      "group": "vowels",
+      "word": "유리",
+      "wordReading": "yuri",
+      "meaning": "vidrio"
+    },
+    {
+      "char": "ㅡ",
+      "romaji": "eu",
+      "group": "vowels",
+      "word": "음악",
+      "wordReading": "eumak",
+      "meaning": "música"
+    },
+    {
+      "char": "ㅣ",
+      "romaji": "i",
+      "group": "vowels",
+      "word": "이마",
+      "wordReading": "ima",
+      "meaning": "frente"
+    },
+    {
+      "char": "ㄱ",
+      "romaji": "g",
+      "group": "consonants",
+      "word": "가방",
+      "wordReading": "gabang",
+      "meaning": "mochila / bolso"
+    },
+    {
+      "char": "ㄴ",
+      "romaji": "n",
+      "group": "consonants",
+      "word": "나무",
+      "wordReading": "namu",
+      "meaning": "árbol"
+    },
+    {
+      "char": "ㄷ",
+      "romaji": "d",
+      "group": "consonants",
+      "word": "다리",
+      "wordReading": "dari",
+      "meaning": "pierna / puente"
+    },
+    {
+      "char": "ㄹ",
+      "romaji": "r",
+      "group": "consonants",
+      "word": "라면",
+      "wordReading": "ramyeon",
+      "meaning": "fideos instantáneos"
+    },
+    {
+      "char": "ㅁ",
+      "romaji": "m",
+      "group": "consonants",
+      "word": "모자",
+      "wordReading": "moja",
+      "meaning": "sombrero"
+    },
+    {
+      "char": "ㅂ",
+      "romaji": "b",
+      "group": "consonants",
+      "word": "바다",
+      "wordReading": "bada",
+      "meaning": "mar"
+    },
+    {
+      "char": "ㅅ",
+      "romaji": "s",
+      "group": "consonants",
+      "word": "사과",
+      "wordReading": "sagwa",
+      "meaning": "manzana"
+    },
+    {
+      "char": "ㅇ",
+      "romaji": "ng",
+      "group": "consonants",
+      "word": "강",
+      "wordReading": "gang",
+      "meaning": "río"
+    },
+    {
+      "char": "ㅈ",
+      "romaji": "j",
+      "group": "consonants",
+      "word": "지도",
+      "wordReading": "jido",
+      "meaning": "mapa"
+    },
+    {
+      "char": "ㅊ",
+      "romaji": "ch",
+      "group": "consonants",
+      "word": "차",
+      "wordReading": "cha",
+      "meaning": "té / auto"
+    },
+    {
+      "char": "ㅋ",
+      "romaji": "k",
+      "group": "consonants",
+      "word": "커피",
+      "wordReading": "keopi",
+      "meaning": "café"
+    },
+    {
+      "char": "ㅌ",
+      "romaji": "t",
+      "group": "consonants",
+      "word": "토마토",
+      "wordReading": "tomato",
+      "meaning": "tomate"
+    },
+    {
+      "char": "ㅍ",
+      "romaji": "p",
+      "group": "consonants",
+      "word": "포도",
+      "wordReading": "podo",
+      "meaning": "uva"
+    },
+    {
+      "char": "ㅎ",
+      "romaji": "h",
+      "group": "consonants",
+      "word": "하늘",
+      "wordReading": "haneul",
+      "meaning": "cielo"
+    },
+    {
+      "char": "ㄲ",
+      "romaji": "kk",
+      "group": "tense",
+      "word": "꽃",
+      "wordReading": "kkot",
+      "meaning": "flor"
+    },
+    {
+      "char": "ㄸ",
+      "romaji": "tt",
+      "group": "tense",
+      "word": "딸기",
+      "wordReading": "ttalgi",
+      "meaning": "fresa"
+    },
+    {
+      "char": "ㅃ",
+      "romaji": "pp",
+      "group": "tense",
+      "word": "빵",
+      "wordReading": "ppang",
+      "meaning": "pan"
+    },
+    {
+      "char": "ㅆ",
+      "romaji": "ss",
+      "group": "tense",
+      "word": "쌀",
+      "wordReading": "ssal",
+      "meaning": "arroz"
+    },
+    {
+      "char": "ㅉ",
+      "romaji": "jj",
+      "group": "tense",
+      "word": "짜장면",
+      "wordReading": "jjajangmyeon",
+      "meaning": "fideos con salsa negra"
+    }
+  ]
+}

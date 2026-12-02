@@ -1,0 +1,127 @@
+{
+  "id": "particulas-eun-neun",
+  "title": "은/는 e 이에요/예요",
+  "blocks": [
+    {
+      "title": "은/는: marcar el tema",
+      "purpose": "은 y 는 se pegan a una palabra para decir 'en cuanto a esto...'. Marcan de qué o de quién hablas. La forma depende de la última letra: 는 después de vocal y 은 después de consonante final.",
+      "pattern": "Tema + 은/는 + comentario",
+      "uses": [
+        "Presentarte: 저는 학생이에요. ('yo soy estudiante')",
+        "Hablar de alguien o algo que ya se conoce en la conversación: 민수 씨는 선생님이에요.",
+        "Contrastar: 저는 커피를 좋아해요. (en cuanto a mí, me gusta el café)"
+      ],
+      "avoid": [
+        "No uses 은 después de una vocal ni 는 después de una consonante final: 저은 y 선생님는 son incorrectos."
+      ],
+      "mistakes": [
+        "Pensar que 은/는 es el sujeto gramatical. Marca el tema; para el sujeto existe otra partícula (이/가).",
+        "Olvidar el cambio de forma según la última letra."
+      ],
+      "compareEs": "El español no tiene una partícula para el tema. Se parece a 'en cuanto a mí...' o 'lo mío es...': la frase empieza diciendo de qué se va a hablar.",
+      "tip": "Mira la última letra: si termina en vocal usa 는; si termina en consonante usa 은.",
+      "examples": [
+        {
+          "t": "저는 학생이에요.",
+          "romaji": "jeoneun haksaengieyo.",
+          "es": "Yo soy estudiante."
+        },
+        {
+          "t": "선생님은 한국 사람이에요.",
+          "romaji": "seonsaengnimeun hanguk saramieyo.",
+          "es": "El profesor es coreano."
+        },
+        {
+          "t": "저은 학생이에요.",
+          "romaji": "jeoeun haksaengieyo.",
+          "es": "(incorrecto)",
+          "correct": false,
+          "note": "저 termina en vocal: se usa 는, no 은."
+        }
+      ],
+      "check": [
+        {
+          "type": "choice",
+          "question": "Completa: 선생님__ 한국 사람이에요. (선생님 termina en consonante)",
+          "options": [
+            "은",
+            "는",
+            "를"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué hace 은/는?",
+          "options": [
+            "Marca el tema",
+            "Marca el objeto",
+            "Cierra la frase como 'soy'"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "이에요 / 예요: decir 'soy', 'eres', 'es'",
+      "purpose": "Estas terminaciones cierran una frase de forma educada y sirven para decir qué o quién es algo. No cambian según la persona. 이에요 va después de consonante final y 예요 después de vocal.",
+      "pattern": "A + 은/는 + B + 이에요/예요",
+      "uses": [
+        "Decir quién eres: 저는 학생이에요.",
+        "Decir un nombre: 저는 민수예요.",
+        "Preguntar con entonación ascendente: 학생이에요?"
+      ],
+      "avoid": [
+        "No mezcles las dos formas: 학생예요 y 민수이에요 son incorrectos.",
+        "En situaciones muy formales se usa 입니다 (학생입니다)."
+      ],
+      "mistakes": [
+        "Pensar que cambia con el sujeto. 이에요/예요 es igual para yo, tú y ellos.",
+        "Usar 이에요 después de una vocal."
+      ],
+      "compareEs": "En español 'ser' cambia según la persona: soy, eres, es. En coreano la terminación es la misma para todos y el contexto indica quién es.",
+      "tip": "Consonante final → 이에요; vocal final → 예요.",
+      "examples": [
+        {
+          "t": "저는 학생이에요.",
+          "romaji": "jeoneun haksaengieyo.",
+          "es": "Yo soy estudiante."
+        },
+        {
+          "t": "저는 카를라예요.",
+          "romaji": "jeoneun kareullayeyo.",
+          "es": "Yo soy Karla."
+        },
+        {
+          "t": "저는 카를라이에요.",
+          "romaji": "jeoneun kareullaieyo.",
+          "es": "(incorrecto)",
+          "correct": false,
+          "note": "카를라 termina en vocal: se usa 예요."
+        }
+      ],
+      "check": [
+        {
+          "type": "choice",
+          "question": "Completa: 사람__ (사람 termina en consonante)",
+          "options": [
+            "이에요",
+            "예요",
+            "는"
+          ],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "question": "Completa: 민수__ (민수 termina en vocal)",
+          "options": [
+            "예요",
+            "이에요",
+            "은"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}

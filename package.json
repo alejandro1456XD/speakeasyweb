@@ -1,0 +1,16 @@
+{
+  "name": "speakeasy-web-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Suite de automatización y pruebas de caja negra para Speakeasy Web",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report",
+    "serve": "node tests/static-server.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
+  }
+}

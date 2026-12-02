@@ -1,0 +1,125 @@
+{
+  "id": "verbos-masu",
+  "title": "Forma ます",
+
+  "blocks": [
+    {
+      "title": "ます: la forma cortés del verbo",
+      "purpose": "ます es el final cortés de los verbos y sirve para el presente y el futuro a la vez. Con ella puedes hablar con casi cualquier persona sin equivocarte de nivel.",
+      "pattern": "(lugar に) / (objeto を) + verbo-ます",
+      "uses": [
+        "Costumbres y rutinas: まいにち べんきょうします。",
+        "Planes y futuro: あした かいものに いきます。",
+        "Acciones con objeto: みずを のみます。"
+      ],
+      "avoid": [
+        "No la agregues a です: たべますです es incorrecto.",
+        "Con amigos cercanos se usa la forma corta, que veremos más adelante; ます es la forma segura para empezar."
+      ],
+      "mistakes": [
+        "Poner el verbo en medio de la frase. En japonés el verbo va siempre al final.",
+        "Repetir 'yo' en cada frase: わたしは casi siempre se omite si se entiende.",
+        "Buscar un tiempo futuro aparte. El futuro se entiende por palabras como あした (mañana)."
+      ],
+      "compareEs": "En español el verbo cambia según la persona (como, comes, come). En japonés el verbo ます no cambia: たべます sirve para yo, tú, él y nosotros. Y el verbo siempre va al final, no después del sujeto.",
+      "tip": "Verbo siempre al final y siempre con ます. Quién lo hace sale del contexto.",
+      "examples": [
+        { "ja": "まいにち べんきょうします。", "romaji": "mainichi benkyou shimasu.", "es": "Estudio todos los días." },
+        { "ja": "あした がっこうに いきます。", "romaji": "ashita gakkou ni ikimasu.", "es": "Mañana voy a la escuela." },
+        { "ja": "いきます がっこうに。", "romaji": "ikimasu gakkou ni.", "es": "(incorrecto)", "correct": false, "note": "El verbo va al final: がっこうに いきます。" }
+      ],
+      "check": [
+        {
+          "type": "choice",
+          "question": "¿Dónde va el verbo en una frase japonesa?",
+          "options": ["Después del sujeto", "Al final", "Al principio"],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "question": "¿Cuál significa 'Como pescado'?",
+          "options": ["さかなを たべます。", "さかなを たべません。", "さかなが のみます。"],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "ません: negar y también invitar",
+      "purpose": "Para negar un verbo se cambia ます por ません. Con か al final, ませんか se convierte en una invitación amable.",
+      "pattern": "verbo-ません   /   verbo-ませんか",
+      "uses": [
+        "Negar una acción: きょうは いきません。",
+        "Negar un objeto: さかなは たべません (con は se contrasta lo que no haces).",
+        "Invitar: いっしょに いきませんか。 (¿vamos juntos?)"
+      ],
+      "avoid": [
+        "No agregues ない ni です después: いきますない es incorrecto en forma cortés.",
+        "No uses ませんか cuando de verdad quieres información: para eso basta ますか."
+      ],
+      "mistakes": [
+        "Cambiar solo una parte: la negación reemplaza todo ます por ません.",
+        "Entender いきませんか como 'no voy?'. Es una invitación: '¿vamos?'."
+      ],
+      "compareEs": "En español la negación va antes del verbo ('no como'). En japonés se queda dentro del mismo verbo: たべません, sin palabra extra.",
+      "tip": "ます → ません para negar. Y ませんか = '¿por qué no hacemos esto?'.",
+      "examples": [
+        { "ja": "きょうは いきません。", "romaji": "kyou wa ikimasen.", "es": "Hoy no voy." },
+        { "ja": "いっしょに いきませんか。", "romaji": "issho ni ikimasen ka.", "es": "¿Vamos juntos?" },
+        { "ja": "いきますない。", "romaji": "ikimasu nai.", "es": "(incorrecto)", "correct": false, "note": "La negación cortés es ません: いきません。" }
+      ],
+      "check": [
+        {
+          "type": "choice",
+          "question": "¿Cómo se niega のみます?",
+          "options": ["のみますない", "のみません", "のみますか"],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué significa いきませんか?",
+          "options": ["No voy", "¿Adónde vas?", "¿Vamos? (invitación)"],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "title": "ました y ませんでした: el pasado",
+      "purpose": "Para hablar de algo que ya pasó se cambia ます por ました, y ません por ませんでした.",
+      "pattern": "verbo-ました   /   verbo-ませんでした",
+      "uses": [
+        "Contar lo que hiciste: きのう べんきょうしました。",
+        "Decir lo que no hiciste: きのうは いきませんでした。",
+        "Preguntar por el pasado: なにを たべましたか。"
+      ],
+      "avoid": [
+        "No uses です después: たべますでした es incorrecto.",
+        "No mezcles ません con ました: ませんました no existe."
+      ],
+      "mistakes": [
+        "Confundir ませんでした con ません: el primero es pasado, el segundo presente o futuro.",
+        "Pensar que el pasado cambia la partícula: las partículas son las mismas."
+      ],
+      "compareEs": "El español tiene muchas formas de pasado (comí, comía, he comido). En japonés cortés basta con una: たべました, y el contexto aclara el matiz.",
+      "tip": "Presente ます / ません → pasado ました / ませんでした.",
+      "examples": [
+        { "ja": "きのう べんきょうしました。", "romaji": "kinou benkyou shimashita.", "es": "Ayer estudié." },
+        { "ja": "きのうは いきませんでした。", "romaji": "kinou wa ikimasen deshita.", "es": "Ayer no fui." },
+        { "ja": "たべますでした。", "romaji": "tabemasu deshita.", "es": "(incorrecto)", "correct": false, "note": "El pasado de たべます es たべました。" }
+      ],
+      "check": [
+        {
+          "type": "choice",
+          "question": "¿Cómo se dice 'Comí'?",
+          "options": ["たべます", "たべました", "たべません"],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "question": "¿Cuál es el pasado negativo de いきます?",
+          "options": ["いきませんでした", "いきません", "いきますでした"],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "topics": [
+    {
+      "id": "particulas-eun-neun",
+      "category": "Partículas",
+      "title": "은/는 e 이에요/예요",
+      "subtitle": "Tema y 'ser': cuándo usar cada forma",
+      "file": "particulas-eun-neun.json"
+    },
+    {
+      "id": "particulas-i-ga",
+      "category": "Partículas",
+      "title": "이/가",
+      "subtitle": "El sujeto de la frase",
+      "soon": true
+    }
+  ]
+}

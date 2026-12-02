@@ -1,0 +1,34 @@
+{
+  "groups": [
+    {
+      "title": "Personas y escuela",
+      "kanji": [
+        { "char": "私", "meaning": "yo / privado", "onyomi": "シ", "kunyomi": "わたし", "word": "私", "wordReading": "わたし", "wordMeaning": "yo" },
+        { "char": "人", "meaning": "persona", "onyomi": "ジン・ニン", "kunyomi": "ひと", "word": "日本人", "wordReading": "にほんじん", "wordMeaning": "japonés / japonesa" },
+        { "char": "男", "meaning": "hombre", "onyomi": "ダン・ナン", "kunyomi": "おとこ", "word": "男の人", "wordReading": "おとこのひと", "wordMeaning": "hombre" },
+        { "char": "女", "meaning": "mujer", "onyomi": "ジョ・ニョ", "kunyomi": "おんな", "word": "女の人", "wordReading": "おんなのひと", "wordMeaning": "mujer" },
+        { "char": "子", "meaning": "niño / hijo", "onyomi": "シ・ス", "kunyomi": "こ", "word": "子ども", "wordReading": "こども", "wordMeaning": "niño" },
+        { "char": "先", "meaning": "antes / adelante", "onyomi": "セン", "kunyomi": "さき", "word": "先生", "wordReading": "せんせい", "wordMeaning": "profesor/a" },
+        { "char": "生", "meaning": "vida / nacer", "onyomi": "セイ・ショウ", "kunyomi": "い(きる)・う(まれる)", "word": "学生", "wordReading": "がくせい", "wordMeaning": "estudiante" },
+        { "char": "学", "meaning": "estudiar", "onyomi": "ガク", "kunyomi": "まな(ぶ)", "word": "学校", "wordReading": "がっこう", "wordMeaning": "escuela" },
+        { "char": "校", "meaning": "escuela", "onyomi": "コウ", "kunyomi": "—", "word": "学校", "wordReading": "がっこう", "wordMeaning": "escuela" },
+        { "char": "本", "meaning": "libro / origen", "onyomi": "ホン", "kunyomi": "もと", "word": "日本", "wordReading": "にほん", "wordMeaning": "Japón" },
+        { "char": "友", "meaning": "amigo", "onyomi": "ユウ", "kunyomi": "とも", "word": "友だち", "wordReading": "ともだち", "wordMeaning": "amigo/a" },
+        { "char": "語", "meaning": "idioma", "onyomi": "ゴ", "kunyomi": "かた(る)", "word": "日本語", "wordReading": "にほんご", "wordMeaning": "idioma japonés" }
+      ]
+    },
+    {
+      "title": "Tamaño, lugar y naturaleza",
+      "kanji": [
+        { "char": "大", "meaning": "grande", "onyomi": "ダイ・タイ", "kunyomi": "おお(きい)", "word": "大きい", "wordReading": "おおきい", "wordMeaning": "grande" },
+        { "char": "小", "meaning": "pequeño", "onyomi": "ショウ", "kunyomi": "ちい(さい)", "word": "小さい", "wordReading": "ちいさい", "wordMeaning": "pequeño" },
+        { "char": "中", "meaning": "dentro / medio", "onyomi": "チュウ・ジュウ", "kunyomi": "なか", "word": "中", "wordReading": "なか", "wordMeaning": "dentro" },
+        { "char": "上", "meaning": "arriba", "onyomi": "ジョウ", "kunyomi": "うえ・あ(がる)", "word": "上", "wordReading": "うえ", "wordMeaning": "arriba" },
+        { "char": "下", "meaning": "abajo", "onyomi": "カ・ゲ", "kunyomi": "した・さ(がる)", "word": "下", "wordReading": "した", "wordMeaning": "abajo" },
+        { "char": "山", "meaning": "montaña", "onyomi": "サン", "kunyomi": "やま", "word": "山", "wordReading": "やま", "wordMeaning": "montaña" },
+        { "char": "川", "meaning": "río", "onyomi": "セン", "kunyomi": "かわ", "word": "川", "wordReading": "かわ", "wordMeaning": "río" },
+        { "char": "田", "meaning": "campo de arroz", "onyomi": "デン", "kunyomi": "た", "word": "田中", "wordReading": "たなか", "wordMeaning": "Tanaka (apellido)" }
+      ]
+    }
+  ]
+}

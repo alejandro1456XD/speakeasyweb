@@ -1,0 +1,350 @@
+{
+ "lessonId": "zh-lesson-02",
+ "title": "Presentarte: quién eres",
+ "requiresUnit": "zh_basic",
+ "grammar": [
+  {
+   "title": "我是…: ser",
+   "explanation": "是 (shì) equivale a 'ser'. No cambia con la persona: 我是, 你是, 他是. Para negar se pone 不 delante: 不是 (se pronuncia bú shì).",
+   "examples": [
+    {
+     "t": "我是学生。",
+     "romaji": "wǒ shì xuésheng.",
+     "es": "Soy estudiante."
+    },
+    {
+     "t": "我不是老师。",
+     "romaji": "wǒ bú shì lǎoshī.",
+     "es": "No soy profesor."
+    },
+    {
+     "t": "你是学生吗？",
+     "romaji": "nǐ shì xuésheng ma?",
+     "es": "¿Eres estudiante?"
+    }
+   ]
+  },
+  {
+   "title": "Decir y preguntar el nombre",
+   "explanation": "Para decir tu nombre se usa 我叫… (wǒ jiào…, 'me llamo…'). Para preguntar: 你叫什么名字？ ('¿cómo te llamas?').",
+   "examples": [
+    {
+     "t": "我叫卡拉。",
+     "romaji": "wǒ jiào Kǎlā.",
+     "es": "Me llamo Karla."
+    },
+    {
+     "t": "你叫什么名字？",
+     "romaji": "nǐ jiào shénme míngzi?",
+     "es": "¿Cómo te llamas?"
+    }
+   ]
+  },
+  {
+   "title": "De dónde eres",
+   "explanation": "Se dice país + 人 (rén, 'persona'). Para preguntar: 你是哪国人？ ('¿de qué país eres?'). La partícula 吗 al final convierte una frase en pregunta de sí o no.",
+   "examples": [
+    {
+     "t": "我是玻利维亚人。",
+     "romaji": "wǒ shì Bōlìwéiyà rén.",
+     "es": "Soy de Bolivia."
+    },
+    {
+     "t": "你是哪国人？",
+     "romaji": "nǐ shì nǎ guó rén?",
+     "es": "¿De qué país eres?"
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "t": "我",
+   "romaji": "wǒ",
+   "es": "yo",
+   "usage": "El pronombre más usado para hablar de ti."
+  },
+  {
+   "t": "你",
+   "romaji": "nǐ",
+   "es": "tú",
+   "usage": "Con 们 se hace plural: 你们 'ustedes'."
+  },
+  {
+   "t": "叫",
+   "romaji": "jiào",
+   "es": "llamarse",
+   "usage": "Se usa para el nombre: 我叫…"
+  },
+  {
+   "t": "名字",
+   "romaji": "míngzi",
+   "es": "nombre",
+   "usage": "Para preguntar o decir el nombre."
+  },
+  {
+   "t": "什么",
+   "romaji": "shénme",
+   "es": "qué",
+   "usage": "Palabra de pregunta, va donde iría la respuesta."
+  },
+  {
+   "t": "学生",
+   "romaji": "xuésheng",
+   "es": "estudiante",
+   "usage": "Para colegio o universidad."
+  },
+  {
+   "t": "老师",
+   "romaji": "lǎoshī",
+   "es": "profesor / profesora",
+   "usage": "También se usa como trato respetuoso."
+  },
+  {
+   "t": "人",
+   "romaji": "rén",
+   "es": "persona",
+   "usage": "Con un país delante indica la nacionalidad."
+  },
+  {
+   "t": "国",
+   "romaji": "guó",
+   "es": "país",
+   "usage": "Aparece en 哪国人 y en 中国."
+  },
+  {
+   "t": "哪",
+   "romaji": "nǎ",
+   "es": "cuál / qué",
+   "usage": "Pregunta por una opción: 哪国 'qué país'."
+  },
+  {
+   "t": "中国",
+   "romaji": "Zhōngguó",
+   "es": "China",
+   "usage": "Literalmente 'país del centro'."
+  },
+  {
+   "t": "玻利维亚",
+   "romaji": "Bōlìwéiyà",
+   "es": "Bolivia",
+   "usage": "Los países extranjeros se escriben por sonido."
+  },
+  {
+   "t": "也",
+   "romaji": "yě",
+   "es": "también",
+   "usage": "Va antes del verbo: 我也是学生."
+  },
+  {
+   "t": "吗",
+   "romaji": "ma",
+   "es": "(pregunta de sí/no)",
+   "usage": "Se pone al final de la frase."
+  },
+  {
+   "t": "很高兴认识你",
+   "romaji": "hěn gāoxìng rènshi nǐ",
+   "es": "mucho gusto",
+   "usage": "Se dice al conocer a alguien. Literalmente: 'me alegra conocerte'."
+  }
+ ],
+ "dialogue": [
+  {
+   "scene": "Primer día de clase",
+   "speaker": "A",
+   "t": "你好！我叫明。",
+   "romaji": "nǐ hǎo! wǒ jiào Míng.",
+   "es": "¡Hola! Me llamo Ming."
+  },
+  {
+   "speaker": "B",
+   "t": "你好！我叫卡拉。",
+   "romaji": "nǐ hǎo! wǒ jiào Kǎlā.",
+   "es": "¡Hola! Me llamo Karla."
+  },
+  {
+   "speaker": "A",
+   "t": "很高兴认识你。",
+   "romaji": "hěn gāoxìng rènshi nǐ.",
+   "es": "Mucho gusto."
+  },
+  {
+   "speaker": "B",
+   "t": "我也很高兴认识你。",
+   "romaji": "wǒ yě hěn gāoxìng rènshi nǐ.",
+   "es": "Yo también tengo mucho gusto."
+  },
+  {
+   "speaker": "A",
+   "t": "你是学生吗？",
+   "romaji": "nǐ shì xuésheng ma?",
+   "es": "¿Eres estudiante?"
+  },
+  {
+   "speaker": "B",
+   "t": "是的，我是学生。",
+   "romaji": "shì de, wǒ shì xuésheng.",
+   "es": "Sí, soy estudiante."
+  },
+  {
+   "speaker": "A",
+   "t": "你是哪国人？",
+   "romaji": "nǐ shì nǎ guó rén?",
+   "es": "¿De qué país eres?"
+  },
+  {
+   "speaker": "B",
+   "t": "我是玻利维亚人。",
+   "romaji": "wǒ shì Bōlìwéiyà rén.",
+   "es": "Soy de Bolivia."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "question": "¿Qué significa 学生?",
+   "options": [
+    "estudiante",
+    "profesor",
+    "persona"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "choice",
+   "question": "¿Qué partícula convierte una frase en pregunta de sí o no?",
+   "options": [
+    "吗",
+    "的",
+    "也"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "choice",
+   "question": "¿Cómo se dice 'no soy'?",
+   "options": [
+    "不是",
+    "没是",
+    "不有"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "romaji",
+   "prompt": "名字",
+   "answer": "míngzi"
+  },
+  {
+   "type": "romaji",
+   "prompt": "老师",
+   "answer": "lǎoshī"
+  },
+  {
+   "type": "romaji",
+   "prompt": "中国",
+   "answer": "Zhōngguó"
+  },
+  {
+   "type": "tiles",
+   "prompt": "profesor / profesora",
+   "tiles": [
+    "老",
+    "师",
+    "学",
+    "生"
+   ],
+   "answer": [
+    "老",
+    "师"
+   ]
+  },
+  {
+   "type": "tiles",
+   "prompt": "estudiante",
+   "tiles": [
+    "学",
+    "生",
+    "老"
+   ],
+   "answer": [
+    "学",
+    "生"
+   ]
+  },
+  {
+   "type": "write",
+   "prompt": "Escribe en chino: 'nombre'",
+   "hint": "míngzi",
+   "accept": [
+    "名字"
+   ]
+  },
+  {
+   "type": "write",
+   "prompt": "Escribe lo que escuchas",
+   "audio": "老师",
+   "accept": [
+    "老师"
+   ]
+  },
+  {
+   "type": "listen",
+   "audio": "我是学生",
+   "question": "¿Qué dijo?",
+   "options": [
+    "Soy estudiante",
+    "Soy profesor",
+    "Soy de Bolivia"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "audio": "你叫什么名字",
+   "question": "¿Qué pregunta es?",
+   "options": [
+    "¿Cómo te llamas?",
+    "¿De qué país eres?",
+    "¿Eres estudiante?"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "audio": "我是玻利维亚人",
+   "question": "¿Qué dijo?",
+   "options": [
+    "Soy de China",
+    "Soy de Bolivia",
+    "Soy estudiante"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "speak",
+   "t": "我是学生。",
+   "romaji": "wǒ shì xuésheng.",
+   "es": "Soy estudiante."
+  },
+  {
+   "type": "speak",
+   "t": "你叫什么名字？",
+   "romaji": "nǐ jiào shénme míngzi?",
+   "es": "¿Cómo te llamas?"
+  },
+  {
+   "type": "speak",
+   "t": "很高兴认识你。",
+   "romaji": "hěn gāoxìng rènshi nǐ.",
+   "es": "Mucho gusto."
+  },
+  {
+   "type": "speak",
+   "t": "我是玻利维亚人。",
+   "romaji": "wǒ shì Bōlìwéiyà rén.",
+   "es": "Soy de Bolivia."
+  }
+ ]
+}

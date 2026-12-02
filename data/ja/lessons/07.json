@@ -1,0 +1,128 @@
+{
+  "lessonId": "ja-lesson-07",
+  "title": "Direcciones y lugares",
+  "requiresUnit": "hira_yoon",
+
+  "grammar": [
+    {
+      "title": "Preguntar dónde está algo",
+      "explanation": "Para preguntar dónde está algo, pon el lugar, luego は, después どこ y al final ですか. Así: えきは どこ ですか.",
+      "examples": [
+        { "ja": "えきは どこ ですか。", "romaji": "eki wa doko desu ka.", "es": "¿Dónde está la estación?" },
+        { "ja": "おてあらいは どこ ですか。", "romaji": "otearai wa doko desu ka.", "es": "¿Dónde está el baño?" }
+      ]
+    },
+    {
+      "title": "Señalar lugares: ここ, そこ, あそこ",
+      "explanation": "ここ es 'aquí', そこ es 'ahí, cerca de la otra persona' y あそこ es 'allá, lejos de las dos'. Para decir que algo está en un lugar, usa です al final.",
+      "examples": [
+        { "ja": "ここは がっこう です。", "romaji": "koko wa gakkou desu.", "es": "Aquí está la escuela." },
+        { "ja": "そこは ぎんこう です。", "romaji": "soko wa ginkou desu.", "es": "Ahí está el banco." }
+      ]
+    },
+    {
+      "title": "Pedir indicaciones",
+      "explanation": "Para orientarte usa みぎ (derecha), ひだり (izquierda) y まっすぐ (recto). Con いって ください le pides a alguien que vaya en esa dirección.",
+      "examples": [
+        { "ja": "まっすぐ いって ください。", "romaji": "massugu itte kudasai.", "es": "Siga derecho, por favor." },
+        { "ja": "みぎです。", "romaji": "migi desu.", "es": "Es a la derecha." }
+      ]
+    }
+  ],
+
+  "vocab": [
+    { "ja": "どこ", "romaji": "doko", "es": "dónde", "usage": "Para preguntar por un lugar. Va con です y ですか." },
+    { "ja": "えき", "romaji": "eki", "es": "estación", "usage": "Estación de tren o metro." },
+    { "ja": "おてあらい", "romaji": "otearai", "es": "baño", "usage": "La forma educada. Es la palabra más segura para pedir el baño." },
+    { "ja": "ここ", "romaji": "koko", "es": "aquí", "usage": "Lugar donde estás tú." },
+    { "ja": "そこ", "romaji": "soko", "es": "ahí", "usage": "Lugar cerca de la otra persona." },
+    { "ja": "あそこ", "romaji": "asoko", "es": "allá", "usage": "Lugar lejos de las dos personas." },
+    { "ja": "ちかく", "romaji": "chikaku", "es": "cerca", "usage": "Para preguntar si algo está cerca." },
+    { "ja": "とおく", "romaji": "touku", "es": "lejos", "usage": "Lo contrario de ちかく." },
+    { "ja": "となり", "romaji": "tonari", "es": "al lado", "usage": "Para ubicar algo junto a otra cosa: ぎんこうの となり." },
+    { "ja": "みぎ", "romaji": "migi", "es": "derecha", "usage": "Para indicar dirección." },
+    { "ja": "ひだり", "romaji": "hidari", "es": "izquierda", "usage": "Para indicar dirección." },
+    { "ja": "まっすぐ", "romaji": "massugu", "es": "recto", "usage": "Para indicar que sigas de frente." },
+    { "ja": "がっこう", "romaji": "gakkou", "es": "escuela", "usage": "Lugar donde se estudia." },
+    { "ja": "ぎんこう", "romaji": "ginkou", "es": "banco", "usage": "Lugar para sacar dinero." },
+    { "ja": "まって ください", "romaji": "matte kudasai", "es": "espere, por favor", "usage": "Para pedir que alguien espere un momento." }
+  ],
+
+  "dialogue": [
+    { "scene": "Preguntar por la estación", "speaker": "A", "ja": "すみません、えきは どこ ですか。", "romaji": "sumimasen, eki wa doko desu ka.", "es": "Disculpe, ¿dónde está la estación?" },
+    { "speaker": "B", "ja": "まっすぐ いって ください。", "romaji": "massugu itte kudasai.", "es": "Siga derecho, por favor." },
+    { "speaker": "A", "ja": "ちかく ですか。", "romaji": "chikaku desu ka.", "es": "¿Está cerca?" },
+    { "speaker": "B", "ja": "はい、ちかく です。みぎ です。", "romaji": "hai, chikaku desu. migi desu.", "es": "Sí, está cerca. Está a la derecha." },
+    { "speaker": "A", "ja": "ありがとう ございます。", "romaji": "arigatou gozaimasu.", "es": "Muchas gracias." },
+
+    { "scene": "Buscar el baño", "speaker": "A", "ja": "おてあらいは どこ ですか。", "romaji": "otearai wa doko desu ka.", "es": "¿Dónde está el baño?" },
+    { "speaker": "B", "ja": "あそこ です。", "romaji": "asoko desu.", "es": "Allá." },
+    { "speaker": "A", "ja": "とおく ですか。", "romaji": "touku desu ka.", "es": "¿Está lejos?" },
+    { "speaker": "B", "ja": "いいえ、とても ちかく です。", "romaji": "iie, totemo chikaku desu.", "es": "No, está muy cerca." },
+
+    { "scene": "¿Dónde estamos?", "speaker": "A", "ja": "ここは どこ ですか。", "romaji": "koko wa doko desu ka.", "es": "¿Dónde estamos?" },
+    { "speaker": "B", "ja": "ぎんこうの となり です。", "romaji": "ginkou no tonari desu.", "es": "Al lado del banco." },
+    { "speaker": "A", "ja": "そう ですか。ありがとう。", "romaji": "sou desu ka. arigatou.", "es": "Ah, ya veo. Gracias." }
+  ],
+
+  "exercises": [
+    {
+      "type": "choice",
+      "question": "¿Qué significa あそこ?",
+      "options": ["Allá", "Aquí", "Derecha"],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "¿Qué significa ひだり?",
+      "options": ["Izquierda", "Derecha", "Recto"],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "¿Cómo preguntas dónde está el baño?",
+      "options": ["おてあらいは どこ ですか。", "おてあらいは まっすぐ です。", "おてあらい ください。"],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "¿Qué pides para que sigan derecho?",
+      "options": ["まっすぐ いって ください。", "みぎ いって ください。", "ちかく ですか。"],
+      "answer": 0
+    },
+    {
+      "type": "romaji",
+      "prompt": "ぎんこう",
+      "answer": "ginkou"
+    },
+    {
+      "type": "romaji",
+      "prompt": "えき",
+      "answer": "eki"
+    },
+    {
+      "type": "tiles",
+      "prompt": "derecha",
+      "tiles": ["み", "ぎ", "ひ", "だ"],
+      "answer": ["み", "ぎ"]
+    },
+    {
+      "type": "tiles",
+      "prompt": "baño",
+      "tiles": ["お", "て", "あ", "ら", "い", "さ"],
+      "answer": ["お", "て", "あ", "ら", "い"]
+    },
+    {
+      "type": "speak",
+      "ja": "えきは どこ ですか。",
+      "romaji": "eki wa doko desu ka.",
+      "es": "¿Dónde está la estación?"
+    },
+    {
+      "type": "speak",
+      "ja": "まっすぐ いって ください。",
+      "romaji": "massugu itte kudasai.",
+      "es": "Siga derecho, por favor."
+    }
+  ]
+}

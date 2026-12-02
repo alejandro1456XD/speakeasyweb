@@ -1,0 +1,100 @@
+{
+  "lessonId": "ja-lesson-03",
+  "title": "Yōon, pausas y expresiones cortas",
+  "requiresUnit": "hira_yoon",
+
+  "vocab": [
+    { "ja": "ちょっと", "romaji": "chotto", "es": "un poco, un momento", "usage": "Se usa para pedir un momento o para decir 'un poco'." },
+    { "ja": "まって", "romaji": "matte", "es": "espera", "usage": "Forma casual de pedir que alguien espere. Va después de 'ちょっと'." },
+    { "ja": "やっと", "romaji": "yatto", "es": "por fin", "usage": "Para celebrar que algo terminó después de esperar o de esforzarte." },
+    { "ja": "もっと", "romaji": "motto", "es": "más", "usage": "Para pedir o decir que quieres más de algo." },
+    { "ja": "いっぱい", "romaji": "ippai", "es": "mucho, lleno", "usage": "Cuando hay una gran cantidad o algo está lleno." },
+    { "ja": "そっか", "romaji": "sokka", "es": "ya veo, ah, ok", "usage": "Respuesta casual para mostrar que entendiste algo nuevo." },
+    { "ja": "きょう", "romaji": "kyo", "es": "hoy", "usage": "Para hablar del día actual." },
+    { "ja": "きゃく", "romaji": "kyaku", "es": "cliente", "usage": "Persona que compra o visita un negocio." },
+    { "ja": "しゃしん", "romaji": "shashin", "es": "fotografía", "usage": "Para hablar de una foto que alguien muestra." },
+    { "ja": "ちゃわん", "romaji": "chawan", "es": "tazón", "usage": "Recipiente para servir arroz o sopa." },
+    { "ja": "ぎょうざ", "romaji": "gyoza", "es": "empanadilla japonesa", "usage": "Plato muy común en restaurantes y en casa." },
+    { "ja": "じょうず", "romaji": "jozu", "es": "bueno en algo, hábil", "usage": "Para elogiar cómo alguien hace algo." },
+    { "ja": "きって", "romaji": "kitte", "es": "sello postal", "usage": "Se usa para enviar cartas por correo." },
+    { "ja": "ひま", "romaji": "hima", "es": "libre, sin nada que hacer", "usage": "Para preguntar o decir que tienes tiempo libre." },
+    { "ja": "きれい", "romaji": "kirei", "es": "bonito, limpio", "usage": "Para elogiar algo bonito o algo que está limpio." }
+  ],
+
+  "dialogue": [
+    { "scene": "En casa, al terminar la clase", "speaker": "A", "ja": "やっと おわった。", "romaji": "yatto owatta.", "es": "Por fin terminé." },
+    { "speaker": "B", "ja": "おつかれさま。しゅくだい？", "romaji": "otsukaresama. shukudai?", "es": "Buen trabajo. ¿La tarea?" },
+    { "speaker": "A", "ja": "うん。もっと ある。", "romaji": "un. motto aru.", "es": "Sí. Todavía hay más." },
+    { "speaker": "B", "ja": "ちょっと まって。いっぱい？", "romaji": "chotto matte. ippai?", "es": "Espera. ¿Tanta?" },
+    { "speaker": "A", "ja": "そっか。", "romaji": "sokka.", "es": "Ya veo." },
+
+    { "scene": "Una amiga te muestra una foto", "speaker": "A", "ja": "しゃしん。", "romaji": "shashin.", "es": "Una foto." },
+    { "speaker": "B", "ja": "わあ、きれい。", "romaji": "wā, kirei.", "es": "¡Wow, qué bonita!" },
+    { "speaker": "A", "ja": "きょう、ひま？", "romaji": "kyō, hima?", "es": "¿Hoy estás libre?" },
+    { "speaker": "B", "ja": "うん、ひま。", "romaji": "un, hima.", "es": "Sí, estoy libre." },
+
+    { "scene": "Cenando en casa", "speaker": "A", "ja": "ちゃわん。", "romaji": "chawan.", "es": "El tazón." },
+    { "speaker": "B", "ja": "はい、ちゃわん。", "romaji": "hai, chawan.", "es": "Aquí tienes el tazón." },
+    { "speaker": "A", "ja": "ぎょうざ、おいしい！", "romaji": "gyoza, oishii!", "es": "¡Las gyōza están ricas!" },
+    { "speaker": "B", "ja": "じょうずだね。", "romaji": "jōzu da ne.", "es": "Cocinas bien." },
+
+    { "scene": "En la oficina, llega un cliente", "speaker": "A", "ja": "きゃくが きた。", "romaji": "kyaku ga kita.", "es": "Llegó un cliente." },
+    { "speaker": "B", "ja": "いま いく。", "romaji": "ima iku.", "es": "Ya voy." },
+    { "speaker": "A", "ja": "うん。ちょっと まって。", "romaji": "un. chotto matte.", "es": "Sí. Espera un momento." }
+  ],
+
+  "exercises": [
+    {
+      "type": "choice",
+      "question": "¿Qué significa やっと?",
+      "options": ["Por fin", "Mucho", "Hoy"],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "¿Qué significa まって?",
+      "options": ["Espera", "Sello", "Libre"],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "¿Cuál de estas palabras significa 'hoy'?",
+      "options": ["きょう", "きゃく", "きって"],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "¿Qué significa じょうず?",
+      "options": ["Bueno en algo", "Cliente", "Tazón"],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "Alguien te explica algo y ya lo entendiste. ¿Qué dices?",
+      "options": ["そっか", "もっと", "ちゃわん"],
+      "answer": 0
+    },
+    {
+      "type": "romaji",
+      "prompt": "しゃしん",
+      "answer": "shashin"
+    },
+    {
+      "type": "romaji",
+      "prompt": "きょう",
+      "answer": "kyo"
+    },
+    {
+      "type": "tiles",
+      "prompt": "por fin",
+      "tiles": ["や", "っ", "と", "ぎ", "ひ"],
+      "answer": ["や", "っ", "と"]
+    },
+    {
+      "type": "tiles",
+      "prompt": "cliente",
+      "tiles": ["き", "や", "く", "じ", "ぎ"],
+      "answer": ["き", "や", "く"]
+    }
+  ]
+}

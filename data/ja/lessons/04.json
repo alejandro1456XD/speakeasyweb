@@ -1,0 +1,125 @@
+{
+  "lessonId": "ja-lesson-04",
+  "title": "Presentarte: quién eres",
+  "requiresUnit": "hira_yoon",
+
+  "grammar": [
+    {
+      "title": "Sujeto は predicado です",
+      "explanation": "は marca el tema de la oración (se lee 'wa'). です va al final y equivale a 'soy', 'eres' o 'es'. Así se dice quién o qué eres.",
+      "examples": [
+        { "ja": "わたしは がくせいです。", "romaji": "watashi wa gakusei desu.", "es": "Soy estudiante." }
+      ]
+    },
+    {
+      "title": "Preguntar con か",
+      "explanation": "Para hacer una pregunta se agrega か al final de la oración. Al hablar no hace falta subir el tono de forma especial; la か ya indica la pregunta.",
+      "examples": [
+        { "ja": "あなたは せんせいですか。", "romaji": "anata wa sensei desu ka.", "es": "¿Eres profesor?" },
+        { "ja": "はい、そうです。", "romaji": "hai, sō desu.", "es": "Sí, así es." },
+        { "ja": "いいえ、ちがいます。", "romaji": "iie, chigaimasu.", "es": "No, no es así." }
+      ]
+    },
+    {
+      "title": "Nacionalidad con じん",
+      "explanation": "Para decir de qué país eres, agrega じん al nombre del país.",
+      "examples": [
+        { "ja": "わたしは にほんじんです。", "romaji": "watashi wa nihonjin desu.", "es": "Soy japonés." }
+      ]
+    }
+  ],
+
+  "vocab": [
+    { "ja": "わたし", "romaji": "watashi", "es": "yo", "usage": "Forma neutra para decir 'yo'. Es la más usada." },
+    { "ja": "あなた", "romaji": "anata", "es": "tú", "usage": "Puede sonar directo. En el trabajo o con personas mayores es mejor usar el apellido." },
+    { "ja": "なまえ", "romaji": "namae", "es": "nombre", "usage": "Para preguntar o decir cómo te llamas." },
+    { "ja": "がくせい", "romaji": "gakusei", "es": "estudiante", "usage": "Persona que estudia en una escuela o universidad." },
+    { "ja": "せんせい", "romaji": "sensei", "es": "profesor / maestro", "usage": "También se usa para médicos y otros profesionales." },
+    { "ja": "にほんじん", "romaji": "nihonjin", "es": "japonés (persona)", "usage": "Para decir la nacionalidad." },
+    { "ja": "です", "romaji": "desu", "es": "soy / eres / es", "usage": "Va al final de la oración. Es educado y sirve para casi todo." },
+    { "ja": "そうです", "romaji": "sō desu", "es": "así es", "usage": "Respuesta educada cuando algo es cierto." },
+    { "ja": "ちがいます", "romaji": "chigaimasu", "es": "no es así / te equivocas", "usage": "Respuesta educada cuando algo no es correcto." },
+    { "ja": "げんき", "romaji": "genki", "es": "bien, con energía", "usage": "Para preguntar o decir cómo estás de salud o ánimo." },
+    { "ja": "ともだち", "romaji": "tomodachi", "es": "amigo", "usage": "Persona cercana con la que tienes confianza." },
+    { "ja": "いぬ", "romaji": "inu", "es": "perro", "usage": "Mascota muy común. Sirve para hablar de lo que tienes." },
+    { "ja": "すし", "romaji": "sushi", "es": "sushi", "usage": "Comida japonesa muy conocida. Útil para hablar de gustos." }
+  ],
+
+  "dialogue": [
+    { "scene": "Primer día de clases", "speaker": "A", "ja": "はじめまして。わたしは ゆきです。", "romaji": "hajimemashite. watashi wa yuki desu.", "es": "Mucho gusto. Soy Yuki." },
+    { "speaker": "B", "ja": "はじめまして。わたしは さくらです。", "romaji": "hajimemashite. watashi wa sakura desu.", "es": "Mucho gusto. Soy Sakura." },
+    { "speaker": "A", "ja": "あなたは がくせいですか。", "romaji": "anata wa gakusei desu ka.", "es": "¿Eres estudiante?" },
+    { "speaker": "B", "ja": "いいえ、ちがいます。わたしは せんせいです。", "romaji": "iie, chigaimasu. watashi wa sensei desu.", "es": "No, no es así. Soy profesora." },
+    { "speaker": "A", "ja": "そうですか。よろしく。", "romaji": "sō desu ka. yoroshiku.", "es": "Ah, ya veo. Encantado." },
+
+    { "scene": "Charla con un amigo", "speaker": "A", "ja": "あなたは にほんじんですか。", "romaji": "anata wa nihonjin desu ka.", "es": "¿Eres japonés?" },
+    { "speaker": "B", "ja": "はい、そうです。わたしは にほんじんです。", "romaji": "hai, sō desu. watashi wa nihonjin desu.", "es": "Sí, así es. Soy japonés." },
+    { "speaker": "A", "ja": "げんき？", "romaji": "genki?", "es": "¿Cómo estás?" },
+    { "speaker": "B", "ja": "うん、げんき。", "romaji": "un, genki.", "es": "Sí, bien." },
+
+    { "scene": "Presentarte a alguien", "speaker": "A", "ja": "わたしの なまえは ゆきです。", "romaji": "watashi no namae wa yuki desu.", "es": "Mi nombre es Yuki." },
+    { "speaker": "B", "ja": "なまえは なんですか。", "romaji": "namae wa nan desu ka.", "es": "¿Cuál es tu nombre?" },
+    { "speaker": "A", "ja": "ともだちです。", "romaji": "tomodachi desu.", "es": "Soy tu amiga." }
+  ],
+
+  "exercises": [
+    {
+      "type": "choice",
+      "question": "¿Qué significa です?",
+      "options": ["soy / eres / es", "no", "nombre"],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "¿Qué partícula marca el tema de la oración?",
+      "options": ["は", "か", "じん"],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "¿Cómo preguntas '¿Eres profesor?'",
+      "options": ["あなたは せんせいですか。", "あなたは せんせいです。", "せんせいか。"],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "Te preguntan あなたは にほんじんですか. Si sí lo eres, ¿qué respondes?",
+      "options": ["はい、そうです。", "いいえ、ちがいます。", "げんき。"],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "¿Qué significa がくせい?",
+      "options": ["estudiante", "profesor", "amigo"],
+      "answer": 0
+    },
+    {
+      "type": "romaji",
+      "prompt": "せんせい",
+      "answer": "sensei"
+    },
+    {
+      "type": "romaji",
+      "prompt": "にほんじん",
+      "answer": "nihonjin"
+    },
+    {
+      "type": "tiles",
+      "prompt": "estudiante",
+      "tiles": ["が", "く", "せ", "い", "ご", "ん"],
+      "answer": ["が", "く", "せ", "い"]
+    },
+    {
+      "type": "tiles",
+      "prompt": "yo",
+      "tiles": ["わ", "た", "し", "ぐ", "ね"],
+      "answer": ["わ", "た", "し"]
+    },
+    {
+      "type": "speak",
+      "ja": "わたしは がくせいです。",
+      "romaji": "watashi wa gakusei desu.",
+      "es": "Soy estudiante."
+    }
+  ]
+}

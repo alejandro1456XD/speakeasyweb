@@ -1,0 +1,34 @@
+{
+  "groups": [
+    {
+      "title": "Números y dinero",
+      "kanji": [
+        { "char": "一", "meaning": "uno", "onyomi": "イチ", "kunyomi": "ひと(つ)", "word": "一人", "wordReading": "ひとり", "wordMeaning": "una persona" },
+        { "char": "二", "meaning": "dos", "onyomi": "ニ", "kunyomi": "ふた(つ)", "word": "二人", "wordReading": "ふたり", "wordMeaning": "dos personas" },
+        { "char": "三", "meaning": "tres", "onyomi": "サン", "kunyomi": "み(っつ)", "word": "三月", "wordReading": "さんがつ", "wordMeaning": "marzo" },
+        { "char": "四", "meaning": "cuatro", "onyomi": "シ", "kunyomi": "よ(っつ)・よん", "word": "四月", "wordReading": "しがつ", "wordMeaning": "abril" },
+        { "char": "五", "meaning": "cinco", "onyomi": "ゴ", "kunyomi": "いつ(つ)", "word": "五月", "wordReading": "ごがつ", "wordMeaning": "mayo" },
+        { "char": "六", "meaning": "seis", "onyomi": "ロク", "kunyomi": "む(っつ)", "word": "六月", "wordReading": "ろくがつ", "wordMeaning": "junio" },
+        { "char": "七", "meaning": "siete", "onyomi": "シチ", "kunyomi": "なな(つ)・なの", "word": "七月", "wordReading": "しちがつ", "wordMeaning": "julio" },
+        { "char": "八", "meaning": "ocho", "onyomi": "ハチ", "kunyomi": "や(っつ)", "word": "八月", "wordReading": "はちがつ", "wordMeaning": "agosto" },
+        { "char": "九", "meaning": "nueve", "onyomi": "キュウ・ク", "kunyomi": "ここの(つ)", "word": "九月", "wordReading": "くがつ", "wordMeaning": "septiembre" },
+        { "char": "十", "meaning": "diez", "onyomi": "ジュウ", "kunyomi": "とお", "word": "十月", "wordReading": "じゅうがつ", "wordMeaning": "octubre" },
+        { "char": "百", "meaning": "cien", "onyomi": "ヒャク", "kunyomi": "—", "word": "百円", "wordReading": "ひゃくえん", "wordMeaning": "cien yenes" },
+        { "char": "千", "meaning": "mil", "onyomi": "セン", "kunyomi": "ち", "word": "千円", "wordReading": "せんえん", "wordMeaning": "mil yenes" },
+        { "char": "円", "meaning": "yen / círculo", "onyomi": "エン", "kunyomi": "まる(い)", "word": "円", "wordReading": "えん", "wordMeaning": "yen (moneda de Japón)" }
+      ]
+    },
+    {
+      "title": "Días de la semana",
+      "kanji": [
+        { "char": "日", "meaning": "día / sol", "onyomi": "ニチ・ジツ", "kunyomi": "ひ・か", "word": "日曜日", "wordReading": "にちようび", "wordMeaning": "domingo" },
+        { "char": "月", "meaning": "luna / mes", "onyomi": "ゲツ・ガツ", "kunyomi": "つき", "word": "月曜日", "wordReading": "げつようび", "wordMeaning": "lunes" },
+        { "char": "火", "meaning": "fuego", "onyomi": "カ", "kunyomi": "ひ", "word": "火曜日", "wordReading": "かようび", "wordMeaning": "martes" },
+        { "char": "水", "meaning": "agua", "onyomi": "スイ", "kunyomi": "みず", "word": "水曜日", "wordReading": "すいようび", "wordMeaning": "miércoles" },
+        { "char": "木", "meaning": "árbol / madera", "onyomi": "モク・ボク", "kunyomi": "き", "word": "木曜日", "wordReading": "もくようび", "wordMeaning": "jueves" },
+        { "char": "金", "meaning": "oro / dinero", "onyomi": "キン・コン", "kunyomi": "かね", "word": "金曜日", "wordReading": "きんようび", "wordMeaning": "viernes" },
+        { "char": "土", "meaning": "tierra", "onyomi": "ド・ト", "kunyomi": "つち", "word": "土曜日", "wordReading": "どようび", "wordMeaning": "sábado" }
+      ]
+    }
+  ]
+}

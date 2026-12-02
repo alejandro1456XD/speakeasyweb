@@ -1,0 +1,342 @@
+{
+  "lessonId": "ko-lesson-02",
+  "title": "Presentarte: quién eres",
+  "requiresUnit": "ko_consonants",
+  "grammar": [
+    {
+      "title": "Tema 은/는 + 이에요/예요",
+      "explanation": "은/는 marca el tema de la frase: 는 va después de una vocal (저는) y 은 después de una consonante final (선생님은). 이에요/예요 cierra la frase y equivale a 'soy', 'eres' o 'es': 이에요 va después de consonante final (학생이에요) y 예요 después de vocal (민수예요). La versión más formal es 입니다.",
+      "examples": [
+        {
+          "romaji": "jeoneun haksaengieyo.",
+          "es": "Soy estudiante.",
+          "t": "저는 학생이에요."
+        },
+        {
+          "romaji": "jeoneun minsuyeyo.",
+          "es": "Soy Minsu.",
+          "t": "저는 민수예요."
+        },
+        {
+          "romaji": "jeoneun haksaengimnida.",
+          "es": "Soy estudiante. (más formal)",
+          "t": "저는 학생입니다."
+        }
+      ]
+    },
+    {
+      "title": "Preguntar el nombre",
+      "explanation": "Para preguntar el nombre se dice 이름이 뭐예요? ('¿cuál es tu nombre?'). Para responder se usa 제 이름은 ...예요/이에요, donde 제 significa 'mi' en forma humilde.",
+      "examples": [
+        {
+          "romaji": "ireumi mwoyeyo?",
+          "es": "¿Cómo te llamas?",
+          "t": "이름이 뭐예요?"
+        },
+        {
+          "romaji": "je ireumeun kareullayeyo.",
+          "es": "Mi nombre es Karla.",
+          "t": "제 이름은 카를라예요."
+        }
+      ]
+    },
+    {
+      "title": "De dónde eres",
+      "explanation": "Se dice país + 사람 ('persona de ese país'). Para preguntar: 어느 나라 사람이에요? ('¿persona de qué país eres?').",
+      "examples": [
+        {
+          "romaji": "eoneu nara saramieyo?",
+          "es": "¿De qué país eres?",
+          "t": "어느 나라 사람이에요?"
+        },
+        {
+          "romaji": "jeoneun bollibia saramieyo.",
+          "es": "Soy de Bolivia.",
+          "t": "저는 볼리비아 사람이에요."
+        }
+      ]
+    }
+  ],
+  "vocab": [
+    {
+      "t": "저",
+      "romaji": "jeo",
+      "es": "yo (forma humilde)",
+      "usage": "Se usa al hablar con personas que no son tus amigos cercanos. Con 는 queda 저는: 'en cuanto a mí'."
+    },
+    {
+      "t": "이름",
+      "romaji": "ireum",
+      "es": "nombre",
+      "usage": "Para preguntar o decir cómo te llamas."
+    },
+    {
+      "t": "학생",
+      "romaji": "haksaeng",
+      "es": "estudiante",
+      "usage": "Sirve para colegio, universidad o cualquier curso."
+    },
+    {
+      "t": "선생님",
+      "romaji": "seonsaengnim",
+      "es": "profesor / profesora",
+      "usage": "También se usa como trato respetuoso hacia un maestro. El 님 al final añade respeto."
+    },
+    {
+      "t": "사람",
+      "romaji": "saram",
+      "es": "persona",
+      "usage": "Con un país delante indica la nacionalidad: 한국 사람 'coreano'."
+    },
+    {
+      "t": "한국",
+      "romaji": "hanguk",
+      "es": "Corea (del Sur)",
+      "usage": "El nombre del país en coreano."
+    },
+    {
+      "t": "볼리비아",
+      "romaji": "bollibia",
+      "es": "Bolivia",
+      "usage": "Los países extranjeros suelen escribirse con el sonido del nombre original."
+    },
+    {
+      "t": "뭐",
+      "romaji": "mwo",
+      "es": "qué",
+      "usage": "Palabra de pregunta. Con 예요 se junta: 뭐예요? '¿qué es?'."
+    },
+    {
+      "t": "씨",
+      "romaji": "ssi",
+      "es": "señor / señora (tras el nombre)",
+      "usage": "Se pone después del nombre de alguien que acabas de conocer: 카를라 씨."
+    },
+    {
+      "t": "만나서 반갑습니다",
+      "romaji": "mannaseo bangapseumnida",
+      "es": "mucho gusto",
+      "usage": "Se dice al conocer a alguien. Literalmente: 'me alegra verte'."
+    },
+    {
+      "t": "처음 뵙겠습니다",
+      "romaji": "cheoeum boepgetseumnida",
+      "es": "mucho gusto (primer encuentro, muy formal)",
+      "usage": "Más formal que 만나서 반갑습니다; común en presentaciones de trabajo."
+    }
+  ],
+  "dialogue": [
+    {
+      "scene": "Primer día de clases",
+      "speaker": "A",
+      "t": "안녕하세요. 저는 민수예요.",
+      "romaji": "annyeonghaseyo. jeoneun minsuyeyo.",
+      "es": "Hola. Soy Minsu."
+    },
+    {
+      "speaker": "B",
+      "t": "안녕하세요. 저는 카를라예요.",
+      "romaji": "annyeonghaseyo. jeoneun kareullayeyo.",
+      "es": "Hola. Soy Karla."
+    },
+    {
+      "speaker": "A",
+      "t": "만나서 반갑습니다.",
+      "romaji": "mannaseo bangapseumnida.",
+      "es": "Mucho gusto."
+    },
+    {
+      "speaker": "B",
+      "t": "만나서 반갑습니다.",
+      "romaji": "mannaseo bangapseumnida.",
+      "es": "Mucho gusto."
+    },
+    {
+      "speaker": "A",
+      "t": "카를라 씨는 학생이에요?",
+      "romaji": "kareulla ssineun haksaengieyo?",
+      "es": "Karla, ¿eres estudiante?"
+    },
+    {
+      "speaker": "B",
+      "t": "네, 저는 학생이에요.",
+      "romaji": "ne, jeoneun haksaengieyo.",
+      "es": "Sí, soy estudiante."
+    },
+    {
+      "speaker": "A",
+      "t": "어느 나라 사람이에요?",
+      "romaji": "eoneu nara saramieyo?",
+      "es": "¿De qué país eres?"
+    },
+    {
+      "speaker": "B",
+      "t": "저는 볼리비아 사람이에요.",
+      "romaji": "jeoneun bollibia saramieyo.",
+      "es": "Soy de Bolivia."
+    },
+    {
+      "speaker": "A",
+      "t": "아, 볼리비아 사람이에요?",
+      "romaji": "a, bollibia saramieyo?",
+      "es": "Ah, ¿eres de Bolivia?"
+    },
+    {
+      "speaker": "B",
+      "t": "네!",
+      "romaji": "ne!",
+      "es": "¡Sí!"
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "question": "¿Qué significa 학생?",
+      "options": [
+        "estudiante",
+        "profesor",
+        "persona"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "Completa: 저__ 학생이에요. (저 termina en vocal)",
+      "options": [
+        "는",
+        "은",
+        "를"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "¿Qué se usa después de 선생님 (termina en consonante)?",
+      "options": [
+        "이에요",
+        "예요",
+        "는"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "romaji",
+      "prompt": "이름",
+      "answer": "ireum"
+    },
+    {
+      "type": "romaji",
+      "prompt": "사람",
+      "answer": "saram"
+    },
+    {
+      "type": "romaji",
+      "prompt": "한국",
+      "answer": "hanguk"
+    },
+    {
+      "type": "tiles",
+      "prompt": "estudiante",
+      "tiles": [
+        "학",
+        "생",
+        "사",
+        "람",
+        "이"
+      ],
+      "answer": [
+        "학",
+        "생"
+      ]
+    },
+    {
+      "type": "tiles",
+      "prompt": "profesor / profesora",
+      "tiles": [
+        "선",
+        "생",
+        "님",
+        "학",
+        "람"
+      ],
+      "answer": [
+        "선",
+        "생",
+        "님"
+      ]
+    },
+    {
+      "type": "write",
+      "prompt": "Escribe en coreano: 'nombre'",
+      "hint": "ireum",
+      "accept": [
+        "이름"
+      ]
+    },
+    {
+      "type": "write",
+      "prompt": "Escribe lo que escuchas",
+      "audio": "사람",
+      "accept": [
+        "사람"
+      ]
+    },
+    {
+      "type": "listen",
+      "audio": "저는 학생이에요",
+      "question": "¿Qué dijo?",
+      "options": [
+        "Soy estudiante",
+        "Soy profesor",
+        "Soy de Bolivia"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen",
+      "audio": "이름이 뭐예요",
+      "question": "¿Qué pregunta es?",
+      "options": [
+        "¿Cómo te llamas?",
+        "¿De qué país eres?",
+        "¿Eres estudiante?"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen",
+      "audio": "볼리비아 사람이에요",
+      "question": "¿Qué dijo?",
+      "options": [
+        "Soy de Corea",
+        "Soy de Bolivia",
+        "Soy estudiante"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "speak",
+      "t": "저는 학생이에요.",
+      "romaji": "jeoneun haksaengieyo.",
+      "es": "Soy estudiante."
+    },
+    {
+      "type": "speak",
+      "t": "이름이 뭐예요?",
+      "romaji": "ireumi mwoyeyo?",
+      "es": "¿Cómo te llamas?"
+    },
+    {
+      "type": "speak",
+      "t": "만나서 반갑습니다.",
+      "romaji": "mannaseo bangapseumnida.",
+      "es": "Mucho gusto."
+    },
+    {
+      "type": "speak",
+      "t": "저는 볼리비아 사람이에요.",
+      "romaji": "jeoneun bollibia saramieyo.",
+      "es": "Soy de Bolivia."
+    }
+  ]
+}

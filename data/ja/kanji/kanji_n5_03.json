@@ -1,0 +1,36 @@
+{
+  "groups": [
+    {
+      "title": "Tiempo",
+      "kanji": [
+        { "char": "年", "meaning": "año", "onyomi": "ネン", "kunyomi": "とし", "word": "今年", "wordReading": "ことし", "wordMeaning": "este año" },
+        { "char": "時", "meaning": "hora / tiempo", "onyomi": "ジ", "kunyomi": "とき", "word": "時間", "wordReading": "じかん", "wordMeaning": "tiempo / horas" },
+        { "char": "今", "meaning": "ahora", "onyomi": "コン", "kunyomi": "いま", "word": "今", "wordReading": "いま", "wordMeaning": "ahora" },
+        { "char": "何", "meaning": "qué", "onyomi": "カ", "kunyomi": "なに・なん", "word": "何", "wordReading": "なに", "wordMeaning": "qué" },
+        { "char": "前", "meaning": "antes / delante", "onyomi": "ゼン", "kunyomi": "まえ", "word": "前", "wordReading": "まえ", "wordMeaning": "antes / delante" },
+        { "char": "後", "meaning": "después / detrás", "onyomi": "ゴ・コウ", "kunyomi": "あと・うし(ろ)", "word": "後ろ", "wordReading": "うしろ", "wordMeaning": "detrás" },
+        { "char": "午", "meaning": "mediodía", "onyomi": "ゴ", "kunyomi": "—", "word": "午前", "wordReading": "ごぜん", "wordMeaning": "mañana (a. m.)" },
+        { "char": "半", "meaning": "mitad", "onyomi": "ハン", "kunyomi": "なか(ば)", "word": "半分", "wordReading": "はんぶん", "wordMeaning": "la mitad" },
+        { "char": "毎", "meaning": "cada", "onyomi": "マイ", "kunyomi": "—", "word": "毎日", "wordReading": "まいにち", "wordMeaning": "todos los días" },
+        { "char": "週", "meaning": "semana", "onyomi": "シュウ", "kunyomi": "—", "word": "今週", "wordReading": "こんしゅう", "wordMeaning": "esta semana" }
+      ]
+    },
+    {
+      "title": "Acciones del día a día",
+      "kanji": [
+        { "char": "行", "meaning": "ir", "onyomi": "コウ・ギョウ", "kunyomi": "い(く)", "word": "行く", "wordReading": "いく", "wordMeaning": "ir" },
+        { "char": "来", "meaning": "venir", "onyomi": "ライ", "kunyomi": "く(る)", "word": "来る", "wordReading": "くる", "wordMeaning": "venir" },
+        { "char": "食", "meaning": "comer", "onyomi": "ショク", "kunyomi": "た(べる)", "word": "食べる", "wordReading": "たべる", "wordMeaning": "comer" },
+        { "char": "飲", "meaning": "beber", "onyomi": "イン", "kunyomi": "の(む)", "word": "飲む", "wordReading": "のむ", "wordMeaning": "beber" },
+        { "char": "見", "meaning": "ver", "onyomi": "ケン", "kunyomi": "み(る)", "word": "見る", "wordReading": "みる", "wordMeaning": "ver / mirar" },
+        { "char": "聞", "meaning": "oír / preguntar", "onyomi": "ブン・モン", "kunyomi": "き(く)", "word": "聞く", "wordReading": "きく", "wordMeaning": "escuchar / preguntar" },
+        { "char": "話", "meaning": "hablar", "onyomi": "ワ", "kunyomi": "はな(す)", "word": "話す", "wordReading": "はなす", "wordMeaning": "hablar" },
+        { "char": "読", "meaning": "leer", "onyomi": "ドク", "kunyomi": "よ(む)", "word": "読む", "wordReading": "よむ", "wordMeaning": "leer" },
+        { "char": "書", "meaning": "escribir", "onyomi": "ショ", "kunyomi": "か(く)", "word": "書く", "wordReading": "かく", "wordMeaning": "escribir" },
+        { "char": "買", "meaning": "comprar", "onyomi": "バイ", "kunyomi": "か(う)", "word": "買う", "wordReading": "かう", "wordMeaning": "comprar" },
+        { "char": "休", "meaning": "descansar", "onyomi": "キュウ", "kunyomi": "やす(む)", "word": "休み", "wordReading": "やすみ", "wordMeaning": "descanso / vacaciones" },
+        { "char": "出", "meaning": "salir", "onyomi": "シュツ", "kunyomi": "で(る)", "word": "出る", "wordReading": "でる", "wordMeaning": "salir" }
+      ]
+    }
+  ]
+}

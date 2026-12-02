@@ -1,0 +1,101 @@
+{
+  "lessonId": "ja-lesson-02",
+  "title": "Gracias, disculpas y presentaciones",
+  "requiresUnit": "hira_dakuten",
+
+  "vocab": [
+    { "ja": "ありがとう", "romaji": "arigato", "es": "gracias", "usage": "Forma normal para agradecer. Con amigos y familia se usa mucho." },
+    { "ja": "どういたしまして", "romaji": "doitashimashite", "es": "de nada", "usage": "Es la respuesta natural a 'ありがとう'." },
+    { "ja": "ごめんなさい", "romaji": "gomen nasai", "es": "perdón, lo siento", "usage": "Para disculparte por algo que hiciste. Es más formal que 'ごめん'." },
+    { "ja": "ごめん", "romaji": "gomen", "es": "perdón", "usage": "Casual. Úsalo con amigos o familia, nunca con un jefe." },
+    { "ja": "ぜんぜん", "romaji": "zenzen", "es": "para nada", "usage": "Se usa para negar con más fuerza: 'ううん、ぜんぜん' = no, para nada." },
+    { "ja": "こんばんは", "romaji": "konbanwa", "es": "buenas noches", "usage": "Saludo al encontrarte de noche. 'おやすみ' es para despedirte antes de dormir." },
+    { "ja": "どうぞ", "romaji": "dozo", "es": "adelante, por favor, toma", "usage": "Para invitar a pasar, ofrecer algo o dejar que otra persona vaya primero." },
+    { "ja": "はじめまして", "romaji": "hajimemashite", "es": "mucho gusto", "usage": "Se dice al conocer a alguien por primera vez." },
+    { "ja": "よろしく", "romaji": "yoroshiku", "es": "encantado, cuente conmigo", "usage": "Va después de 'はじめまして'. En contextos formales se usa 'よろしくおねがいします'." },
+    { "ja": "こちらこそ", "romaji": "kochira koso", "es": "igualmente", "usage": "Respuesta a 'よろしく' cuando alguien te da la bienvenida o te saluda." },
+    { "ja": "ばいばい", "romaji": "baibai", "es": "chao", "usage": "Muy casual. Con amigos y niños." },
+    { "ja": "どこ", "romaji": "doko", "es": "dónde", "usage": "Para preguntar por un lugar." },
+    { "ja": "ごはん", "romaji": "gohan", "es": "comida, arroz", "usage": "Significa 'comida' en general, y también 'arroz cocido'." }
+  ],
+
+  "dialogue": [
+    { "scene": "Primer día en la oficina, presentación", "speaker": "A", "ja": "はじめまして。", "romaji": "hajimemashite.", "es": "Mucho gusto." },
+    { "speaker": "B", "ja": "はじめまして。よろしく おねがいします。", "romaji": "hajimemashite. yoroshiku onegaishimasu.", "es": "Mucho gusto. Espero que nos llevemos bien." },
+    { "speaker": "A", "ja": "こちらこそ。", "romaji": "kochira koso.", "es": "Igualmente." },
+
+    { "scene": "Por la noche, al salir juntos", "speaker": "A", "ja": "こんばんは。", "romaji": "konbanwa.", "es": "Buenas noches." },
+    { "speaker": "B", "ja": "こんばんは。どこ いくの？", "romaji": "konbanwa. doko iku no?", "es": "Buenas noches. ¿A dónde vas?" },
+    { "speaker": "A", "ja": "ごはん。", "romaji": "gohan.", "es": "A comer." },
+    { "speaker": "B", "ja": "いいね。どうぞ。", "romaji": "ii ne. dozo.", "es": "Qué bien. Adelante." },
+
+    { "scene": "En la calle, al pasar junto a alguien", "speaker": "A", "ja": "ごめん。", "romaji": "gomen.", "es": "Perdón." },
+    { "speaker": "B", "ja": "ううん、ぜんぜん。", "romaji": "ūn, zenzen.", "es": "No, para nada." },
+    { "speaker": "A", "ja": "ありがとう。", "romaji": "arigato.", "es": "Gracias." },
+    { "speaker": "B", "ja": "どういたしまして。", "romaji": "doitashimashite.", "es": "De nada." },
+
+    { "scene": "Despedida en la puerta", "speaker": "A", "ja": "ごめんなさい。もう いきます。", "romaji": "gomen nasai. mō ikimasu.", "es": "Perdón. Ya me voy." },
+    { "speaker": "B", "ja": "うん、ばいばい。", "romaji": "un, baibai.", "es": "Sí, chao." },
+    { "speaker": "A", "ja": "ばいばい。", "romaji": "baibai.", "es": "Chao." }
+  ],
+
+  "exercises": [
+    {
+      "type": "choice",
+      "question": "¿Qué significa ごめんなさい?",
+      "options": ["Perdón, lo siento", "Gracias", "Buenas noches"],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "Vas a conocer a alguien por primera vez. ¿Qué dices?",
+      "options": ["はじめまして", "さようなら", "おやすみ"],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "Alguien te dice ありがとう. ¿Qué respondes?",
+      "options": ["どういたしまして", "こんばんは", "またね"],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "¿Qué significa ばいばい?",
+      "options": ["Chao (casual)", "Buenas noches", "De nada"],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "Es de noche y encuentras a un amigo. ¿Qué le dices?",
+      "options": ["こんばんは", "おはよう", "すみません"],
+      "answer": 0
+    },
+    {
+      "type": "romaji",
+      "prompt": "ありがとう",
+      "answer": "arigato"
+    },
+    {
+      "type": "romaji",
+      "prompt": "ごめん",
+      "answer": "gomen"
+    },
+    {
+      "type": "romaji",
+      "prompt": "どうぞ",
+      "answer": "dozo"
+    },
+    {
+      "type": "tiles",
+      "prompt": "mucho gusto",
+      "tiles": ["は", "じ", "め", "ま", "し", "て", "ぞ", "ご"],
+      "answer": ["は", "じ", "め", "ま", "し", "て"]
+    },
+    {
+      "type": "tiles",
+      "prompt": "chao (casual)",
+      "tiles": ["ば", "い", "ば", "い", "ぞ", "ご"],
+      "answer": ["ば", "い", "ば", "い"]
+    }
+  ]
+}

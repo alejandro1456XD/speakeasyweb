@@ -1,0 +1,129 @@
+{
+  "lessonId": "ja-lesson-05",
+  "title": "Gustos y comida",
+  "requiresUnit": "hira_yoon",
+
+  "grammar": [
+    {
+      "title": "Pedir algo con を ください",
+      "explanation": "Para pedir algo, dices el nombre, luego を y al final ください (dame, por favor). Es la forma más natural en restaurantes y tiendas.",
+      "examples": [
+        { "ja": "みずを ください。", "romaji": "mizu o kudasai.", "es": "Agua, por favor." },
+        { "ja": "これを ください。", "romaji": "kore o kudasai.", "es": "Este, por favor." }
+      ]
+    },
+    {
+      "title": "Decir cómo te sientes con が",
+      "explanation": "Con が dices lo que te pasa o lo que sientes en el momento. Las formas terminadas en ました hablan de algo que ya ocurrió o que ya sientes.",
+      "examples": [
+        { "ja": "おなかが すきました。", "romaji": "onaka ga sukimashita.", "es": "Tengo hambre." },
+        { "ja": "つかれました。", "romaji": "tsukaremashita.", "es": "Estoy cansado." }
+      ]
+    },
+    {
+      "title": "Adjetivos para describir comida",
+      "explanation": "Los adjetivos que terminan en い se usan con です: おいしい です (está rico), つめたい です (está frío). Para preguntar, agrega か.",
+      "examples": [
+        { "ja": "おいしい ですか。", "romaji": "oishii desu ka.", "es": "¿Está rico?" },
+        { "ja": "つめたい です。", "romaji": "tsumetai desu.", "es": "Está frío." }
+      ]
+    }
+  ],
+
+  "vocab": [
+    { "ja": "おなかが すきました", "romaji": "onaka ga sukimashita", "es": "tengo hambre", "usage": "Frase para decir que tienes hambre. Úsala antes de pedir comida." },
+    { "ja": "みずを ください", "romaji": "mizu o kudasai", "es": "agua, por favor", "usage": "Para pedir agua en un restaurante o tienda." },
+    { "ja": "これを ください", "romaji": "kore o kudasai", "es": "este, por favor", "usage": "Señalas lo que quieres y lo pides. Muy útil en mercados." },
+    { "ja": "いくら ですか", "romaji": "ikura desu ka", "es": "¿cuánto cuesta?", "usage": "Para preguntar el precio de algo." },
+    { "ja": "おいしい です", "romaji": "oishii desu", "es": "está rico", "usage": "Lo dices después de probar algo. Es un cumplido sencillo." },
+    { "ja": "つめたい", "romaji": "tsumetai", "es": "frío (al tocar o beber)", "usage": "Para bebidas o cosas que están frías al tocarlas." },
+    { "ja": "あつい", "romaji": "atsui", "es": "caliente / caluroso", "usage": "Sirve para comida muy caliente o para el clima caluroso." },
+    { "ja": "いただきます", "romaji": "itadakimasu", "es": "¡provecho! (antes de comer)", "usage": "Se dice antes de empezar a comer, como gesto de agradecimiento." },
+    { "ja": "ごちそうさま", "romaji": "gochisousama", "es": "gracias por la comida", "usage": "Se dice al terminar de comer. Agradece a quien preparó la comida." },
+    { "ja": "ちょっと まって ください", "romaji": "chotto matte kudasai", "es": "espere un momento, por favor", "usage": "Para pedir que te den un momento." },
+    { "ja": "どうぞ", "romaji": "douzo", "es": "adelante / aquí tiene", "usage": "Al ofrecer algo o al dejar pasar a alguien." },
+    { "ja": "はい", "romaji": "hai", "es": "sí", "usage": "Respuesta afirmativa. También se usa para mostrar que estás escuchando." },
+    { "ja": "ありがとう", "romaji": "arigatou", "es": "gracias", "usage": "Forma sencilla de agradecer. Con amigos se usa tal cual." },
+    { "ja": "おねがいします", "romaji": "onegaishimasu", "es": "por favor", "usage": "Se usa al pedir algo como un favor. Es más educado que solo decir por favor." },
+    { "ja": "すみません", "romaji": "sumimasen", "es": "disculpe / perdón", "usage": "Para llamar la atención de alguien o pedir disculpas." }
+  ],
+
+  "dialogue": [
+    { "scene": "En un restaurante", "speaker": "A", "ja": "いらっしゃいませ。", "romaji": "irasshaimase.", "es": "Bienvenido." },
+    { "speaker": "B", "ja": "おなかが すきました。", "romaji": "onaka ga sukimashita.", "es": "Tengo hambre." },
+    { "speaker": "A", "ja": "おすすめは すし です。", "romaji": "osusume wa sushi desu.", "es": "Le recomiendo el sushi." },
+    { "speaker": "B", "ja": "じゃあ、これを ください。", "romaji": "jaa, kore o kudasai.", "es": "Entonces, este, por favor." },
+    { "speaker": "A", "ja": "はい。どうぞ。", "romaji": "hai. douzo.", "es": "Sí, aquí tiene." },
+
+    { "scene": "Pedir agua", "speaker": "B", "ja": "すみません、みずを ください。", "romaji": "sumimasen, mizu o kudasai.", "es": "Disculpe, agua por favor." },
+    { "speaker": "A", "ja": "ちょっと まって ください。", "romaji": "chotto matte kudasai.", "es": "Espere un momento, por favor." },
+    { "speaker": "A", "ja": "はい、どうぞ。つめたい みずです。", "romaji": "hai, douzo. tsumetai mizu desu.", "es": "Aquí tiene. Es agua fría." },
+    { "speaker": "B", "ja": "ありがとう ございます。", "romaji": "arigatou gozaimasu.", "es": "Muchas gracias." },
+
+    { "scene": "Antes y después de comer", "speaker": "B", "ja": "いただきます。", "romaji": "itadakimasu.", "es": "¡Provecho!" },
+    { "speaker": "A", "ja": "おいしい ですか。", "romaji": "oishii desu ka.", "es": "¿Está rico?" },
+    { "speaker": "B", "ja": "はい、とても おいしい です。", "romaji": "hai, totemo oishii desu.", "es": "Sí, muy rico." },
+    { "speaker": "B", "ja": "ごちそうさまでした。", "romaji": "gochisousama deshita.", "es": "Gracias por la comida." }
+  ],
+
+  "exercises": [
+    {
+      "type": "choice",
+      "question": "¿Qué significa おなかが すきました?",
+      "options": ["Tengo hambre", "Tengo sed", "Estoy cansado"],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "¿Cómo pides agua?",
+      "options": ["みずを ください。", "みずは おいしい。", "みずか。"],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "¿Qué dices antes de comer?",
+      "options": ["いただきます。", "ごちそうさま。", "さようなら。"],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "¿Qué dices al terminar de comer?",
+      "options": ["ごちそうさま。", "いただきます。", "おやすみ。"],
+      "answer": 0
+    },
+    {
+      "type": "romaji",
+      "prompt": "おいしい",
+      "answer": "oishii"
+    },
+    {
+      "type": "romaji",
+      "prompt": "ごちそうさま",
+      "answer": "gochisousama"
+    },
+    {
+      "type": "tiles",
+      "prompt": "agua",
+      "tiles": ["み", "ず", "く", "ら", "お"],
+      "answer": ["み", "ず"]
+    },
+    {
+      "type": "tiles",
+      "prompt": "dame, por favor",
+      "tiles": ["く", "だ", "さ", "い", "み", "て"],
+      "answer": ["く", "だ", "さ", "い"]
+    },
+    {
+      "type": "speak",
+      "ja": "みずを ください。",
+      "romaji": "mizu o kudasai.",
+      "es": "Agua, por favor."
+    },
+    {
+      "type": "speak",
+      "ja": "いただきます。",
+      "romaji": "itadakimasu.",
+      "es": "¡Provecho!"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "particulas-wa-ga",
+  "title": "は y が",
+
+  "blocks": [
+    {
+      "title": "は: el tema de la oración",
+      "purpose": "は se escribe は pero se lee 'wa'. Marca de qué estamos hablando, como un 'en cuanto a...', y después dices algo sobre ese tema. No es el verbo 'ser': de eso se encarga です.",
+      "pattern": "tema + は + comentario",
+      "uses": [
+        "Para presentarte o identificar algo: わたしは たなかです。",
+        "Para hablar de algo que los dos ya conocen: きょうは てんきが いいです。",
+        "Para devolver una pregunta: たなかさんは?",
+        "Para contrastar dos temas: わたしは がくせいです。たなかさんは せんせいです。"
+      ],
+      "avoid": [
+        "No la uses cuando la palabra de pregunta es el sujeto: se dice だれが きますか, no だれは きますか。",
+        "No la pongas después del verbo: va siempre pegada al tema, al principio de la frase."
+      ],
+      "mistakes": [
+        "Leerla 'ha'. Como partícula siempre suena 'wa'.",
+        "Traducirla como 'es'. En わたしは がくせいです, は marca el tema y です cierra la frase.",
+        "Querer poner varios は en una misma frase: lo normal es un solo tema por oración."
+      ],
+      "compareEs": "En español el tema se marca con el orden de las palabras y la entonación ('Yo, soy estudiante'). En japonés lo marca una partícula, por eso siempre va pegada al tema.",
+      "tip": "Regla rápida: は significa 'en cuanto a...'.",
+      "examples": [
+        { "ja": "わたしは がくせいです。", "romaji": "watashi wa gakusei desu.", "es": "Yo soy estudiante." },
+        { "ja": "たなかさんは せんせいです。", "romaji": "tanaka-san wa sensei desu.", "es": "El señor Tanaka es profesor." },
+        { "ja": "だれは きますか。", "romaji": "dare wa kimasu ka.", "es": "(incorrecto)", "correct": false, "note": "Cuando 'quién' es el sujeto se usa が: だれが きますか。" }
+      ],
+      "check": [
+        {
+          "type": "choice",
+          "question": "Completa: わたし__ がくせいです。",
+          "options": ["は", "を", "に"],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "question": "¿Cómo se pronuncia la partícula は en わたしは?",
+          "options": ["wa", "ha", "ba"],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "が: el sujeto y la información nueva",
+      "purpose": "が marca quién o qué hace algo, o de quién se dice algo, y pone el foco en ese sujeto. Se usa para dar información nueva y para responder a 'quién' y 'qué'.",
+      "pattern": "sujeto + が + verbo / adjetivo",
+      "uses": [
+        "Con palabras de pregunta como sujeto: だれが きますか。",
+        "Para dar la respuesta a esa pregunta: やまださんが きます。",
+        "Con gustos: みずが すきです。",
+        "Para describir algo dentro de un tema: きょうは てんきが いいです。"
+      ],
+      "avoid": [
+        "No la uses para presentarte: わたしが たなかです suena a 'el que se llama Tanaka soy yo', con mucho énfasis.",
+        "Si el sujeto ya es el tema que los dos conocen, usa は."
+      ],
+      "mistakes": [
+        "Contestar con は a una pregunta con だれが. La respuesta repite が: やまださんが きます。",
+        "Pensar que は y が son intercambiables: cambian el foco de la frase.",
+        "Usar を con すき. Con すき se usa が: みずが すきです。"
+      ],
+      "compareEs": "El español no tiene una marca para esto: el foco se logra con la entonación o con construcciones como 'fue Yamada quien vino'. En japonés se logra cambiando は por が.",
+      "tip": "Regla rápida: は = 'en cuanto a X...' y が = 'X es quien / lo que...'.",
+      "examples": [
+        { "ja": "だれが きますか。", "romaji": "dare ga kimasu ka.", "es": "¿Quién viene?" },
+        { "ja": "やまださんが きます。", "romaji": "yamada-san ga kimasu.", "es": "Viene Yamada. (Yamada es quien viene)" },
+        { "ja": "みずが すきです。", "romaji": "mizu ga suki desu.", "es": "Me gusta el agua." },
+        { "ja": "きょうは てんきが いいです。", "romaji": "kyou wa tenki ga ii desu.", "es": "Hoy hace buen tiempo. (De hoy: el clima es bueno)" },
+        { "ja": "わたしが たなかです。", "romaji": "watashi ga tanaka desu.", "es": "(evítalo al presentarte)", "correct": false, "note": "No es un error de gramática, pero pone el énfasis en 'yo soy el que es Tanaka'. Para presentarte usa わたしは たなかです。" }
+      ],
+      "check": [
+        {
+          "type": "choice",
+          "question": "Responde a 'だれが きますか': やまださん__ きます。",
+          "options": ["は", "が", "を"],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué partícula va en きょうは てんき__ いいです?",
+          "options": ["が", "を", "に"],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}

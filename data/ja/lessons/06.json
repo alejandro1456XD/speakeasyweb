@@ -1,0 +1,130 @@
+{
+  "lessonId": "ja-lesson-06",
+  "title": "Comprar y números",
+  "requiresUnit": "hira_yoon",
+
+  "grammar": [
+    {
+      "title": "Números del 1 al 100",
+      "explanation": "Los números se leen como en español, pero el 4, el 7 y el 9 tienen dos lecturas. Ambas son correctas: al comprar suele escucharse よん, なな y きゅう. Para precios se pone えん al final.",
+      "examples": [
+        { "ja": "ひゃくえん です。", "romaji": "hyaku en desu.", "es": "Son cien yenes." },
+        { "ja": "よんひゃく えん です。", "romaji": "yonhyaku en desu.", "es": "Son cuatrocientos yenes." }
+      ]
+    },
+    {
+      "title": "Preguntar cuánto cuesta",
+      "explanation": "Para preguntar el precio usa いくら ですか. Para responder, di el número y luego です.",
+      "examples": [
+        { "ja": "いくら ですか。", "romaji": "ikura desu ka.", "es": "¿Cuánto cuesta?" },
+        { "ja": "じゅうえん です。", "romaji": "juu en desu.", "es": "Son diez yenes." }
+      ]
+    },
+    {
+      "title": "Pedir la cuenta y pagar",
+      "explanation": "Estas frases sirven para cerrar una compra: pedir la cuenta, decir cómo pagas y si necesitas bolsa.",
+      "examples": [
+        { "ja": "おかいけい ください。", "romaji": "o-kaikei kudasai.", "es": "La cuenta, por favor." },
+        { "ja": "ふくろは いりません。", "romaji": "fukuro wa irimasen.", "es": "No necesito bolsa." }
+      ]
+    }
+  ],
+
+  "vocab": [
+    { "ja": "いくら ですか", "romaji": "ikura desu ka", "es": "¿cuánto cuesta?", "usage": "Para preguntar el precio de cualquier cosa." },
+    { "ja": "これを ください", "romaji": "kore o kudasai", "es": "este, por favor", "usage": "Señalas lo que quieres y lo pides." },
+    { "ja": "いち", "romaji": "ichi", "es": "uno", "usage": "Número 1. Se usa en precios y cuentas." },
+    { "ja": "に", "romaji": "ni", "es": "dos", "usage": "Número 2." },
+    { "ja": "さん", "romaji": "san", "es": "tres", "usage": "Número 3." },
+    { "ja": "よん / し", "romaji": "yon / shi", "es": "cuatro", "usage": "Usa よん en compras. し suena como 'muerte' a algunas personas, así que se evita en hospitales y regalos." },
+    { "ja": "ご", "romaji": "go", "es": "cinco", "usage": "Número 5." },
+    { "ja": "ろく", "romaji": "roku", "es": "seis", "usage": "Número 6." },
+    { "ja": "なな / しち", "romaji": "nana / shichi", "es": "siete", "usage": "Usa なな en compras. しち también es correcto." },
+    { "ja": "はち", "romaji": "hachi", "es": "ocho", "usage": "Número 8." },
+    { "ja": "きゅう / く", "romaji": "kyuu / ku", "es": "nueve", "usage": "Usa きゅう en compras. く también es correcto." },
+    { "ja": "じゅう", "romaji": "juu", "es": "diez", "usage": "Número 10." },
+    { "ja": "ひゃく", "romaji": "hyaku", "es": "cien", "usage": "Número 100. Para 200, 300 y así cambia la primera parte: にひゃく, さんびゃく." },
+    { "ja": "おかいけい ください", "romaji": "o-kaikei kudasai", "es": "la cuenta, por favor", "usage": "Para pedir la cuenta al terminar." },
+    { "ja": "ふくろは いりません", "romaji": "fukuro wa irimasen", "es": "no necesito bolsa", "usage": "Para rechazar la bolsa en tiendas." },
+    { "ja": "げんきんで", "romaji": "genkin de", "es": "en efectivo", "usage": "Para decir que pagas en efectivo." },
+    { "ja": "かーどは つかえますか", "romaji": "kaado wa tsukaemasu ka", "es": "¿aceptan tarjeta?", "usage": "Antes de pagar, para saber si aceptan tarjeta." }
+  ],
+
+  "dialogue": [
+    { "scene": "En una tienda", "speaker": "A", "ja": "いらっしゃいませ。", "romaji": "irasshaimase.", "es": "Bienvenido." },
+    { "speaker": "B", "ja": "これを ください。", "romaji": "kore o kudasai.", "es": "Este, por favor." },
+    { "speaker": "A", "ja": "はい。ひゃくえん です。", "romaji": "hai. hyaku en desu.", "es": "Sí. Son cien yenes." },
+    { "speaker": "B", "ja": "いくら ですか。", "romaji": "ikura desu ka.", "es": "¿Cuánto cuesta?" },
+
+    { "scene": "Pagar", "speaker": "A", "ja": "げんきんですか、かーどですか？", "romaji": "genkin desu ka, kaado desu ka?", "es": "¿En efectivo o con tarjeta?" },
+    { "speaker": "B", "ja": "かーどは つかえますか。", "romaji": "kaado wa tsukaemasu ka.", "es": "¿Aceptan tarjeta?" },
+    { "speaker": "A", "ja": "はい、つかえます。", "romaji": "hai, tsukaemasu.", "es": "Sí, aceptamos." },
+    { "speaker": "B", "ja": "じゃあ、おかいけい ください。", "romaji": "jaa, o-kaikei kudasai.", "es": "Entonces, la cuenta, por favor." },
+
+    { "scene": "Al final de la compra", "speaker": "A", "ja": "ぜんぶで にひゃく えん です。", "romaji": "zenbu de nihyaku en desu.", "es": "En total son doscientos yenes." },
+    { "speaker": "B", "ja": "ふくろは いりません。", "romaji": "fukuro wa irimasen.", "es": "No necesito bolsa." },
+    { "speaker": "A", "ja": "はい、どうぞ。", "romaji": "hai, douzo.", "es": "Sí, aquí tiene." },
+    { "speaker": "B", "ja": "ありがとう ございます。", "romaji": "arigatou gozaimasu.", "es": "Muchas gracias." }
+  ],
+
+  "exercises": [
+    {
+      "type": "choice",
+      "question": "¿Cuál es la lectura de 4 que se usa en compras?",
+      "options": ["よん", "ろく", "はち"],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "¿Qué significa いくら ですか?",
+      "options": ["¿Cuánto cuesta?", "¿Dónde está?", "¿Qué hora es?"],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "¿Qué número es じゅう?",
+      "options": ["10", "2", "100"],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "¿Cómo pides la cuenta?",
+      "options": ["おかいけい ください。", "いくら ですか。", "げんきんで。"],
+      "answer": 0
+    },
+    {
+      "type": "romaji",
+      "prompt": "ひゃく",
+      "answer": "hyaku"
+    },
+    {
+      "type": "romaji",
+      "prompt": "ろく",
+      "answer": "roku"
+    },
+    {
+      "type": "tiles",
+      "prompt": "diez",
+      "tiles": ["じゅ", "う", "く", "か"],
+      "answer": ["じゅ", "う"]
+    },
+    {
+      "type": "tiles",
+      "prompt": "cien",
+      "tiles": ["ひゃ", "く", "に", "み"],
+      "answer": ["ひゃ", "く"]
+    },
+    {
+      "type": "speak",
+      "ja": "いくら ですか。",
+      "romaji": "ikura desu ka.",
+      "es": "¿Cuánto cuesta?"
+    },
+    {
+      "type": "speak",
+      "ja": "これを ください。",
+      "romaji": "kore o kudasai.",
+      "es": "Este, por favor."
+    }
+  ]
+}

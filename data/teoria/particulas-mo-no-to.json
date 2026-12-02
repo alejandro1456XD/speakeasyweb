@@ -1,0 +1,124 @@
+{
+  "id": "particulas-mo-no-to",
+  "title": "も, の y と",
+
+  "blocks": [
+    {
+      "title": "も: también",
+      "purpose": "も significa 'también' o, con una negación, 'tampoco'. Reemplaza a は, が o を: no se suma a ellas.",
+      "pattern": "tema + も + comentario",
+      "uses": [
+        "Para decir que lo mismo vale para otro tema: わたしも がくせいです。",
+        "Para repetir una acción con otro objeto: コーヒーも のみます。",
+        "Con negación significa 'tampoco': たなかさんも いきません。"
+      ],
+      "avoid": [
+        "No la juntes con は, が o を: se reemplazan entre sí.",
+        "No la uses si lo que dices no se parece a nada de lo anterior: も pide una comparación con algo ya mencionado."
+      ],
+      "mistakes": [
+        "Decir わたしはも o コーヒーをも. Se escribe わたしも y コーヒーも.",
+        "Olvidar que も reemplaza a を pero se suma a に, で y へ: にほんにも いきます (también voy a Japón)."
+      ],
+      "compareEs": "En español 'también' va suelto en la frase ('yo también'). En japonés se pega al tema como una partícula y ocupa el lugar de は, が o を.",
+      "tip": "も ocupa el lugar de は, が o を. Si ya hay una de esas, se quita.",
+      "examples": [
+        { "ja": "わたしも がくせいです。", "romaji": "watashi mo gakusei desu.", "es": "Yo también soy estudiante." },
+        { "ja": "コーヒーも のみます。", "romaji": "koohii mo nomimasu.", "es": "También tomo café." },
+        { "ja": "わたしはも がくせいです。", "romaji": "watashi wa mo gakusei desu.", "es": "(incorrecto)", "correct": false, "note": "も reemplaza a は: わたしも がくせいです。" }
+      ],
+      "check": [
+        {
+          "type": "choice",
+          "question": "¿Cómo se dice 'Yo también soy estudiante'?",
+          "options": ["わたしはも がくせいです。", "わたしも がくせいです。", "わたしを がくせいです。"],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "question": "Completa: Tanaka también viene → たなかさん__ きます。",
+          "options": ["を", "は", "も"],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "title": "の: de, posesión y relación",
+      "purpose": "の une dos sustantivos: el primero describe, pertenece o da origen al segundo. Funciona como 'de' en español, pero el orden es al revés: primero el dueño, luego la cosa.",
+      "pattern": "A + の + B  =  B de A",
+      "uses": [
+        "Posesión: わたしの ほん (mi libro).",
+        "Pertenencia o ubicación: がっこうの せんせい (el profesor de la escuela).",
+        "Origen o tipo: にほんの ともだち (un amigo de Japón)."
+      ],
+      "avoid": [
+        "No la pongas entre un adjetivo y un sustantivo: se dice いい てんき, no いいの てんき.",
+        "No la uses entre un sustantivo y un verbo: para eso se usan otras partículas."
+      ],
+      "mistakes": [
+        "Invertir el orden: ほんの わたし significa 'el yo del libro'. Lo correcto es わたしの ほん.",
+        "Traducirla siempre como 'de': a veces en español se dice 'mi', 'su' o 'del'."
+      ],
+      "compareEs": "En español 'el libro de Ana' va cosa + de + dueño. En japonés va al revés: Ana + の + libro. Piensa que の es como 'de' pero con el dueño primero.",
+      "tip": "Lee de derecha a izquierda: わたしの ほん → 'libro, de yo'.",
+      "examples": [
+        { "ja": "わたしの ほん", "romaji": "watashi no hon", "es": "Mi libro." },
+        { "ja": "がっこうの せんせい", "romaji": "gakkou no sensei", "es": "El profesor de la escuela." },
+        { "ja": "ほんの わたし", "romaji": "hon no watashi", "es": "(incorrecto)", "correct": false, "note": "El dueño va primero: わたしの ほん。" }
+      ],
+      "check": [
+        {
+          "type": "choice",
+          "question": "¿Cómo se dice 'mi amigo'?",
+          "options": ["ともだちの わたし", "わたしの ともだち", "わたしを ともだち"],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "question": "Completa: がっこう__ せんせい (el profesor de la escuela)",
+          "options": ["の", "と", "を"],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "と: y, con",
+      "purpose": "と tiene dos usos: unir sustantivos ('A y B') y marcar a la persona con quien haces algo ('con A').",
+      "pattern": "A + と + B   /   persona + と + verbo",
+      "uses": [
+        "Unir sustantivos: ほんと ノート (libro y cuaderno).",
+        "Hacer algo con alguien: ともだちと いきます。",
+        "Comer o hablar juntos: せんせいと はなします。"
+      ],
+      "avoid": [
+        "No la uses para unir verbos ni frases: eso se hace con la forma て.",
+        "No la uses para unir adjetivos."
+      ],
+      "mistakes": [
+        "Intentar unir verbos con と: たべると のみます es incorrecto.",
+        "Olvidarla al decir 'con': ともだち いきます sin と no se entiende."
+      ],
+      "compareEs": "En español 'y' y 'con' son palabras distintas. En japonés ambas se resuelven con と, y el contexto dice si une cosas o personas.",
+      "tip": "と = 'y' entre cosas y 'con' con personas. No une acciones.",
+      "examples": [
+        { "ja": "ほんと ノート", "romaji": "hon to nooto", "es": "Un libro y un cuaderno." },
+        { "ja": "ともだちと いきます。", "romaji": "tomodachi to ikimasu.", "es": "Voy con un amigo." },
+        { "ja": "たべると のみます。", "romaji": "taberu to nomimasu.", "es": "(incorrecto)", "correct": false, "note": "と no une verbos; se usa la forma て." }
+      ],
+      "check": [
+        {
+          "type": "choice",
+          "question": "Completa: ともだち__ いきます。(Voy con un amigo)",
+          "options": ["を", "と", "の"],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "question": "¿Cuál une correctamente 'libro y cuaderno'?",
+          "options": ["ほんと ノート", "ほんの ノート", "ほんも ノート"],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}

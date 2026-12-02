@@ -1,0 +1,103 @@
+{
+ "lang": "zh",
+ "expressions": [
+  {
+   "id": "zh-jiayou",
+   "phrase": "加油",
+   "reading": "加油",
+   "romaji": "jiāyóu",
+   "literal": "Echar aceite",
+   "meaning": "¡Ánimo! / ¡Tú puedes!",
+   "register": "casual",
+   "useWhen": "Para animar a alguien antes de un examen, un partido o un trabajo difícil",
+   "avoidWith": [
+    "duelos o situaciones muy serias"
+   ],
+   "example": {
+    "t": "考试加油！",
+    "es": "¡Ánimo con el examen!"
+   }
+  },
+  {
+   "id": "zh-taihaole",
+   "phrase": "太好了",
+   "reading": "太好了",
+   "romaji": "tài hǎo le",
+   "literal": "Demasiado bueno",
+   "meaning": "¡Qué bien! / ¡Genial!",
+   "register": "casual",
+   "useWhen": "Para reaccionar con alegría a una buena noticia o a una propuesta",
+   "avoidWith": [],
+   "example": {
+    "t": "太好了！谢谢你。",
+    "es": "¡Qué bien! Gracias."
+   }
+  },
+  {
+   "id": "zh-meiwenti",
+   "phrase": "没问题",
+   "reading": "没问题",
+   "romaji": "méi wèntí",
+   "literal": "Sin problema",
+   "meaning": "claro / sin problema / vale",
+   "register": "neutral",
+   "useWhen": "Para aceptar una petición o confirmar que algo no es un problema",
+   "avoidWith": [],
+   "example": {
+    "t": "没问题，我来帮你。",
+    "es": "Claro, yo te ayudo."
+   }
+  },
+  {
+   "id": "zh-lihai",
+   "phrase": "厉害",
+   "reading": "厉害",
+   "romaji": "lìhai",
+   "literal": "Severo, feroz",
+   "meaning": "¡Impresionante! / ¡Qué bueno eres!",
+   "register": "casual",
+   "useWhen": "Para elogiar a alguien que hace algo muy bien",
+   "avoidWith": [
+    "situaciones muy formales"
+   ],
+   "example": {
+    "t": "你的中文真厉害！",
+    "es": "¡Tu chino es impresionante!"
+   }
+  },
+  {
+   "id": "zh-zhendema",
+   "phrase": "真的吗",
+   "reading": "真的吗",
+   "romaji": "zhēn de ma",
+   "literal": "¿De verdad?",
+   "meaning": "¿En serio?",
+   "register": "casual",
+   "useWhen": "Para reaccionar con sorpresa a lo que te cuentan",
+   "avoidWith": [
+    "situaciones muy formales"
+   ],
+   "example": {
+    "t": "真的吗？我不知道。",
+    "es": "¿En serio? No lo sabía."
+   }
+  },
+  {
+   "id": "zh-buhaoyisi",
+   "phrase": "不好意思",
+   "reading": "不好意思",
+   "romaji": "bù hǎoyìsi",
+   "literal": "No tengo cara para…",
+   "meaning": "disculpa / perdona / qué pena",
+   "register": "educado",
+   "useWhen": "Para llamar la atención con cortesía, pedir paso o disculparte por algo leve",
+   "avoidWith": [
+    "disculpas graves (se usa 对不起)"
+   ],
+   "example": {
+    "t": "不好意思，洗手间在哪儿？",
+    "es": "Disculpa, ¿dónde está el baño?"
+   }
+  }
+ ]
+}

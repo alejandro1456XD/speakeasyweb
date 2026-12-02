@@ -1,0 +1,133 @@
+{
+  "lessonId": "ja-lesson-12",
+  "title": "は y が: tema y sujeto",
+  "requiresUnit": "hira_yoon",
+
+  "vocab": [
+    { "ja": "わたし", "romaji": "watashi", "es": "yo", "usage": "Neutral; sirve para cualquier persona." },
+    { "ja": "あなた", "romaji": "anata", "es": "tú / usted", "usage": "Entre conocidos suele evitarse; se prefiere el apellido más さん." },
+    { "ja": "たなかさん", "romaji": "tanaka-san", "es": "el señor / la señora Tanaka", "usage": "さん se pega al apellido para ser cortés. Nunca se dice de uno mismo." },
+    { "ja": "せんせい", "romaji": "sensei", "es": "profesor / profesora", "usage": "También se usa para dirigirse a un maestro." },
+    { "ja": "がくせい", "romaji": "gakusei", "es": "estudiante", "usage": "Para decir que estudias: わたしは がくせいです。" },
+    { "ja": "だれ", "romaji": "dare", "es": "quién", "usage": "Como sujeto lleva が: だれが きますか。" },
+    { "ja": "なに", "romaji": "nani", "es": "qué", "usage": "Como sujeto también lleva が: なにが すきですか。" },
+    { "ja": "きます", "romaji": "kimasu", "es": "viene / vengo", "usage": "Verbo 'venir' en forma ます." },
+    { "ja": "みず", "romaji": "mizu", "es": "agua", "usage": "Bebida básica; se pide en cualquier lugar." },
+    { "ja": "てんき", "romaji": "tenki", "es": "clima / tiempo", "usage": "Para hablar del tiempo: てんきが いいです。" },
+    { "ja": "すき", "romaji": "suki", "es": "gustar / favorito", "usage": "Se usa con が: ~が すきです。" },
+    { "ja": "いい", "romaji": "ii", "es": "bueno / bien", "usage": "Adjetivo muy común: いい てんき, いいです。" }
+  ],
+
+  "kanji": [
+    { "char": "私", "meaning": "yo / privado", "onyomi": "シ", "kunyomi": "わたし", "word": "私", "wordReading": "わたし", "wordMeaning": "yo" },
+    { "char": "人", "meaning": "persona", "onyomi": "ジン・ニン", "kunyomi": "ひと", "word": "人", "wordReading": "ひと", "wordMeaning": "persona" },
+    { "char": "学", "meaning": "estudiar / aprender", "onyomi": "ガク", "kunyomi": "まな(ぶ)", "word": "学生", "wordReading": "がくせい", "wordMeaning": "estudiante" },
+    { "char": "生", "meaning": "vida / nacer", "onyomi": "セイ・ショウ", "kunyomi": "い(きる)・う(まれる)", "word": "先生", "wordReading": "せんせい", "wordMeaning": "profesor/a" },
+    { "char": "先", "meaning": "antes / adelante", "onyomi": "セン", "kunyomi": "さき", "word": "先生", "wordReading": "せんせい", "wordMeaning": "profesor/a (literalmente: 'nacido antes')" }
+  ],
+
+  "dialogue": [
+    { "scene": "Primer encuentro", "speaker": "A", "ja": "はじめまして。わたしは たなかです。", "romaji": "hajimemashite. watashi wa tanaka desu.", "es": "Mucho gusto. Soy Tanaka." },
+    { "speaker": "B", "ja": "はじめまして。わたしは さとうです。", "romaji": "hajimemashite. watashi wa satou desu.", "es": "Mucho gusto. Soy Sato." },
+    { "speaker": "A", "ja": "さとうさんは がくせいですか。", "romaji": "satou-san wa gakusei desu ka.", "es": "Sato, ¿eres estudiante?" },
+    { "speaker": "B", "ja": "はい、がくせいです。たなかさんは?", "romaji": "hai, gakusei desu. tanaka-san wa?", "es": "Sí, soy estudiante. ¿Y usted, Tanaka?" },
+    { "speaker": "A", "ja": "わたしは せんせいです。", "romaji": "watashi wa sensei desu.", "es": "Yo soy profesor." },
+
+    { "scene": "¿Quién viene hoy?", "speaker": "B", "ja": "きょうは だれが きますか。", "romaji": "kyou wa dare ga kimasu ka.", "es": "Hoy, ¿quién viene?" },
+    { "speaker": "A", "ja": "やまださんが きます。", "romaji": "yamada-san ga kimasu.", "es": "Viene Yamada." },
+    { "speaker": "B", "ja": "そうですか。きょうは てんきが いいです。", "romaji": "sou desu ka. kyou wa tenki ga ii desu.", "es": "Ah, ya veo. Hoy hace buen tiempo." }
+  ],
+
+  "exercises": [
+    {
+      "type": "choice",
+      "question": "Elige la partícula: やまださん__ きます。(¿Quién viene hoy? Viene Yamada.)",
+      "options": ["は", "が", "を"],
+      "answer": 1
+    },
+    {
+      "type": "choice",
+      "passage": "B: きょうは だれが きますか。\nA: やまださんが きます。",
+      "question": "¿Quién viene hoy?",
+      "options": ["Yamada", "Tanaka", "Sato"],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "¿Cómo se lee 私?",
+      "options": ["watashi", "hito", "gakusei"],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "¿Qué significa 先生?",
+      "options": ["profesor / profesora", "estudiante", "persona"],
+      "answer": 0
+    },
+    {
+      "type": "listen",
+      "audio": "きょうは てんきが いいです。",
+      "question": "¿Qué dice la frase?",
+      "options": ["Hoy hace buen tiempo.", "Hoy viene Yamada.", "Me gusta el agua."],
+      "answer": 0
+    },
+    {
+      "type": "listen",
+      "audio": "だれが きますか。",
+      "question": "¿Qué dice la frase?",
+      "options": ["¿Quién viene?", "¿Qué es esto?", "¿Dónde está el hotel?"],
+      "answer": 0
+    },
+    {
+      "type": "listen",
+      "audio": "みずが すきです。",
+      "question": "¿Qué dice la frase?",
+      "options": ["Me gusta el agua.", "Quiero agua, por favor.", "El agua está fría."],
+      "answer": 0
+    },
+    {
+      "type": "write",
+      "skill": "listen",
+      "audio": "わたしは がくせいです。",
+      "prompt": "Escribe en japonés lo que escuchas.",
+      "hint": "watashi wa gakusei desu",
+      "accept": ["わたしは がくせいです。", "わたしはがくせいです", "わたしは学生です", "私は学生です"]
+    },
+    {
+      "type": "write",
+      "prompt": "Escribe en japonés: 'Yo soy estudiante.'",
+      "hint": "watashi wa gakusei desu",
+      "accept": ["わたしは がくせいです。", "わたしはがくせいです", "わたしは学生です", "私は学生です"]
+    },
+    {
+      "type": "tiles",
+      "prompt": "¿Quién viene?",
+      "tiles": ["だれ", "が", "きます", "か", "は"],
+      "answer": ["だれ", "が", "きます", "か"]
+    },
+    {
+      "type": "tiles",
+      "prompt": "Yo soy Sato.",
+      "tiles": ["わたし", "は", "さとう", "です", "が"],
+      "answer": ["わたし", "は", "さとう", "です"]
+    },
+    {
+      "type": "speak",
+      "ja": "わたしは さとうです。",
+      "romaji": "watashi wa satou desu.",
+      "es": "Yo soy Sato."
+    },
+    {
+      "type": "speak",
+      "ja": "だれが きますか。",
+      "romaji": "dare ga kimasu ka.",
+      "es": "¿Quién viene?"
+    },
+    {
+      "type": "speak",
+      "ja": "みずが すきです。",
+      "romaji": "mizu ga suki desu.",
+      "es": "Me gusta el agua."
+    }
+  ]
+}

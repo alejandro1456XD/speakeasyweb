@@ -1,0 +1,123 @@
+{
+  "lessonId": "ja-lesson-01",
+  "title": "Saludos y respuestas cortas",
+  "requiresUnit": "hira_basic",
+
+  "vocab": [
+    { "ja": "おはよう", "romaji": "ohayō", "es": "buenos días", "usage": "Por la mañana, a cualquiera. Es lo primero que se dice al ver a alguien." },
+    { "ja": "こんにちは", "romaji": "konnichiwa", "es": "hola / buenas tardes", "usage": "Durante el día, al encontrarte con alguien." },
+    { "ja": "さようなら", "romaji": "sayōnara", "es": "adiós", "usage": "Formal. Se usa en el trabajo o cuando la despedida es larga." },
+    { "ja": "またね", "romaji": "matane", "es": "nos vemos", "usage": "Casual, con amigos o familia. No se usa con un jefe." },
+    { "ja": "おやすみ", "romaji": "oyasumi", "es": "buenas noches", "usage": "Solo al despedirte para dormir." },
+    { "ja": "おかえり", "romaji": "okaeri", "es": "bienvenido / bienvenida", "usage": "Se le dice a quien vuelve a casa. Es una forma cálida de recibir a alguien." },
+    { "ja": "はい", "romaji": "hai", "es": "sí", "usage": "Neutral y educado. Sirve en casi cualquier situación." },
+    { "ja": "うん", "romaji": "un", "es": "sí", "usage": "Casual. Con amigos suena natural; con un jefe suena demasiado informal." },
+    { "ja": "いいえ", "romaji": "iie", "es": "no", "usage": "Negación educada." },
+    { "ja": "ううん", "romaji": "ūn", "es": "no, no pasa nada", "usage": "Casual. Sirve para quitarle importancia a algo." },
+    { "ja": "すみません", "romaji": "sumimasen", "es": "perdón / disculpe", "usage": "Para pedir perdón por algo pequeño o para llamar la atención de alguien. Se usa mucho más que 'lo siento'." },
+    { "ja": "おつかれさま", "romaji": "otsukaresama", "es": "buen trabajo / gracias por tu esfuerzo", "usage": "Se dice al terminar el trabajo o al ver a alguien que llega cansado. No agradece algo específico." },
+    { "ja": "あした", "romaji": "ashita", "es": "mañana", "usage": "Para hablar del día siguiente." },
+    { "ja": "はやい", "romaji": "hayai", "es": "temprano / rápido", "usage": "Con 'はやいね' se comenta que alguien llegó o se levantó temprano." },
+    { "ja": "つかれた", "romaji": "tsukareta", "es": "estoy cansado", "usage": "Se dice al llegar a casa o al terminar algo. Es casual." },
+    { "ja": "ねむい", "romaji": "nemui", "es": "tengo sueño", "usage": "Casual. Se dice cuando tienes ganas de dormir." },
+    { "ja": "いきます", "romaji": "ikimasu", "es": "ir", "usage": "Forma educada del verbo ir. Con 'いきますか' se pregunta si alguien va." },
+    { "ja": "います", "romaji": "imasu", "es": "tener / estar (seres vivos)", "usage": "Para decir que alguien o un animal existe o está en algún lugar. Con animales, 'tener' es lo natural." },
+    { "ja": "みず", "romaji": "mizu", "es": "agua", "usage": "Palabra básica para ofrecer o pedir algo de tomar." },
+    { "ja": "ねこ", "romaji": "neko", "es": "gato", "usage": "Animal muy común en las conversaciones cotidianas." },
+    { "ja": "いい", "romaji": "ii", "es": "bien / bueno", "usage": "Muy usada para aprobar algo. 'いいね' equivale a 'qué bien'." },
+    { "ja": "そう", "romaji": "sō", "es": "ya veo / así es", "usage": "Respuesta casual para mostrar que entendiste o que te sorprendió algo." }
+  ],
+
+  "dialogue": [
+    { "scene": "Por la mañana, en casa", "speaker": "A", "ja": "おはよう。", "romaji": "ohayō.", "es": "Buenos días." },
+    { "speaker": "B", "ja": "おはよう。はやいね。", "romaji": "ohayō. hayai ne.", "es": "Buenos días. Qué temprano, ¿no?" },
+    { "speaker": "A", "ja": "うん。はやく おきた。", "romaji": "un. hayaku okita.", "es": "Sí. Me levanté temprano." },
+    { "speaker": "B", "ja": "はい、みず。", "romaji": "hai, mizu.", "es": "Toma, agua." },
+    { "speaker": "A", "ja": "いいね。", "romaji": "ii ne.", "es": "Qué bien." },
+
+    { "scene": "En la calle, por la tarde", "speaker": "A", "ja": "こんにちは。", "romaji": "konnichiwa.", "es": "Hola, buenas tardes." },
+    { "speaker": "B", "ja": "こんにちは。あ、すみません。", "romaji": "konnichiwa. a, sumimasen.", "es": "Hola. Ah, perdón. (B tropezó con A sin querer)" },
+    { "speaker": "A", "ja": "ううん、いいよ。", "romaji": "ūn, ii yo.", "es": "No, no pasa nada." },
+    { "speaker": "B", "ja": "ねこは いますか。", "romaji": "neko wa imasu ka.", "es": "¿Tienes gato?" },
+    { "speaker": "A", "ja": "はい、います。", "romaji": "hai, imasu.", "es": "Sí, tengo." },
+    { "speaker": "B", "ja": "そう。いいね。", "romaji": "sō. ii ne.", "es": "Ah, qué bien." },
+
+    { "scene": "Por la noche, al llegar a casa", "speaker": "A", "ja": "つかれた。", "romaji": "tsukareta.", "es": "Estoy cansado." },
+    { "speaker": "B", "ja": "おかえり。おつかれさま。", "romaji": "okaeri. otsukaresama.", "es": "Bienvenido. Buen trabajo." },
+    { "speaker": "A", "ja": "うん。ねむい。", "romaji": "un. nemui.", "es": "Sí. Tengo sueño." },
+    { "speaker": "B", "ja": "おやすみ。", "romaji": "oyasumi.", "es": "Buenas noches." },
+    { "speaker": "A", "ja": "おやすみ。", "romaji": "oyasumi.", "es": "Buenas noches." },
+
+    { "scene": "Al día siguiente, en la oficina, con un compañero que es amigo", "speaker": "A", "ja": "あした、いきますか。", "romaji": "ashita, ikimasu ka.", "es": "¿Vas mañana?" },
+    { "speaker": "B", "ja": "いいえ、いきません。", "romaji": "iie, ikimasen.", "es": "No, no voy." },
+    { "speaker": "A", "ja": "そう。さようなら。", "romaji": "sō. sayōnara.", "es": "Ah. Adiós." },
+    { "speaker": "B", "ja": "うん、またね。", "romaji": "un, matane.", "es": "Sí, nos vemos." }
+  ],
+
+  "exercises": [
+    {
+      "type": "choice",
+      "question": "¿Qué significa すみません?",
+      "options": ["Perdón", "Gracias", "Hola"],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "¿Cuál es la forma casual de decir 'sí'?",
+      "options": ["はい", "うん", "いいえ"],
+      "answer": 1
+    },
+    {
+      "type": "choice",
+      "question": "Te despides de tu jefe al terminar el día. ¿Qué dices?",
+      "options": ["さようなら", "またね", "おやすみ"],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "Por la mañana, alguien te dice おはよう. ¿Qué respondes?",
+      "options": ["おはよう", "おやすみ", "またね"],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "Alguien llega a casa cansado. ¿Qué le dices?",
+      "options": ["おかえり", "さようなら", "すみません"],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "¿Qué significa あした?",
+      "options": ["mañana", "ayer", "hoy"],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "Te preguntan ねこは いますか. ¿Qué significa?",
+      "options": ["¿Tienes gato?", "¿Dónde está el gato?", "¿Quieres agua?"],
+      "answer": 0
+    },
+    {
+      "type": "romaji",
+      "prompt": "おかえり",
+      "answer": "okaeri"
+    },
+    {
+      "type": "romaji",
+      "prompt": "こんにちは",
+      "answer": "konnichiwa"
+    },
+    {
+      "type": "tiles",
+      "prompt": "adiós",
+      "tiles": ["さ", "よ", "う", "な", "ら", "か"],
+      "answer": ["さ", "よ", "う", "な", "ら"]
+    },
+    {
+      "type": "tiles",
+      "prompt": "buenas noches",
+      "tiles": ["お", "や", "す", "み", "ま", "ね"],
+      "answer": ["お", "や", "す", "み"]
+    }
+  ]
+}

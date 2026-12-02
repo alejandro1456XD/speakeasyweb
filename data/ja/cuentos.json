@@ -1,0 +1,270 @@
+{
+  "stories": [
+    {
+      "id": "story-gato-jardin",
+      "title": "El gato del jardín",
+      "requiresUnit": "hira_basic",
+      "lines": [
+        { "ja": "そらは あおい。", "romaji": "sora wa aoi.", "es": "El cielo está azul." },
+        { "ja": "にわに ねこ いた。", "romaji": "niwa ni neko ita.", "es": "Había un gato en el jardín." },
+        { "ja": "ねこは ひるねを する。", "romaji": "neko wa hirune o suru.", "es": "El gato hace la siesta." },
+        { "ja": "そして ねこは ねた。", "romaji": "soshite neko wa neta.", "es": "Y luego el gato se durmió." },
+        { "ja": "おわり。", "romaji": "owari.", "es": "Fin." }
+      ],
+      "questions": [
+        {
+          "text": "¿Qué hizo el gato al final?",
+          "options": ["Se durmió", "Se fue a casa", "Comió pescado"],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "story-llamada",
+      "title": "Una llamada",
+      "requiresUnit": "hira_dakuten",
+      "lines": [
+        { "ja": "でんわが なる。", "romaji": "denwa ga naru.", "es": "Suena el teléfono." },
+        { "ja": "はい、もしもし。", "romaji": "hai, moshimoshi.", "es": "Sí, ¿diga?" },
+        { "ja": "ともだちの こえ。", "romaji": "tomodachi no koe.", "es": "La voz de un amigo." },
+        { "ja": "「げんき？」", "romaji": "\"genki?\"", "es": "¿Cómo estás?" },
+        { "ja": "「うん、げんき。」", "romaji": "\"un, genki.\"", "es": "Sí, bien." }
+      ],
+      "questions": [
+        {
+          "text": "¿Quién llamó?",
+          "options": ["Un amigo", "Un vecino", "La madre"],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "story-urashima",
+      "title": "Urashima Taro",
+      "requiresUnit": "hira_dakuten",
+      "lines": [
+        { "ja": "うみの ちかくに うらしまたろうという わかものが いました。", "romaji": "umi no chikaku ni urashima taro to iu wakamono ga imashita.", "es": "Cerca del mar vivía un joven llamado Urashima Taro." },
+        { "ja": "うらしまたろうは まいにち うみで つりを して いました。", "romaji": "urashima taro wa mainichi umi de tsuri o shite imashita.", "es": "Urashima Taro pescaba en el mar todos los días." },
+        { "ja": "ある ひ、こどもたちが かめを いじめて いました。", "romaji": "aru hi, kodomotachi ga kame o ijimete imashita.", "es": "Un día, unos niños molestaban a una tortuga." },
+        { "ja": "うらしまたろうは かめを たすけて、「もう いじめては いけないよ。」と いいました。", "romaji": "urashima taro wa kame o tasukete, \"mō ijimete wa ikenai yo.\" to iimashita.", "es": "Urashima salvó a la tortuga y dijo: «Ya no la molesten»." },
+        { "ja": "つぎの ひ、かめが なみの あいだから でて きました。", "romaji": "tsugi no hi, kame ga nami no aida kara dete kimashita.", "es": "Al día siguiente, la tortuga salió de entre las olas." },
+        { "ja": "「たすけて くれて ありがとう。おれいに うみの そこへ ごあんない します。」", "romaji": "\"tasukete kurete arigatō. orei ni umi no soko e goannai shimasu.\"", "es": "«Gracias por ayudarme. Como agradecimiento, te llevaré al fondo del mar»." },
+        { "ja": "うらしまたろうは かめの せなかに のり、うみの そこへ いきました。", "romaji": "urashima taro wa kame no senaka ni notte, umi no soko e ikimashita.", "es": "Urashima subió a la espalda de la tortuga y fueron al fondo del mar." },
+        { "ja": "うみの そこには きれいな おしろが ありました。", "romaji": "umi no soko ni wa kirei na oshiro ga arimashita.", "es": "En el fondo del mar había un castillo hermoso." },
+        { "ja": "おひめさまが たべものと のみものを だして、おもてなしを しました。", "romaji": "ohimesama ga tabemono to nomimono o dashite, omotenashi o shimashita.", "es": "La princesa sirvió comida y bebida y lo recibió con mucha hospitalidad." },
+        { "ja": "さかなたちの おどりを みて、うらしまたろうは たのしい まいにちを すごしました。", "romaji": "sakana-tachi no odori o mite, urashima taro wa tanoshii mainichi o sugoshimashita.", "es": "Viendo la danza de los peces, Urashima pasó días muy felices." },
+        { "ja": "ある ひ、うらしまたろうは いえが こいしく なりました。", "romaji": "aru hi, urashima taro wa ie ga koishiku narimashita.", "es": "Un día, Urashima extrañó su casa." },
+        { "ja": "おひめさまは おみやげに はこを わたして、「あけては いけません。」と いいました。", "romaji": "ohimesama wa omiyage ni hako o watashite, \"akete wa ikemasen.\" to iimashita.", "es": "La princesa le dio una caja de regalo y le dijo: «No la abras»." },
+        { "ja": "うらしまたろうは うちに かえりましたが、むらの ようすが ぜんぜん ちがいます。", "romaji": "urashima taro wa uchi ni kaerimashita ga, mura no yōsu ga zenzen chigaimasu.", "es": "Urashima volvió a casa, pero el pueblo era completamente distinto." },
+        { "ja": "だれも しらない ひとばかり。ながい あいだ、りくでは じかんが すぎて いたのです。", "romaji": "dare mo shiranai hito bakari. nagai aida, riku de wa jikan ga sugite ita no desu.", "es": "Solo había gente que no conocía. Mientras él estuvo abajo, en tierra habían pasado muchísimos años." },
+        { "ja": "そして うらしまたろうは はこを あけて しまいました。", "romaji": "komatta urashima taro wa, hako o akete shimaimashita.", "es": "Preocupado, Urashima abrió la caja." },
+        { "ja": "すると なかから しろい けむりが もくもくと でて、うらしまたろうは おじいさんに なりました。", "romaji": "suru to naka kara shiroi kemuri ga mokumoku to dete, urashima taro wa ojiisan ni natte shimaimashita.", "es": "De pronto salió humo blanco de la caja y Urashima se volvió un anciano." }
+      ],
+      "questions": [
+        {
+          "text": "¿Quién era Urashima Taro?",
+          "options": ["Un joven pescador", "Un príncipe", "Un anciano sabio"],
+          "answer": 0
+        },
+        {
+          "text": "¿Por qué la tortuga llevó a Urashima al palacio?",
+          "options": ["Porque él la había ayudado", "Porque quería pescar", "Porque tenía hambre"],
+          "answer": 0
+        },
+        {
+          "text": "¿Dónde estaba ubicado el palacio?",
+          "options": ["En la playa", "En el campo", "En el fondo del mar"],
+          "answer": 2
+        },
+        {
+          "text": "¿Cuánto tiempo pasó en tierra mientras él estuvo en el palacio?",
+          "options": ["Un día", "Muchísimos años", "Una semana"],
+          "answer": 1
+        },
+        {
+          "text": "¿Qué pasó cuando Urashima abrió la caja?",
+          "options": ["Se volvió un anciano", "Encontró mucho oro", "Voló como un pájaro"],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "story-issunboshi",
+      "title": "Issunboshi",
+      "requiresUnit": "hira_yoon",
+      "lines": [
+        { "ja": "むかし むかし、こどもが いない おじいさんと おばあさんが いました。", "romaji": "mukashi mukashi, kodomo ga inai ojiisan to obaasan ga imashita.", "es": "Hace mucho tiempo vivían un anciano y una anciana que no tenían hijos." },
+        { "ja": "かみさまに おねがいを すると、ちいさな おとこのこが うまれました。", "romaji": "kamisama ni onegai o suru to, chiisana otokonoko ga umaremashita.", "es": "Le pidieron un deseo a los dioses y nació un niño del tamaño de un dedo." },
+        { "ja": "なまえは いっすんぼうしです。", "romaji": "namae wa issunboshi desu.", "es": "Se llama Issunboshi, «el de un dedo de alto»." },
+        { "ja": "いっすんぼうしは とても げんきな こです。", "romaji": "issunboshi wa totemo genki na ko desu.", "es": "Issunboshi es un niño muy animado." },
+        { "ja": "ある ひ、いっすんぼうしは みやこへ いきたいと いいました。", "romaji": "aru hi, issunboshi wa miyako e ikitai to iimashita.", "es": "Un día dijo que quería ir a la capital." },
+        { "ja": "はりを かたなにして、おわんの ふねに のって かわを のぼりました。", "romaji": "hari o katana ni shite, owan no fune ni notte kawa o noborimashita.", "es": "Con una aguja como espada, subió por el río en un cuenco." },
+        { "ja": "みやこに ついた いっすんぼうしは だいじんの いえで はたらく ことに なりました。", "romaji": "miyako ni tsuita issunboshi wa daijin no ie de hataraku koto ni narimashita.", "es": "Al llegar a la capital, empezó a trabajar en la casa de un ministro." },
+        { "ja": "ある ひ、おにが おひめさまを さらいました。", "romaji": "aru hi, oni ga ohimesama o saraimashita.", "es": "Un día, un oni raptó a la princesa." },
+        { "ja": "いっすんぼうしは おにの くちに とびこみ、かたなで おなかを ちくちく。", "romaji": "issunboshi wa oni no kuchi ni tobikomi, katana de onaka o chikuchiku.", "es": "Issunboshi saltó a la boca del oni y le pinchó la barriga una y otra vez." },
+        { "ja": "おには いたくて にげて いきました。", "romaji": "oni wa itakute nigete ikimashita.", "es": "El oni, con dolor, huyó." },
+        { "ja": "おひめさまは いっすんぼうしに かんしゃして、ありがとうと いいました。", "romaji": "ohimesama wa issunboshi ni kansha shite, arigatou to iimashita.", "es": "La princesa le agradeció a Issunboshi." },
+        { "ja": "やがて いっすんぼうしは りっぱな わかものに なり、おひめさまと けっこんしました。", "romaji": "yagate issunboshi wa rippa na wakamono ni nari, ohimesama to kekkon shimashita.", "es": "Con el tiempo se volvió un joven valiente y se casó con la princesa." }
+      ],
+      "questions": [
+        {
+          "text": "¿Cómo era Issunboshi?",
+          "options": ["Muy pequeño, del tamaño de un dedo", "Un gigante", "Un gato"],
+          "answer": 0
+        },
+        {
+          "text": "¿En qué viajó Issunboshi a la capital?",
+          "options": ["En un cuenco", "En un caballo", "En un barco grande"],
+          "answer": 0
+        },
+        {
+          "text": "¿Quién rescató a la princesa?",
+          "options": ["Issunboshi", "El abuelo", "El ministro"],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "story-momotaro",
+      "title": "Momotaro",
+      "requiresUnit": "hira_yoon",
+      "lines": [
+        { "ja": "むかし、おばあさんが かわで おおきな ももを ひろいました。", "romaji": "mukashi, obaasan ga kawa de ookina momo o hiroimashita.", "es": "Hace mucho, una anciana encontró un gran melocotón en el río." },
+        { "ja": "ももの なかから かわいい おとこのこが でて きました。", "romaji": "momo no naka kara kawaii otokonoko ga dete kimashita.", "es": "De dentro salió un niño muy lindo." },
+        { "ja": "ふたりは その こを ももたろうと よびました。", "romaji": "futari wa sono ko o momotaro to yobimashita.", "es": "Los dos lo llamaron Momotaro." },
+        { "ja": "おには むらの ひとびとに ひどい ことを しました。", "romaji": "oni wa mura no hitobito ni hidoi koto o shimashita.", "es": "Los oni hacían daño a la gente del pueblo." },
+        { "ja": "ももたろうは おにを たおしに いく ことに しました。", "romaji": "momotaro wa oni o taoshi ni iku koto ni shimashita.", "es": "Momotaro decidió ir a vencer a los oni." },
+        { "ja": "おばあさんは ももたろうに きびだんごを もたせました。", "romaji": "obaasan wa momotaro ni kibidango o motasemashita.", "es": "La abuela le dio dango de mijo para el camino." },
+        { "ja": "いぬ、さる、きじが いっしょに いきました。", "romaji": "inu, saru, kiji ga isshoni ikimashita.", "es": "Un perro, un mono y un faisán lo acompañaron." },
+        { "ja": "ももたろうは きびだんごを あげて、みんなを なかまに しました。", "romaji": "momotaro wa kibidango o agete, minna o nakama ni shimashita.", "es": "Momotaro les dio dango y los hizo sus compañeros." },
+        { "ja": "しまに つくと、おにたちは こわがって あやまりました。", "romaji": "shima ni tsuku to, oni-tachi wa kowagatte ayamarimashita.", "es": "Al llegar a la isla, los oni, asustados, pidieron perdón." },
+        { "ja": "ももたろうは おにを ゆるして、たからものを もらいました。", "romaji": "momotaro wa oni o yurushite, takaramono o morimashita.", "es": "Momotaro los perdonó y recibió sus tesoros." },
+        { "ja": "みんなは たからものを もって いえに かえり、とても よろこびました。", "romaji": "minna wa takaramono o motte ie ni kaeri, totemo yorokobimashita.", "es": "Todos volvieron a casa con los tesoros y se pusieron muy contentos." }
+      ],
+      "questions": [
+        {
+          "text": "¿Dónde consiguió la abuela el melocotón?",
+          "options": ["En la playa", "En el lago", "En el río"],
+          "answer": 2
+        },
+        {
+          "text": "¿Por qué llamaron al niño Momotaro?",
+          "options": ["Porque salió de un melocotón", "Porque era muy alto", "Porque le gustaban los melones"],
+          "answer": 0
+        },
+        {
+          "text": "¿Por qué Momotaro decidió ir a atacar a los diablos?",
+          "options": ["Porque los oni hacían daño al pueblo", "Porque quería dinero", "Porque quería jugar"],
+          "answer": 0
+        },
+        {
+          "text": "¿Qué le dieron los abuelos a Momotaro antes de ir a la isla?",
+          "options": ["Dango de mijo", "Arroz", "Sopa"],
+          "answer": 0
+        },
+        {
+          "text": "¿Qué animales encontró Momotaro en el camino?",
+          "options": ["Perro, mono y faisán", "Gato, vaca y rana", "Zorro, oso y conejo"],
+          "answer": 0
+        },
+        {
+          "text": "Cuando los oni pidieron perdón, ¿qué les dijo Momotaro?",
+          "options": ["Que no volvieran a hacer daño", "Que le dieran todo su oro", "Que se fueran del país"],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "story-kasajizou",
+      "title": "Kasajizou",
+      "requiresUnit": "hira_yoon",
+      "lines": [
+        { "ja": "むかし、まずしい おじいさんと おばあさんが いました。", "romaji": "mukashi, mazushii ojiisan to obaasan ga imashita.", "es": "Hace mucho vivían un anciano y una anciana muy pobres." },
+        { "ja": "ふたりは かさを つくって、まちで うりに いきました。", "romaji": "futari wa kasa o tsukutte, machi de uri ni ikimashita.", "es": "Hicieron sombreros y fueron a venderlos al pueblo." },
+        { "ja": "でも なかなか うれませんでした。", "romaji": "demo nakanaka uremasen deshita.", "es": "Pero no los vendían con facilidad." },
+        { "ja": "かえりみちで、ゆきの なかに じぞうさまが ろくたい たって いました。", "romaji": "kaerimichi de, yuki no naka ni jizousama ga rokutai tatte imashita.", "es": "En el camino de vuelta vieron seis estatuas de Jizo bajo la nieve." },
+        { "ja": "おじいさんは かわいそうに おもって、かさを ぜんぶ かぶせて あげました。", "romaji": "ojiisan wa kawaisō ni omotte, kasa o zenbu kabusete agemashita.", "es": "El anciano sintió lástima y les puso todos los sombreros." },
+        { "ja": "いえに かえると、おしょうがつの ものは なにも ありません。", "romaji": "ie ni kaeru to, oshōgatsu no mono wa nani mo arimasen.", "es": "Al llegar a casa, no había nada para el Año Nuevo." },
+        { "ja": "おばあさんは わらって いいました。「じぞうさまに あげたのなら、いいですよ。」", "romaji": "obaasan wa warratte iimashita. \"jizousama ni ageta no nara, ii desu yo.\"", "es": "La abuela sonrió y dijo: «Si se lo diste a los Jizo, está bien»." },
+        { "ja": "その よる、じぞうさまが やって きて、おこめや おかねを おいて いきました。", "romaji": "sono yoru, jizousama ga yatte kite, okome ya okane o oite ikimashita.", "es": "Esa noche los Jizo llegaron y dejaron arroz y dinero." },
+        { "ja": "おじいさんと おばあさんは びっくり して、とても しあわせに なりました。", "romaji": "ojiisan to obaasan wa bikkuri shite, totemo shiawase ni narimashita.", "es": "El anciano y la anciana se sorprendieron y fueron muy felices." }
+      ],
+      "questions": [
+        {
+          "text": "¿Por qué los abuelitos decidieron hacer sombreros?",
+          "options": ["Porque eran muy pobres y necesitaban dinero", "Para regalárselos al rey", "Porque era su pasatiempo"],
+          "answer": 0
+        },
+        {
+          "text": "¿Qué pasó cuando el abuelito fue a vender los sombreros?",
+          "options": ["Los vendió todos rápido", "No vendió ninguno", "Los cambió por comida"],
+          "answer": 1
+        },
+        {
+          "text": "¿Qué hizo el abuelito cuando vio a los seis Jizo en el camino?",
+          "options": ["Les dio los sombreros", "Se fue corriendo", "Los llevó al mercado"],
+          "answer": 0
+        },
+        {
+          "text": "¿Por qué la abuelita estaba contenta aunque no había nada para el Año Nuevo?",
+          "options": ["Porque el abuelito había ayudado a los Jizo", "Porque ya tenía dinero", "Porque no le importaba el Año Nuevo"],
+          "answer": 0
+        },
+        {
+          "text": "¿Qué llevaron los Jizo a la casa de los abuelitos?",
+          "options": ["Arroz y dinero", "Un barco", "Flores"],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "story-tsuru",
+      "title": "Tsuru no ongaeshi",
+      "requiresUnit": "hira_yoon",
+      "lines": [
+        { "ja": "むかしむかし、まずしい わかい きこりが いました。", "romaji": "mukashi mukashi, mazushii wakai kikori ga imashita.", "es": "Hace mucho tiempo vivía un joven leñador muy pobre." },
+        { "ja": "ある ふゆの ひ、もりで けがを した つるを みつけました。", "romaji": "aru fuyu no hi, mori de kega o shita tsuru o mitsukemashita.", "es": "Un día de invierno, en el bosque encontró una grulla herida." },
+        { "ja": "きこりは つるを かわいそうに おもって、いえに つれて かえり、けがを なおして あげました。", "romaji": "kikori wa tsuru o kawaisō ni omotte, ie ni tsurete kaeri, kega o naoshite agemashita.", "es": "Sintió lástima, la llevó a su casa y le curó la herida." },
+        { "ja": "つるは げんきに なって、そらへ とびたちました。", "romaji": "tsuru wa genki ni natte, sora e tobitachimashita.", "es": "La grulla se recuperó y salió volando al cielo." },
+        { "ja": "その よる、とても うつくしい おんなの ひとが たずねて きました。", "romaji": "sono yoru, totemo utsukushii onna no hito ga tazunete kimashita.", "es": "Esa noche llegó una mujer muy hermosa." },
+        { "ja": "「わたしを およめさんに して ください。」", "romaji": "\"watashi o oyomesan ni shite kudasai.\"", "es": "«Por favor, cásese conmigo»." },
+        { "ja": "きこりは よろこんで けっこんしました。", "romaji": "kikori wa yorokonde kekkon shimashita.", "es": "El leñador aceptó con alegría y se casaron." },
+        { "ja": "おんなは まいにち はたを おりました。", "romaji": "onna wa mainichi hata o orimashita.", "es": "Ella tejía telas todos los días." },
+        { "ja": "「けっして みては いけません。」", "romaji": "\"kesshite mite wa ikemasen.\"", "es": "«Nunca mires mientras tejo»." },
+        { "ja": "その きれいな ぬのは、まちで たかく うれました。", "romaji": "sono kirei na nuno wa, machi de takaku uremashita.", "es": "Aquella tela tan bonita se vendió muy cara en el pueblo." },
+        { "ja": "しかし、おんなは だんだん やせて いきました。", "romaji": "shikashi, onna wa dandan yasete ikimashita.", "es": "Pero ella fue adelgazando poco a poco." },
+        { "ja": "ある ひ、きこりは がまんできず、はたの へやを のぞいて しまいました。", "romaji": "aru hi, kikori wa gamandekizu, hata no heya o nozoite shimaimashita.", "es": "Un día el leñador no aguantó más y miró dentro del cuarto del telar." },
+        { "ja": "そこには おおきな つるが いて、じぶんの むねの はねを ぬいて いました。", "romaji": "soko ni wa ookina tsuru ga ite, jibun no mune no hane o nuite imashita.", "es": "Allí había una grulla enorme que se arrancaba sus propias plumas del pecho." },
+        { "ja": "つるは かなしそうに いいました。「ぜんぶ あなたを たすける ため でした。」", "romaji": "tsuru wa kanashisō ni iimashita. \"zenbu anata o tasukeru tame deshita.\"", "es": "La grulla dijo con tristeza: «Todo fue para ayudarte»." },
+        { "ja": "そして つるは あおい そらへ とんで いって、もう もどって きませんでした。", "romaji": "soshite tsuru wa aoi sora e tonde itte, mō modotte kimasen deshita.", "es": "Y la grulla voló al cielo azul y nunca regresó." }
+      ],
+      "questions": [
+        {
+          "text": "¿Qué hizo el joven leñador cuando encontró a la grulla herida?",
+          "options": ["La curó y la llevó a su casa", "La vendió en el mercado", "La dejó en el bosque"],
+          "answer": 0
+        },
+        {
+          "text": "¿Quién visitó la casa del joven?",
+          "options": ["Una abuelita", "Una hermosa joven", "Una niña", "Una señora"],
+          "answer": 1
+        },
+        {
+          "text": "¿Por qué empezó a tejer la esposa?",
+          "options": ["Para ayudar a su esposo, que era pobre", "Porque quería ser famosa", "Porque tenía frío"],
+          "answer": 0
+        },
+        {
+          "text": "¿Por qué la esposa se adelgazaba cada vez que tejía?",
+          "options": ["Porque se quitaba sus plumas para tejer", "Porque no comía", "Porque estaba enferma"],
+          "answer": 0
+        },
+        {
+          "text": "¿Qué pasó cuando el joven supo la verdad sobre su esposa?",
+          "options": ["Ella se convirtió en grulla y voló lejos", "Ella se quedó con él para siempre", "Ella se fue a la ciudad"],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}

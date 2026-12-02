@@ -1,0 +1,291 @@
+{
+ "lessonId": "zh-lesson-01",
+ "title": "Saludos y cortesía",
+ "requiresUnit": "zh_numbers",
+ "vocab": [
+  {
+   "t": "你好",
+   "romaji": "nǐ hǎo",
+   "es": "hola",
+   "usage": "El saludo básico para cualquier hora y persona."
+  },
+  {
+   "t": "您好",
+   "romaji": "nín hǎo",
+   "es": "hola (respetuoso)",
+   "usage": "Con personas mayores, profesores o clientes. 您 es el 'tú' respetuoso."
+  },
+  {
+   "t": "早上好",
+   "romaji": "zǎoshang hǎo",
+   "es": "buenos días",
+   "usage": "Solo por la mañana."
+  },
+  {
+   "t": "晚安",
+   "romaji": "wǎn'ān",
+   "es": "buenas noches",
+   "usage": "Para despedirte antes de dormir."
+  },
+  {
+   "t": "谢谢",
+   "romaji": "xièxie",
+   "es": "gracias",
+   "usage": "Sirve en casi cualquier situación."
+  },
+  {
+   "t": "不客气",
+   "romaji": "bú kèqi",
+   "es": "de nada",
+   "usage": "Respuesta a 谢谢. Literalmente: 'no seas formal'."
+  },
+  {
+   "t": "对不起",
+   "romaji": "duìbuqǐ",
+   "es": "perdón / lo siento",
+   "usage": "Para disculpas de verdad."
+  },
+  {
+   "t": "没关系",
+   "romaji": "méi guānxi",
+   "es": "no pasa nada",
+   "usage": "Respuesta a una disculpa."
+  },
+  {
+   "t": "再见",
+   "romaji": "zàijiàn",
+   "es": "adiós",
+   "usage": "Literalmente: 'nos vemos de nuevo'."
+  },
+  {
+   "t": "对",
+   "romaji": "duì",
+   "es": "correcto / sí",
+   "usage": "Para confirmar algo. El chino no tiene un 'sí' simple: se repite el verbo o se dice 对."
+  },
+  {
+   "t": "不",
+   "romaji": "bù",
+   "es": "no",
+   "usage": "Niega verbos y adjetivos: 不好 'no está bien'."
+  },
+  {
+   "t": "好",
+   "romaji": "hǎo",
+   "es": "bien / de acuerdo",
+   "usage": "Para aceptar algo: 好！ 'vale'."
+  }
+ ],
+ "dialogue": [
+  {
+   "scene": "Con un profesor",
+   "speaker": "A",
+   "t": "您好！",
+   "romaji": "nín hǎo!",
+   "es": "¡Buenos días! (respetuoso)"
+  },
+  {
+   "speaker": "B",
+   "t": "你好！早上好！",
+   "romaji": "nǐ hǎo! zǎoshang hǎo!",
+   "es": "¡Hola! ¡Buenos días!"
+  },
+  {
+   "scene": "Una disculpa",
+   "speaker": "A",
+   "t": "对不起！",
+   "romaji": "duìbuqǐ!",
+   "es": "¡Perdón!"
+  },
+  {
+   "speaker": "B",
+   "t": "没关系。",
+   "romaji": "méi guānxi.",
+   "es": "No pasa nada."
+  },
+  {
+   "speaker": "A",
+   "t": "谢谢！",
+   "romaji": "xièxie!",
+   "es": "¡Gracias!"
+  },
+  {
+   "speaker": "B",
+   "t": "不客气。",
+   "romaji": "bú kèqi.",
+   "es": "De nada."
+  },
+  {
+   "speaker": "A",
+   "t": "再见！",
+   "romaji": "zàijiàn!",
+   "es": "¡Adiós!"
+  },
+  {
+   "speaker": "B",
+   "t": "再见！",
+   "romaji": "zàijiàn!",
+   "es": "¡Adiós!"
+  },
+  {
+   "scene": "Por la noche",
+   "speaker": "A",
+   "t": "晚安！",
+   "romaji": "wǎn'ān!",
+   "es": "¡Buenas noches!"
+  },
+  {
+   "speaker": "B",
+   "t": "晚安！",
+   "romaji": "wǎn'ān!",
+   "es": "¡Buenas noches!"
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "question": "¿Qué significa 谢谢?",
+   "options": [
+    "gracias",
+    "perdón",
+    "adiós"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "choice",
+   "question": "¿Cómo responderías a 谢谢?",
+   "options": [
+    "不客气",
+    "对不起",
+    "晚安"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "choice",
+   "question": "¿Qué saludo usarías con un profesor?",
+   "options": [
+    "您好",
+    "再见",
+    "没关系"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "romaji",
+   "prompt": "谢谢",
+   "answer": "xièxie"
+  },
+  {
+   "type": "romaji",
+   "prompt": "再见",
+   "answer": "zàijiàn"
+  },
+  {
+   "type": "romaji",
+   "prompt": "你好",
+   "answer": "nǐ hǎo"
+  },
+  {
+   "type": "tiles",
+   "prompt": "gracias",
+   "tiles": [
+    "谢",
+    "谢",
+    "你",
+    "好"
+   ],
+   "answer": [
+    "谢",
+    "谢"
+   ]
+  },
+  {
+   "type": "tiles",
+   "prompt": "hola",
+   "tiles": [
+    "你",
+    "好",
+    "们"
+   ],
+   "answer": [
+    "你",
+    "好"
+   ]
+  },
+  {
+   "type": "write",
+   "prompt": "Escribe en chino: 'adiós'",
+   "hint": "zàijiàn",
+   "accept": [
+    "再见"
+   ]
+  },
+  {
+   "type": "write",
+   "prompt": "Escribe lo que escuchas",
+   "audio": "谢谢",
+   "accept": [
+    "谢谢"
+   ]
+  },
+  {
+   "type": "listen",
+   "audio": "你好",
+   "question": "¿Qué escuchaste?",
+   "options": [
+    "hola",
+    "gracias",
+    "adiós"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "audio": "对不起",
+   "question": "¿Qué escuchaste?",
+   "options": [
+    "de nada",
+    "perdón",
+    "buenas noches"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "listen",
+   "audio": "晚安",
+   "question": "¿Cuándo se dice?",
+   "options": [
+    "Al despedirte para dormir",
+    "Por la mañana",
+    "Al llegar"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "speak",
+   "t": "你好！",
+   "romaji": "nǐ hǎo!",
+   "es": "¡Hola!"
+  },
+  {
+   "type": "speak",
+   "t": "谢谢。",
+   "romaji": "xièxie.",
+   "es": "Gracias."
+  },
+  {
+   "type": "speak",
+   "t": "对不起。",
+   "romaji": "duìbuqǐ.",
+   "es": "Perdón."
+  },
+  {
+   "type": "speak",
+   "t": "再见！",
+   "romaji": "zàijiàn!",
+   "es": "¡Adiós!"
+  }
+ ]
+}

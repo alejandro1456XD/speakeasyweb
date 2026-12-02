@@ -1,0 +1,126 @@
+{
+  "id": "desu-ka",
+  "title": "です y か",
+
+  "blocks": [
+    {
+      "title": "です: decir 'es', 'soy', 'está'",
+      "purpose": "です cierra una frase de forma cortés y sirve para decir quién o qué es algo. Se pronuncia casi 'des': la u final se oye muy poco.",
+      "pattern": "A + は + B + です",
+      "uses": [
+        "Presentarte o identificar a alguien: わたしは がくせいです。",
+        "Decir qué es algo: たなかさんは せんせいです。",
+        "Cerrar una frase con adjetivo de forma cortés: てんきが いいです。"
+      ],
+      "avoid": [
+        "No la pongas después de un verbo en forma ます: たべますです es incorrecto.",
+        "No la uses para decir dónde está algo: para eso se usan いきます, います o あります."
+      ],
+      "mistakes": [
+        "Intentar cambiarla según la persona. です es igual para yo, tú, él y ellos.",
+        "Pronunciar la u final con fuerza. Suena 'dess', casi sin la u.",
+        "Pensar que es un verbo conjugable como los demás. Aquí solo se usa en su forma cortés."
+      ],
+      "compareEs": "En español 'ser' cambia según la persona: soy, eres, es. En japonés です no cambia nunca, así que la frase queda igual para cualquier sujeto; el contexto dice quién es.",
+      "tip": "です es el punto final cortés de una frase de 'A es B'.",
+      "examples": [
+        { "ja": "わたしは がくせいです。", "romaji": "watashi wa gakusei desu.", "es": "Yo soy estudiante." },
+        { "ja": "たなかさんは せんせいです。", "romaji": "tanaka-san wa sensei desu.", "es": "El señor Tanaka es profesor." },
+        { "ja": "たべますです。", "romaji": "tabemasu desu.", "es": "(incorrecto)", "correct": false, "note": "ます ya es cortés; no se agrega です después." }
+      ],
+      "check": [
+        {
+          "type": "choice",
+          "question": "¿Qué hace です en わたしは がくせいです?",
+          "options": ["Marca el tema", "Cierra la frase como 'soy'", "Marca el objeto"],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "question": "Completa: たなかさんは せんせい__。",
+          "options": ["か", "です", "を"],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "じゃありません: decir 'no es'",
+      "purpose": "La forma negativa de です es ではありません, y en la conversación diaria se dice じゃありません. Significa 'no es' o 'no soy'.",
+      "pattern": "A + は + B + じゃありません",
+      "uses": [
+        "Negar una identidad: わたしは せんせいじゃありません。",
+        "Corregir algo con cortesía: いいえ、がくせいじゃありません。",
+        "Registro más formal (cartas, discursos): がくせいではありません。"
+      ],
+      "avoid": [
+        "No la mezcles con です: せんせいですない es incorrecto.",
+        "En escritura formal prefiere ではありません; じゃありません es más hablado."
+      ],
+      "mistakes": [
+        "Agregar です al final: じゃありませんです no existe.",
+        "Olvidar que la negación no cambia la partícula: sigue siendo は."
+      ],
+      "compareEs": "En español la negación va antes del verbo ('no soy'). En japonés se añade al final, en lugar de です, y el resto de la frase queda igual.",
+      "tip": "Cambia です por じゃありません y la frase pasa a negativa.",
+      "examples": [
+        { "ja": "わたしは せんせいじゃありません。", "romaji": "watashi wa sensei ja arimasen.", "es": "Yo no soy profesor." },
+        { "ja": "さとうさんは がくせいではありません。", "romaji": "satou-san wa gakusei dewa arimasen.", "es": "Sato no es estudiante." },
+        { "ja": "せんせいですない。", "romaji": "sensei desu nai.", "es": "(incorrecto)", "correct": false, "note": "Se reemplaza です: せんせいじゃありません。" }
+      ],
+      "check": [
+        {
+          "type": "choice",
+          "question": "¿Cómo se dice 'No soy estudiante'?",
+          "options": ["がくせいです。", "がくせいじゃありません。", "がくせいですか。"],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "question": "¿Cuál es la versión más formal?",
+          "options": ["じゃありません", "ではありません"],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "title": "か: convertir la frase en pregunta",
+      "purpose": "か se pone al final de la frase y la convierte en pregunta. No hace falta cambiar el orden de las palabras ni usar el signo de interrogación.",
+      "pattern": "frase cortés + か",
+      "uses": [
+        "Preguntas de sí o no: さとうさんは がくせいですか。",
+        "Con palabras de pregunta: だれが きますか。",
+        "Para responder: はい (sí) o いいえ (no): はい、がくせいです。"
+      ],
+      "avoid": [
+        "No la pongas en medio de la frase: siempre va al final.",
+        "No cambies el orden de las palabras como en español: el orden queda igual."
+      ],
+      "mistakes": [
+        "Poner か al inicio: かがくせいです no es una pregunta.",
+        "Olvidar la entonación: al decir か la voz sube un poco al final.",
+        "Responder sin はい o いいえ. Lo natural es empezar con una de las dos."
+      ],
+      "compareEs": "En español una pregunta se marca con los signos ¿? y con el cambio de entonación. En japonés basta con agregar か al final, y la oración sigue con el mismo orden.",
+      "tip": "Escribe la frase afirmativa, agrega か y ya tienes la pregunta.",
+      "examples": [
+        { "ja": "さとうさんは がくせいですか。", "romaji": "satou-san wa gakusei desu ka.", "es": "¿Sato es estudiante?" },
+        { "ja": "だれが きますか。", "romaji": "dare ga kimasu ka.", "es": "¿Quién viene?" },
+        { "ja": "かさとうさんは がくせいです。", "romaji": "ka satou-san wa gakusei desu.", "es": "(incorrecto)", "correct": false, "note": "か va al final de la frase, no al principio." }
+      ],
+      "check": [
+        {
+          "type": "choice",
+          "question": "¿Cómo preguntas '¿Eres estudiante?'",
+          "options": ["がくせいですか。", "かがくせいです。", "がくせいをです。"],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "question": "Completa: だれが きます__。",
+          "options": ["は", "か", "を"],
+          "answer": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "lessonId": "ja-lesson-11",
+  "title": "Katakana en la vida diaria",
+  "requiresUnit": "kata_dakuten",
+
+  "grammar": [
+    {
+      "title": "Para qué sirve la katakana",
+      "explanation": "La katakana se usa para palabras que vienen de otros idiomas, como テレビ (televisión), y para nombres extranjeros y algunos sonidos de la onomatopeya. Se lee igual que la hiragana, pero con otra forma.",
+      "examples": [
+        { "ja": "テレビ", "romaji": "terebi", "es": "televisión" },
+        { "ja": "カメラ", "romaji": "kamera", "es": "cámara" }
+      ]
+    },
+    {
+      "title": "La línea larga ー",
+      "explanation": "La línea ー alarga la vocal anterior, igual que la vocal larga de la hiragana. Se escribe en katakana y se pronuncia como una vocal larga.",
+      "examples": [
+        { "ja": "コーヒー", "romaji": "koohii", "es": "café" },
+        { "ja": "ケーキ", "romaji": "keeki", "es": "pastel" }
+      ]
+    },
+    {
+      "title": "Preguntar dónde está algo en katakana",
+      "explanation": "La estructura es la misma que con palabras en hiragana: lugar, は, どこ, ですか. Solo cambia la escritura de la palabra.",
+      "examples": [
+        { "ja": "テレビは どこ ですか。", "romaji": "terebi wa doko desu ka.", "es": "¿Dónde está la televisión?" },
+        { "ja": "ホテルは ちかく ですか。", "romaji": "hoteru wa chikaku desu ka.", "es": "¿El hotel está cerca?" }
+      ]
+    }
+  ],
+
+  "vocab": [
+    { "ja": "コーヒー", "romaji": "koohii", "es": "café", "usage": "Se pide en cafeterías. Lleva ー en la segunda sílaba." },
+    { "ja": "パン", "romaji": "pan", "es": "pan", "usage": "Palabra de origen portugués, muy común en Japón." },
+    { "ja": "テレビ", "romaji": "terebi", "es": "televisión", "usage": "Para hablar de tele o de un televisor." },
+    { "ja": "カメラ", "romaji": "kamera", "es": "cámara", "usage": "Para cámaras de foto o video." },
+    { "ja": "ケーキ", "romaji": "keeki", "es": "pastel", "usage": "Para pasteles y postres." },
+    { "ja": "ドア", "romaji": "doa", "es": "puerta", "usage": "Para puertas de tiendas o casas." },
+    { "ja": "レストラン", "romaji": "resutoran", "es": "restaurante", "usage": "Para un restaurante de comida ocidental o en general." },
+    { "ja": "ラーメン", "romaji": "raamen", "es": "ramen", "usage": "Sopa de fideos muy popular." },
+    { "ja": "ホテル", "romaji": "hoteru", "es": "hotel", "usage": "Para alojarte en un lugar con habitaciones." },
+    { "ja": "いかが です", "romaji": "ikaga desu", "es": "¿qué tal?", "usage": "Para ofrecer algo de forma educada: ~は いかが ですか." },
+    { "ja": "いいです", "romaji": "ii desu", "es": "está bien / prefiero", "usage": "Para aceptar o elegir algo." }
+  ],
+
+  "dialogue": [
+    { "scene": "En una cafetería", "speaker": "A", "ja": "こんにちは。", "romaji": "konnichiwa.", "es": "Hola, bienvenido." },
+    { "speaker": "B", "ja": "コーヒーを ください。", "romaji": "koohii o kudasai.", "es": "Un café, por favor." },
+    { "speaker": "A", "ja": "パンは いかが ですか。", "romaji": "pan wa ikaga desu ka.", "es": "¿Quiere pan?" },
+    { "speaker": "B", "ja": "いいえ、ケーキが いいです。", "romaji": "iie, keeki ga ii desu.", "es": "No, prefiero pastel." },
+
+    { "scene": "Buscar la cámara", "speaker": "A", "ja": "カメラは どこ ですか。", "romaji": "kamera wa doko desu ka.", "es": "¿Dónde está la cámara?" },
+    { "speaker": "B", "ja": "あそこの テレビの となり です。", "romaji": "asoko no terebi no tonari desu.", "es": "Allá, al lado de la televisión." },
+
+    { "scene": "En el hotel", "speaker": "A", "ja": "ホテルは ちかく ですか。", "romaji": "hoteru wa chikaku desu ka.", "es": "¿El hotel está cerca?" },
+    { "speaker": "B", "ja": "はい、レストランの となり です。", "romaji": "hai, resutoran no tonari desu.", "es": "Sí, está al lado del restaurante." }
+  ],
+
+  "exercises": [
+    {
+      "type": "choice",
+      "question": "¿Qué significa コーヒー?",
+      "options": ["Café", "Pan", "Té"],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "¿Cuál es la palabra para televisión?",
+      "options": ["テレビ", "ドア", "パン"],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "¿Qué hace la línea ー?",
+      "options": ["Alarga la vocal anterior", "Hace una pausa", "Cambia la vocal"],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "¿Cómo se lee パン?",
+      "options": ["pan", "kan", "ban"],
+      "answer": 0
+    },
+    {
+      "type": "romaji",
+      "prompt": "カメラ",
+      "answer": "kamera"
+    },
+    {
+      "type": "romaji",
+      "prompt": "レストラン",
+      "answer": "resutoran"
+    },
+    {
+      "type": "tiles",
+      "prompt": "puerta",
+      "tiles": ["ド", "ア", "パ", "ン"],
+      "answer": ["ド", "ア"]
+    },
+    {
+      "type": "tiles",
+      "prompt": "pan",
+      "tiles": ["パ", "ン", "ド", "ア"],
+      "answer": ["パ", "ン"]
+    },
+    {
+      "type": "speak",
+      "ja": "コーヒーを ください。",
+      "romaji": "koohii o kudasai.",
+      "es": "Un café, por favor."
+    },
+    {
+      "type": "speak",
+      "ja": "ホテルは どこ ですか。",
+      "romaji": "hoteru wa doko desu ka.",
+      "es": "¿Dónde está el hotel?"
+    }
+  ]
+}

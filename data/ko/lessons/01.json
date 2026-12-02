@@ -1,0 +1,351 @@
+{
+  "lessonId": "ko-lesson-01",
+  "title": "Saludos y respuestas cortas",
+  "requiresUnit": "ko_consonants",
+  "vocab": [
+    {
+      "t": "안녕하세요",
+      "romaji": "annyeonghaseyo",
+      "es": "hola / buenos días / buenas tardes",
+      "usage": "Saludo educado que sirve a cualquier hora y con casi cualquier persona. Es el que más vas a usar."
+    },
+    {
+      "t": "안녕",
+      "romaji": "annyeong",
+      "es": "hola / chao",
+      "usage": "Casual, solo con amigos o personas de tu edad o menores. Se usa para saludar y para despedirse."
+    },
+    {
+      "t": "안녕히 가세요",
+      "romaji": "annyeonghi gaseyo",
+      "es": "adiós (a quien se va)",
+      "usage": "Lo dices tú cuando te quedas y la otra persona se va. Literalmente: 'váyase en paz'."
+    },
+    {
+      "t": "안녕히 계세요",
+      "romaji": "annyeonghi gyeseyo",
+      "es": "adiós (a quien se queda)",
+      "usage": "Lo dices tú cuando eres quien se va y la otra persona se queda. Literalmente: 'quédese en paz'."
+    },
+    {
+      "t": "감사합니다",
+      "romaji": "gamsahamnida",
+      "es": "gracias",
+      "usage": "Formal y muy usada en tiendas, trabajo y con personas mayores."
+    },
+    {
+      "t": "고마워요",
+      "romaji": "gomawoyo",
+      "es": "gracias",
+      "usage": "Educado pero más cercano. Con amigos se dice 고마워."
+    },
+    {
+      "t": "미안해요",
+      "romaji": "mianhaeyo",
+      "es": "perdón / lo siento",
+      "usage": "Para disculpas pequeñas con personas cercanas. Con amigos se dice 미안해."
+    },
+    {
+      "t": "괜찮아요",
+      "romaji": "gwaenchanayo",
+      "es": "está bien / no pasa nada",
+      "usage": "Sirve para quitarle importancia a algo o para decir que estás bien. Con amigos se dice 괜찮아."
+    },
+    {
+      "t": "네",
+      "romaji": "ne",
+      "es": "sí",
+      "usage": "Respuesta neutral y educada."
+    },
+    {
+      "t": "아니요",
+      "romaji": "aniyo",
+      "es": "no",
+      "usage": "Negación educada. También se usa para decir 'de nada'."
+    },
+    {
+      "t": "있어요",
+      "romaji": "isseoyo",
+      "es": "hay / tener",
+      "usage": "Para decir que algo existe o que lo tienes. Con 있어요? se pregunta '¿hay?'."
+    },
+    {
+      "t": "물",
+      "romaji": "mul",
+      "es": "agua",
+      "usage": "Palabra básica para pedir o pasar algo de tomar."
+    },
+    {
+      "t": "잘 먹겠습니다",
+      "romaji": "jal meokgetseumnida",
+      "es": "voy a comer bien",
+      "usage": "Se dice antes de comer, como agradecimiento a quien preparó la comida."
+    },
+    {
+      "t": "잘 자요",
+      "romaji": "jal jayo",
+      "es": "buenas noches / que duermas bien",
+      "usage": "Solo al despedirte para dormir."
+    },
+    {
+      "t": "또 봐요",
+      "romaji": "tto bwayo",
+      "es": "nos vemos otra vez",
+      "usage": "Despedida cercana. Con amigos se dice 또 봐."
+    }
+  ],
+  "dialogue": [
+    {
+      "scene": "En una tienda",
+      "speaker": "A",
+      "t": "안녕하세요.",
+      "romaji": "annyeonghaseyo.",
+      "es": "Buenos días."
+    },
+    {
+      "speaker": "B",
+      "t": "안녕하세요.",
+      "romaji": "annyeonghaseyo.",
+      "es": "Buenos días."
+    },
+    {
+      "speaker": "A",
+      "t": "물 있어요?",
+      "romaji": "mul isseoyo?",
+      "es": "¿Hay agua?"
+    },
+    {
+      "speaker": "B",
+      "t": "네, 있어요.",
+      "romaji": "ne, isseoyo.",
+      "es": "Sí, hay."
+    },
+    {
+      "speaker": "A",
+      "t": "감사합니다.",
+      "romaji": "gamsahamnida.",
+      "es": "Gracias."
+    },
+    {
+      "speaker": "B",
+      "t": "안녕히 가세요.",
+      "romaji": "annyeonghi gaseyo.",
+      "es": "Que le vaya bien. (el empleado se queda)"
+    },
+    {
+      "speaker": "A",
+      "t": "안녕히 계세요.",
+      "romaji": "annyeonghi gyeseyo.",
+      "es": "Hasta luego. (el cliente se va)"
+    },
+    {
+      "scene": "Dos amigos se encuentran",
+      "speaker": "A",
+      "t": "안녕!",
+      "romaji": "annyeong!",
+      "es": "¡Hola!"
+    },
+    {
+      "speaker": "B",
+      "t": "안녕!",
+      "romaji": "annyeong!",
+      "es": "¡Hola!"
+    },
+    {
+      "speaker": "A",
+      "t": "미안해.",
+      "romaji": "mianhae.",
+      "es": "Perdón."
+    },
+    {
+      "speaker": "B",
+      "t": "괜찮아.",
+      "romaji": "gwaenchana.",
+      "es": "No pasa nada."
+    },
+    {
+      "speaker": "A",
+      "t": "고마워.",
+      "romaji": "gomawo.",
+      "es": "Gracias."
+    },
+    {
+      "speaker": "B",
+      "t": "또 봐.",
+      "romaji": "tto bwa.",
+      "es": "Nos vemos."
+    },
+    {
+      "scene": "Por la noche, en casa",
+      "speaker": "A",
+      "t": "잘 자요.",
+      "romaji": "jal jayo.",
+      "es": "Buenas noches."
+    },
+    {
+      "speaker": "B",
+      "t": "네, 잘 자요.",
+      "romaji": "ne, jal jayo.",
+      "es": "Sí, buenas noches para ti también."
+    }
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "question": "¿Qué significa 감사합니다?",
+      "options": [
+        "gracias",
+        "adiós",
+        "perdón"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "Te vas de una tienda y el empleado se queda. ¿Qué le dices?",
+      "options": [
+        "안녕히 계세요",
+        "안녕히 가세요",
+        "안녕하세요"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "¿Cuál es la forma casual de 'hola'?",
+      "options": [
+        "안녕",
+        "감사합니다",
+        "네"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "romaji",
+      "prompt": "물",
+      "answer": "mul"
+    },
+    {
+      "type": "romaji",
+      "prompt": "네",
+      "answer": "ne"
+    },
+    {
+      "type": "romaji",
+      "prompt": "고마워",
+      "answer": "gomawo"
+    },
+    {
+      "type": "tiles",
+      "prompt": "gracias (formal)",
+      "tiles": [
+        "감",
+        "사",
+        "합",
+        "니",
+        "다",
+        "요",
+        "네"
+      ],
+      "answer": [
+        "감",
+        "사",
+        "합",
+        "니",
+        "다"
+      ]
+    },
+    {
+      "type": "tiles",
+      "prompt": "hola (formal)",
+      "tiles": [
+        "안",
+        "녕",
+        "하",
+        "세",
+        "요",
+        "다"
+      ],
+      "answer": [
+        "안",
+        "녕",
+        "하",
+        "세",
+        "요"
+      ]
+    },
+    {
+      "type": "write",
+      "prompt": "Escribe en coreano: 'gracias' (formal)",
+      "hint": "gamsahamnida",
+      "accept": [
+        "감사합니다"
+      ]
+    },
+    {
+      "type": "write",
+      "prompt": "Escribe lo que escuchas",
+      "audio": "물",
+      "accept": [
+        "물"
+      ]
+    },
+    {
+      "type": "listen",
+      "audio": "안녕하세요",
+      "question": "¿Qué escuchaste?",
+      "options": [
+        "hola",
+        "gracias",
+        "adiós"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen",
+      "audio": "감사합니다",
+      "question": "¿Qué escuchaste?",
+      "options": [
+        "perdón",
+        "gracias",
+        "no"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "listen",
+      "audio": "안녕히 계세요",
+      "question": "¿Cuándo se dice?",
+      "options": [
+        "Cuando te vas y la otra persona se queda",
+        "Cuando te quedas y la otra persona se va",
+        "Por la mañana"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "speak",
+      "t": "안녕하세요.",
+      "romaji": "annyeonghaseyo.",
+      "es": "Hola."
+    },
+    {
+      "type": "speak",
+      "t": "감사합니다.",
+      "romaji": "gamsahamnida.",
+      "es": "Gracias."
+    },
+    {
+      "type": "speak",
+      "t": "물 있어요?",
+      "romaji": "mul isseoyo?",
+      "es": "¿Hay agua?"
+    },
+    {
+      "type": "speak",
+      "t": "안녕히 계세요.",
+      "romaji": "annyeonghi gyeseyo.",
+      "es": "Hasta luego (me voy y tú te quedas)."
+    }
+  ]
+}

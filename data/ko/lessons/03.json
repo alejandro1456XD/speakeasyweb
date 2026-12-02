@@ -1,0 +1,293 @@
+{
+ "lessonId": "ko-lesson-03",
+ "title": "En la cafetería: pedir algo",
+ "requiresUnit": "ko_consonants",
+ "grammar": [
+  {
+   "title": "Pedir con 주세요",
+   "explanation": "Para pedir algo con cortesía se dice cosa + 주세요 ('deme…, por favor'). Es la frase más útil en tiendas y restaurantes.",
+   "examples": [
+    {
+     "t": "커피 주세요.",
+     "romaji": "keopi juseyo.",
+     "es": "Un café, por favor."
+    },
+    {
+     "t": "물 주세요.",
+     "romaji": "mul juseyo.",
+     "es": "Agua, por favor."
+    },
+    {
+     "t": "이거 주세요.",
+     "romaji": "igeo juseyo.",
+     "es": "Esto, por favor."
+    }
+   ]
+  },
+  {
+   "title": "Preguntar el precio",
+   "explanation": "얼마예요? significa '¿cuánto cuesta?'. La respuesta lleva el número seguido de 원 (won, la moneda) y 이에요/예요.",
+   "examples": [
+    {
+     "t": "얼마예요?",
+     "romaji": "eolmayeyo?",
+     "es": "¿Cuánto cuesta?"
+    },
+    {
+     "t": "삼천 원이에요.",
+     "romaji": "samcheon wonieyo.",
+     "es": "Son tres mil wones."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  {
+   "t": "커피",
+   "romaji": "keopi",
+   "es": "café",
+   "usage": "Palabra tomada del inglés."
+  },
+  {
+   "t": "주스",
+   "romaji": "juseu",
+   "es": "jugo",
+   "usage": "También del inglés."
+  },
+  {
+   "t": "빵",
+   "romaji": "ppang",
+   "es": "pan",
+   "usage": "Se usa para pan y para panecillos."
+  },
+  {
+   "t": "이거",
+   "romaji": "igeo",
+   "es": "esto",
+   "usage": "Para señalar algo cercano."
+  },
+  {
+   "t": "주세요",
+   "romaji": "juseyo",
+   "es": "deme, por favor",
+   "usage": "Se agrega después de lo que pides."
+  },
+  {
+   "t": "얼마예요",
+   "romaji": "eolmayeyo",
+   "es": "¿cuánto cuesta?",
+   "usage": "Para preguntar un precio."
+  },
+  {
+   "t": "원",
+   "romaji": "won",
+   "es": "won (moneda)",
+   "usage": "Va después del número."
+  },
+  {
+   "t": "삼천",
+   "romaji": "samcheon",
+   "es": "tres mil",
+   "usage": "Número sino-coreano usado para precios."
+  },
+  {
+   "t": "어서 오세요",
+   "romaji": "eoseo oseyo",
+   "es": "bienvenido",
+   "usage": "Lo dice quien atiende cuando entras."
+  },
+  {
+   "t": "여기 있어요",
+   "romaji": "yeogi isseoyo",
+   "es": "aquí tiene",
+   "usage": "Al entregar algo a alguien."
+  }
+ ],
+ "dialogue": [
+  {
+   "scene": "En la cafetería",
+   "speaker": "A",
+   "t": "어서 오세요.",
+   "romaji": "eoseo oseyo.",
+   "es": "Bienvenido."
+  },
+  {
+   "speaker": "B",
+   "t": "안녕하세요. 커피 주세요.",
+   "romaji": "annyeonghaseyo. keopi juseyo.",
+   "es": "Hola. Un café, por favor."
+  },
+  {
+   "speaker": "A",
+   "t": "네, 여기 있어요.",
+   "romaji": "ne, yeogi isseoyo.",
+   "es": "Sí, aquí tiene."
+  },
+  {
+   "speaker": "B",
+   "t": "얼마예요?",
+   "romaji": "eolmayeyo?",
+   "es": "¿Cuánto cuesta?"
+  },
+  {
+   "speaker": "A",
+   "t": "삼천 원이에요.",
+   "romaji": "samcheon wonieyo.",
+   "es": "Son tres mil wones."
+  },
+  {
+   "speaker": "B",
+   "t": "감사합니다.",
+   "romaji": "gamsahamnida.",
+   "es": "Gracias."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "choice",
+   "question": "¿Qué significa 얼마예요?",
+   "options": [
+    "¿cuánto cuesta?",
+    "¿cómo te llamas?",
+    "¿qué es esto?"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "choice",
+   "question": "Quieres pedir agua. ¿Qué dices?",
+   "options": [
+    "물 주세요",
+    "물 얼마예요",
+    "물 안녕"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "choice",
+   "question": "¿Qué significa 이거?",
+   "options": [
+    "esto",
+    "café",
+    "gracias"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "romaji",
+   "prompt": "커피",
+   "answer": "keopi"
+  },
+  {
+   "type": "romaji",
+   "prompt": "주스",
+   "answer": "juseu"
+  },
+  {
+   "type": "romaji",
+   "prompt": "빵",
+   "answer": "ppang"
+  },
+  {
+   "type": "tiles",
+   "prompt": "café",
+   "tiles": [
+    "커",
+    "피",
+    "주",
+    "스"
+   ],
+   "answer": [
+    "커",
+    "피"
+   ]
+  },
+  {
+   "type": "tiles",
+   "prompt": "jugo",
+   "tiles": [
+    "주",
+    "스",
+    "빵",
+    "피"
+   ],
+   "answer": [
+    "주",
+    "스"
+   ]
+  },
+  {
+   "type": "write",
+   "prompt": "Escribe en coreano: 'pan'",
+   "hint": "ppang",
+   "accept": [
+    "빵"
+   ]
+  },
+  {
+   "type": "write",
+   "prompt": "Escribe lo que escuchas",
+   "audio": "커피",
+   "accept": [
+    "커피"
+   ]
+  },
+  {
+   "type": "listen",
+   "audio": "커피 주세요",
+   "question": "¿Qué escuchaste?",
+   "options": [
+    "Un café, por favor",
+    "¿Cuánto cuesta?",
+    "Bienvenido"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "audio": "얼마예요",
+   "question": "¿Qué pregunta es?",
+   "options": [
+    "¿Cuánto cuesta?",
+    "¿Qué es esto?",
+    "¿Dónde está?"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "listen",
+   "audio": "어서 오세요",
+   "question": "¿Quién lo dice?",
+   "options": [
+    "Quien atiende al entrar",
+    "Quien se va",
+    "Quien paga"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "speak",
+   "t": "커피 주세요.",
+   "romaji": "keopi juseyo.",
+   "es": "Un café, por favor."
+  },
+  {
+   "type": "speak",
+   "t": "얼마예요?",
+   "romaji": "eolmayeyo?",
+   "es": "¿Cuánto cuesta?"
+  },
+  {
+   "type": "speak",
+   "t": "이거 주세요.",
+   "romaji": "igeo juseyo.",
+   "es": "Esto, por favor."
+  },
+  {
+   "type": "speak",
+   "t": "감사합니다.",
+   "romaji": "gamsahamnida.",
+   "es": "Gracias."
+  }
+ ]
+}

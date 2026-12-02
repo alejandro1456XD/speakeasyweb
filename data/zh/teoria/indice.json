@@ -1,0 +1,18 @@
+{
+ "topics": [
+  {
+   "id": "tonos",
+   "category": "Pronunciación",
+   "title": "Los cuatro tonos",
+   "subtitle": "Cómo el tono cambia el significado",
+   "file": "tonos.json"
+  },
+  {
+   "id": "medidores",
+   "category": "Gramática",
+   "title": "Medidores 个",
+   "subtitle": "Cómo contar objetos y personas",
+   "soon": true
+  }
+ ]
+}

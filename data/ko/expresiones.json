@@ -1,0 +1,111 @@
+{
+  "lang": "ko",
+  "level": "coloquial",
+  "expressions": [
+    {
+      "id": "ko-daebak",
+      "phrase": "대박",
+      "reading": "대박",
+      "romaji": "daebak",
+      "literal": "Gran éxito, premio gordo",
+      "meaning": "¡Increíble! / ¡Genial! / ¡Qué fuerte!",
+      "register": "casual",
+      "useWhen": "Para reaccionar a algo que te impresiona, bueno o sorprendente, con amigos o compañeros cercanos",
+      "avoidWith": [
+        "jefe",
+        "profesores",
+        "personas mayores"
+      ],
+      "example": {
+        "t": "대박! 진짜 맛있어요!",
+        "es": "¡Increíble! ¡Está buenísimo de verdad!"
+      }
+    },
+    {
+      "id": "ko-jinjja",
+      "phrase": "진짜",
+      "reading": "진짜",
+      "romaji": "jinjja",
+      "literal": "Real, verdadero",
+      "meaning": "de verdad / en serio / ¿en serio?",
+      "register": "casual",
+      "useWhen": "Para dar énfasis ('진짜 좋아요' = 'me gusta de verdad') o para reaccionar con sorpresa ('진짜?'). Con 요 al final suena más educado",
+      "avoidWith": [
+        "situaciones muy formales"
+      ],
+      "example": {
+        "t": "진짜요? 몰랐어요.",
+        "es": "¿En serio? No lo sabía."
+      }
+    },
+    {
+      "id": "ko-heol",
+      "phrase": "헐",
+      "reading": "헐",
+      "romaji": "heol",
+      "literal": "(sonido de sorpresa)",
+      "meaning": "¡Uy! / ¡No puede ser!",
+      "register": "casual",
+      "useWhen": "Para reaccionar con sorpresa o fastidio a algo inesperado, entre amigos de tu edad",
+      "avoidWith": [
+        "jefe",
+        "profesores",
+        "personas mayores",
+        "clientes"
+      ],
+      "example": {
+        "t": "헐, 비 와요!",
+        "es": "¡Ay no, está lloviendo!"
+      }
+    },
+    {
+      "id": "ko-hwaiting",
+      "phrase": "화이팅",
+      "reading": "화이팅",
+      "romaji": "hwaiting",
+      "literal": "Del inglés 'fighting'",
+      "meaning": "¡Ánimo! / ¡Tú puedes!",
+      "register": "casual",
+      "useWhen": "Para animar a alguien antes de un examen, un partido o un trabajo difícil",
+      "avoidWith": [
+        "duelos o situaciones muy serias"
+      ],
+      "example": {
+        "t": "시험 화이팅!",
+        "es": "¡Ánimo con el examen!"
+      }
+    },
+    {
+      "id": "ko-majayo",
+      "phrase": "맞아요",
+      "reading": "맞아요",
+      "romaji": "majayo",
+      "literal": "Es correcto",
+      "meaning": "es verdad / exacto / tienes razón",
+      "register": "educado",
+      "useWhen": "Para mostrar que estás de acuerdo con lo que dijo la otra persona. Con amigos se dice 맞아",
+      "avoidWith": [],
+      "example": {
+        "t": "맞아요, 저도 그래요.",
+        "es": "Es verdad, yo también."
+      }
+    },
+    {
+      "id": "ko-sugohasyeosseoyo",
+      "phrase": "수고하셨어요",
+      "reading": "수고하셨어요",
+      "romaji": "sugohasyeosseoyo",
+      "literal": "Se esforzó mucho",
+      "meaning": "buen trabajo / gracias por tu esfuerzo",
+      "register": "educado",
+      "useWhen": "Al terminar el trabajo o una tarea con compañeros, o al ver a alguien que acaba de hacer un gran esfuerzo. No agradece algo específico",
+      "avoidWith": [
+        "superiores en ambientes muy formales"
+      ],
+      "example": {
+        "t": "오늘도 수고하셨어요.",
+        "es": "Gracias por tu esfuerzo de hoy también."
+      }
+    }
+  ]
+}

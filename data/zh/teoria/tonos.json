@@ -1,0 +1,112 @@
+{
+ "id": "tonos",
+ "title": "Los cuatro tonos",
+ "blocks": [
+  {
+   "title": "Cuatro tonos y uno neutro",
+   "purpose": "En mandarín el tono cambia el significado de la sílaba. Hay cuatro tonos y uno neutro (sin marca).",
+   "pattern": "mā  má  mǎ  mà",
+   "uses": [
+    "Primer tono (ā): alto y plano, como sostener una nota.",
+    "Segundo tono (á): sube, como un '¿eh?'.",
+    "Tercer tono (ǎ): baja y vuelve a subir.",
+    "Cuarto tono (à): cae de golpe, como una orden corta."
+   ],
+   "avoid": [
+    "No digas todas las sílabas con el mismo tono: cambiaría el significado."
+   ],
+   "mistakes": [
+    "Pensar que el tono es solo la entonación de la frase.",
+    "Olvidar el tono al aprender una palabra nueva."
+   ],
+   "compareEs": "En español la entonación marca preguntas o énfasis, pero no cambia la palabra. En chino cada sílaba lleva su tono y cambia lo que significa.",
+   "tip": "Dibuja con la mano la forma de cada tono mientras lo dices.",
+   "examples": [
+    {
+     "t": "妈",
+     "romaji": "mā",
+     "es": "mamá"
+    },
+    {
+     "t": "麻",
+     "romaji": "má",
+     "es": "cáñamo"
+    },
+    {
+     "t": "马",
+     "romaji": "mǎ",
+     "es": "caballo"
+    },
+    {
+     "t": "骂",
+     "romaji": "mà",
+     "es": "regañar"
+    }
+   ],
+   "check": [
+    {
+     "type": "choice",
+     "question": "¿Qué tono baja y luego sube?",
+     "options": [
+      "Tercero",
+      "Primero",
+      "Cuarto"
+     ],
+     "answer": 0
+    },
+    {
+     "type": "choice",
+     "question": "¿Qué significa 马 (mǎ)?",
+     "options": [
+      "caballo",
+      "mamá",
+      "cáñamo"
+     ],
+     "answer": 0
+    }
+   ]
+  },
+  {
+   "title": "Dos cambios de tono muy comunes",
+   "purpose": "Algunos tonos cambian cuando van juntos. Se escribe igual, pero se pronuncia distinto.",
+   "pattern": "你好 → ní hǎo   不是 → bú shì",
+   "uses": [
+    "Dos terceros tonos seguidos: el primero se dice como segundo (你好 se pronuncia ní hǎo).",
+    "不 (bù) delante de un cuarto tono se dice bú (不是 bú shì)."
+   ],
+   "avoid": [
+    "No dudes por cómo se escribe el pinyin: la regla se aplica al hablar."
+   ],
+   "mistakes": [
+    "Pronunciar 你好 con dos terceros tonos completos.",
+    "Decir bù shì en lugar de bú shì."
+   ],
+   "compareEs": "En español no hay un cambio así: aquí la pronunciación depende de la sílaba que viene después.",
+   "tip": "Aprende 你好 y 不是 como bloques completos.",
+   "examples": [
+    {
+     "t": "你好",
+     "romaji": "nǐ hǎo",
+     "es": "hola (se dice ní hǎo)"
+    },
+    {
+     "t": "不是",
+     "romaji": "bù shì",
+     "es": "no es (se dice bú shì)"
+    }
+   ],
+   "check": [
+    {
+     "type": "choice",
+     "question": "¿Cómo se dice 不是?",
+     "options": [
+      "bú shì",
+      "bù shì",
+      "bǔ shì"
+     ],
+     "answer": 0
+    }
+   ]
+  }
+ ]
+}

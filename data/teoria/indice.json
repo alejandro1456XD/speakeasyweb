@@ -1,0 +1,53 @@
+{
+  "topics": [
+    {
+      "id": "particulas-wa-ga",
+      "category": "Partículas",
+      "title": "は y が",
+      "subtitle": "Tema y sujeto: cuándo usar cada una",
+      "file": "particulas-wa-ga.json"
+    },
+    {
+      "id": "particulas-wo-ni-de",
+      "category": "Partículas",
+      "title": "を, に, で y へ",
+      "subtitle": "Objeto, lugar, medio y dirección",
+      "file": "particulas-wo-ni-de.json"
+    },
+    {
+      "id": "particulas-mo-no-to",
+      "category": "Partículas",
+      "title": "も, の y と",
+      "subtitle": "También, posesión y compañía",
+      "file": "particulas-mo-no-to.json"
+    },
+    {
+      "id": "desu-ka",
+      "category": "Frases básicas",
+      "title": "です y か",
+      "subtitle": "Afirmar y preguntar con cortesía",
+      "file": "desu-ka.json"
+    },
+    {
+      "id": "verbos-masu",
+      "category": "Verbos",
+      "title": "Forma ます",
+      "subtitle": "Presente y futuro cortés",
+      "file": "verbos-masu.json"
+    },
+    {
+      "id": "forma-te",
+      "category": "Verbos",
+      "title": "Forma て",
+      "subtitle": "Pedir, enlazar y estar haciendo",
+      "soon": true
+    },
+    {
+      "id": "adjetivos-i-na",
+      "category": "Adjetivos",
+      "title": "Adjetivos い y な",
+      "subtitle": "Cómo describir cosas",
+      "soon": true
+    }
+  ]
+}

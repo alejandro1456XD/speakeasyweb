@@ -1,0 +1,139 @@
+{
+  "lessonId": "ja-lesson-10",
+  "title": "Pronunciación: largas, sokuon y yōon",
+  "requiresUnit": "hira_yoon",
+
+  "grammar": [
+    {
+      "title": "Vocales largas: el sonido dura el doble",
+      "explanation": "Una vocal larga se pronuncia el doble de tiempo y cambia el significado. En hiragana se escribe repitiendo la vocal (あ, い, う, え, お) o con い y う en algunos casos.",
+      "examples": [
+        { "ja": "おばさん", "romaji": "obasan", "es": "tía" },
+        { "ja": "おばあさん", "romaji": "obaasan", "es": "abuela" }
+      ]
+    },
+    {
+      "title": "Sokuon (っ): una pausa corta",
+      "explanation": "La っ pequeña marca una pausa muy breve antes de la consonante siguiente. Cambia el significado de la palabra, así que no es un detalle menor.",
+      "examples": [
+        { "ja": "きって", "romaji": "kitte", "es": "sello postal" },
+        { "ja": "にっき", "romaji": "nikki", "es": "diario" }
+      ]
+    },
+    {
+      "title": "ん: una nasal corta que ocupa una sílaba",
+      "explanation": "La ん suena como una nasal y ocupa el tiempo de una sílaba. No se pronuncia 'n' a secas: la boca se cierra un instante antes de la siguiente sílaba.",
+      "examples": [
+        { "ja": "でんわ", "romaji": "denwa", "es": "teléfono" },
+        { "ja": "てんき", "romaji": "tenki", "es": "clima" }
+      ]
+    },
+    {
+      "title": "Yōon: dos letras, una sola sílaba",
+      "explanation": "Cuando una sílaba con い (き, し, ち, ひ...) va seguida de ゃ, ゅ o ょ, se pronuncian juntas como una sola sílaba. Así きょう suena 'kyou' y no 'ki-yo-u'.",
+      "examples": [
+        { "ja": "きょう", "romaji": "kyou", "es": "hoy" },
+        { "ja": "ひゃく", "romaji": "hyaku", "es": "cien" }
+      ]
+    },
+    {
+      "title": "Acento: sube y baja el tono",
+      "explanation": "En japonés el acento es de tono, no de fuerza. Con la misma escritura, el tono cambia el significado: はし con tono bajo-alto es 'puente' y con alto-bajo es 'palillos'. Escúchalo y repítelo.",
+      "examples": [
+        { "ja": "はしを ください。", "romaji": "hashi o kudasai.", "es": "Palillos, por favor." },
+        { "ja": "きょうは てんきが いいです。", "romaji": "kyou wa tenki ga ii desu.", "es": "Hoy hace buen tiempo." }
+      ]
+    }
+  ],
+
+  "vocab": [
+    { "ja": "おばさん", "romaji": "obasan", "es": "tía", "usage": "Sin vocal larga. Compárala con おばあさん para notar la diferencia." },
+    { "ja": "おばあさん", "romaji": "obaasan", "es": "abuela", "usage": "Con vocal larga. Se nota en la duración de la última あ." },
+    { "ja": "おかあさん", "romaji": "okaasan", "es": "mamá", "usage": "Para hablar de tu propia madre." },
+    { "ja": "おとうさん", "romaji": "otousan", "es": "papá", "usage": "Para hablar de tu propio padre." },
+    { "ja": "せんせい", "romaji": "sensei", "es": "maestro", "usage": "La ei se pronuncia como una vocal larga 'e'." },
+    { "ja": "がくせい", "romaji": "gakusei", "es": "estudiante", "usage": "Palabra con una vocal larga." },
+    { "ja": "がっこう", "romaji": "gakkou", "es": "escuela", "usage": "Tiene sokuon y una vocal larga final." },
+    { "ja": "でんわ", "romaji": "denwa", "es": "teléfono", "usage": "Tiene ん antes de わ." },
+    { "ja": "てんき", "romaji": "tenki", "es": "clima", "usage": "Tiene ん antes de き." },
+    { "ja": "きょう", "romaji": "kyou", "es": "hoy", "usage": "Tiene yōon (きょ) y vocal larga (う)." },
+    { "ja": "じゅう", "romaji": "juu", "es": "diez", "usage": "Yōon con vocal larga." },
+    { "ja": "ひゃく", "romaji": "hyaku", "es": "cien", "usage": "Yōon con sokuon siguiente." },
+    { "ja": "ぎんこう", "romaji": "ginkou", "es": "banco", "usage": "Tiene ん y una vocal larga final." },
+    { "ja": "こっぷ", "romaji": "koppu", "es": "vaso", "usage": "Tiene sokuon antes de ぷ." },
+    { "ja": "はし", "romaji": "hashi", "es": "palillos / puente", "usage": "El tono cambia el significado (ver el acento)." }
+  ],
+
+  "dialogue": [
+    { "scene": "Vocales largas", "speaker": "A", "ja": "おじさんと おじいさん、どちらですか。", "romaji": "ojisan to ojiisan, dochira desu ka.", "es": "¿Tío o abuelo?" },
+    { "speaker": "B", "ja": "おじいさんです。", "romaji": "ojiisan desu.", "es": "Abuelo." },
+
+    { "scene": "Sokuon y ん", "speaker": "A", "ja": "きって を ください。", "romaji": "kitte o kudasai.", "es": "Sellos, por favor." },
+    { "speaker": "B", "ja": "でんわは どこ ですか。", "romaji": "denwa wa doko desu ka.", "es": "¿Dónde está el teléfono?" },
+    { "speaker": "A", "ja": "あそこ です。", "romaji": "asoko desu.", "es": "Allá." },
+
+    { "scene": "Yōon y acento", "speaker": "A", "ja": "きょうは てんきが いいです。", "romaji": "kyou wa tenki ga ii desu.", "es": "Hoy hace buen tiempo." },
+    { "speaker": "B", "ja": "そう ですね。はしを ください。", "romaji": "sou desu ne. hashi o kudasai.", "es": "Así es. Palillos, por favor." }
+  ],
+
+  "exercises": [
+    {
+      "type": "choice",
+      "question": "¿Qué significa おばあさん?",
+      "options": ["Abuela", "Tía", "Hermana"],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "¿Qué sonido tiene きょう?",
+      "options": ["kyou (una sílaba)", "ki-yo-u (tres sílabas)", "kou (dos sílabas)"],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "¿Cuál es la forma correcta de 'sellos'?",
+      "options": ["きって", "きて", "きいて"],
+      "answer": 0
+    },
+    {
+      "type": "choice",
+      "question": "¿Qué significa でんわ?",
+      "options": ["Teléfono", "Periódico", "Diario"],
+      "answer": 0
+    },
+    {
+      "type": "romaji",
+      "prompt": "おかあさん",
+      "answer": "okaasan"
+    },
+    {
+      "type": "romaji",
+      "prompt": "ひゃく",
+      "answer": "hyaku"
+    },
+    {
+      "type": "tiles",
+      "prompt": "palillos",
+      "tiles": ["は", "し", "は", "な", "し"],
+      "answer": ["は", "し"]
+    },
+    {
+      "type": "tiles",
+      "prompt": "hoy",
+      "tiles": ["き", "ょ", "う", "と", "お"],
+      "answer": ["き", "ょ", "う"]
+    },
+    {
+      "type": "speak",
+      "ja": "はしを ください。",
+      "romaji": "hashi o kudasai.",
+      "es": "Palillos, por favor."
+    },
+    {
+      "type": "speak",
+      "ja": "きょうは てんきが いいです。",
+      "romaji": "kyou wa tenki ga ii desu.",
+      "es": "Hoy hace buen tiempo."
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+ "set": "hanzi",
+ "level": "basico",
+ "characters": [
+  {
+   "char": "一",
+   "romaji": "yī",
+   "group": "numbers",
+   "word": "一月",
+   "wordReading": "yīyuè",
+   "meaning": "enero"
+  },
+  {
+   "char": "二",
+   "romaji": "èr",
+   "group": "numbers",
+   "word": "二月",
+   "wordReading": "èryuè",
+   "meaning": "febrero"
+  },
+  {
+   "char": "三",
+   "romaji": "sān",
+   "group": "numbers",
+   "word": "三月",
+   "wordReading": "sānyuè",
+   "meaning": "marzo"
+  },
+  {
+   "char": "四",
+   "romaji": "sì",
+   "group": "numbers",
+   "word": "四月",
+   "wordReading": "sìyuè",
+   "meaning": "abril"
+  },
+  {
+   "char": "五",
+   "romaji": "wǔ",
+   "group": "numbers",
+   "word": "五月",
+   "wordReading": "wǔyuè",
+   "meaning": "mayo"
+  },
+  {
+   "char": "六",
+   "romaji": "liù",
+   "group": "numbers",
+   "word": "六月",
+   "wordReading": "liùyuè",
+   "meaning": "junio"
+  },
+  {
+   "char": "七",
+   "romaji": "qī",
+   "group": "numbers",
+   "word": "七月",
+   "wordReading": "qīyuè",
+   "meaning": "julio"
+  },
+  {
+   "char": "八",
+   "romaji": "bā",
+   "group": "numbers",
+   "word": "八月",
+   "wordReading": "bāyuè",
+   "meaning": "agosto"
+  },
+  {
+   "char": "九",
+   "romaji": "jiǔ",
+   "group": "numbers",
+   "word": "九月",
+   "wordReading": "jiǔyuè",
+   "meaning": "septiembre"
+  },
+  {
+   "char": "十",
+   "romaji": "shí",
+   "group": "numbers",
+   "word": "十月",
+   "wordReading": "shíyuè",
+   "meaning": "octubre"
+  },
+  {
+   "char": "人",
+   "romaji": "rén",
+   "group": "basic",
+   "word": "中国人",
+   "wordReading": "Zhōngguórén",
+   "meaning": "chino / persona de China"
+  },
+  {
+   "char": "大",
+   "romaji": "dà",
+   "group": "basic",
+   "word": "大学",
+   "wordReading": "dàxué",
+   "meaning": "universidad"
+  },
+  {
+   "char": "小",
+   "romaji": "xiǎo",
+   "group": "basic",
+   "word": "小学",
+   "wordReading": "xiǎoxué",
+   "meaning": "escuela primaria"
+  },
+  {
+   "char": "水",
+   "romaji": "shuǐ",
+   "group": "basic",
+   "word": "水果",
+   "wordReading": "shuǐguǒ",
+   "meaning": "fruta"
+  },
+  {
+   "char": "火",
+   "romaji": "huǒ",
+   "group": "basic",
+   "word": "火车",
+   "wordReading": "huǒchē",
+   "meaning": "tren"
+  },
+  {
+   "char": "山",
+   "romaji": "shān",
+   "group": "basic",
+   "word": "火山",
+   "wordReading": "huǒshān",
+   "meaning": "volcán"
+  },
+  {
+   "char": "日",
+   "romaji": "rì",
+   "group": "basic",
+   "word": "日本",
+   "wordReading": "Rìběn",
+   "meaning": "Japón"
+  },
+  {
+   "char": "月",
+   "romaji": "yuè",
+   "group": "basic",
+   "word": "月亮",
+   "wordReading": "yuèliang",
+   "meaning": "luna"
+  },
+  {
+   "char": "口",
+   "romaji": "kǒu",
+   "group": "basic",
+   "word": "人口",
+   "wordReading": "rénkǒu",
+   "meaning": "población"
+  },
+  {
+   "char": "木",
+   "romaji": "mù",
+   "group": "basic",
+   "word": "木头",
+   "wordReading": "mùtou",
+   "meaning": "madera"
+  },
+  {
+   "char": "女",
+   "romaji": "nǚ",
+   "group": "basic",
+   "word": "女人",
+   "wordReading": "nǚrén",
+   "meaning": "mujer"
+  },
+  {
+   "char": "好",
+   "romaji": "hǎo",
+   "group": "basic",
+   "word": "你好",
+   "wordReading": "nǐ hǎo",
+   "meaning": "hola"
+  },
+  {
+   "char": "中",
+   "romaji": "zhōng",
+   "group": "basic",
+   "word": "中国",
+   "wordReading": "Zhōngguó",
+   "meaning": "China"
+  },
+  {
+   "char": "我",
+   "romaji": "wǒ",
+   "group": "words",
+   "word": "我们",
+   "wordReading": "wǒmen",
+   "meaning": "nosotros"
+  },
+  {
+   "char": "你",
+   "romaji": "nǐ",
+   "group": "words",
+   "word": "你们",
+   "wordReading": "nǐmen",
+   "meaning": "ustedes"
+  },
+  {
+   "char": "他",
+   "romaji": "tā",
+   "group": "words",
+   "word": "他们",
+   "wordReading": "tāmen",
+   "meaning": "ellos"
+  },
+  {
+   "char": "是",
+   "romaji": "shì",
+   "group": "words",
+   "word": "不是",
+   "wordReading": "búshì",
+   "meaning": "no es"
+  },
+  {
+   "char": "不",
+   "romaji": "bù",
+   "group": "words",
+   "word": "不好",
+   "wordReading": "bùhǎo",
+   "meaning": "no está bien"
+  },
+  {
+   "char": "有",
+   "romaji": "yǒu",
+   "group": "words",
+   "word": "没有",
+   "wordReading": "méiyǒu",
+   "meaning": "no hay"
+  },
+  {
+   "char": "吃",
+   "romaji": "chī",
+   "group": "words",
+   "word": "吃饭",
+   "wordReading": "chīfàn",
+   "meaning": "comer"
+  },
+  {
+   "char": "喝",
+   "romaji": "hē",
+   "group": "words",
+   "word": "喝水",
+   "wordReading": "hēshuǐ",
+   "meaning": "beber agua"
+  },
+  {
+   "char": "看",
+   "romaji": "kàn",
+   "group": "words",
+   "word": "看书",
+   "wordReading": "kànshū",
+   "meaning": "leer"
+  },
+  {
+   "char": "说",
+   "romaji": "shuō",
+   "group": "words",
+   "word": "说话",
+   "wordReading": "shuōhuà",
+   "meaning": "hablar"
+  },
+  {
+   "char": "爱",
+   "romaji": "ài",
+   "group": "words",
+   "word": "爱好",
+   "wordReading": "àihào",
+   "meaning": "afición"
+  }
+ ]
+}

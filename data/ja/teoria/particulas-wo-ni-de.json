@@ -1,0 +1,164 @@
+{
+  "id": "particulas-wo-ni-de",
+  "title": "を, に, で y へ",
+
+  "blocks": [
+    {
+      "title": "を: lo que recibe la acción",
+      "purpose": "を marca el objeto directo: lo que comes, bebes, estudias o pides. Se escribe を pero suena 'o'. Va entre el objeto y el verbo.",
+      "pattern": "objeto + を + verbo",
+      "uses": [
+        "Con lo que comes o bebes: ごはんを たべます。",
+        "Con lo que estudias o haces: にほんごを べんきょうします。",
+        "Para pedir algo: みずを ください。"
+      ],
+      "avoid": [
+        "No la uses con el lugar al que vas: いきます lleva に o へ, no を.",
+        "No la uses con すき: lo que te gusta lleva が (みずが すきです)."
+      ],
+      "mistakes": [
+        "Leerla 'wo'. En japonés actual suena simplemente 'o'.",
+        "Ponerla después del verbo. El verbo siempre va al final de la frase.",
+        "Usarla con el destino: がっこうを いきます es incorrecto."
+      ],
+      "compareEs": "En español el objeto se reconoce por su posición ('como arroz'). En japonés lo marca una partícula, así que el orden puede cambiar sin perder el sentido.",
+      "tip": "Si puedes preguntar '¿qué?' justo antes del verbo, ahí va を.",
+      "examples": [
+        { "ja": "ごはんを たべます。", "romaji": "gohan o tabemasu.", "es": "Como arroz / como una comida." },
+        { "ja": "みずを ください。", "romaji": "mizu o kudasai.", "es": "Agua, por favor." },
+        { "ja": "がっこうを いきます。", "romaji": "gakkou o ikimasu.", "es": "(incorrecto)", "correct": false, "note": "El destino lleva に o へ: がっこうに いきます。" }
+      ],
+      "check": [
+        {
+          "type": "choice",
+          "question": "Completa: ごはん__ たべます。",
+          "options": ["で", "を", "に"],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "question": "Completa: みず__ ください。",
+          "options": ["を", "に", "で"],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "title": "に: destino, hora y existencia",
+      "purpose": "に señala un punto: a dónde llegas, a qué hora pasa algo, dónde está alguien o a quién das o ves algo. Es un punto de llegada, no el lugar donde haces una acción.",
+      "pattern": "lugar / hora + に + verbo",
+      "uses": [
+        "Destino con ir, venir o volver: がっこうに いきます。",
+        "Hora exacta: しちじに おきます。",
+        "Dónde está alguien: ここに います。",
+        "La persona con quien te encuentras o a quien das algo: ともだちに あいます。"
+      ],
+      "avoid": [
+        "No la uses con palabras como きょう, あした o まいにち: se dice きょう いきます, sin に.",
+        "No la uses para el lugar donde haces una acción: eso lleva で."
+      ],
+      "mistakes": [
+        "Poner に a todo tiempo. Solo se usa con horas exactas y fechas concretas, no con 'hoy' ni 'mañana'.",
+        "Decir えきに べんきょうします para 'estudio en la estación': ahí corresponde で."
+      ],
+      "compareEs": "El español usa 'a' para el destino y 'a las' para la hora, y aquí ambos se resuelven con に. Para la existencia en español usamos 'en', pero en japonés sigue siendo に.",
+      "tip": "に = punto de llegada. Si hay movimiento hacia algo o un momento exacto, es に.",
+      "examples": [
+        { "ja": "がっこうに いきます。", "romaji": "gakkou ni ikimasu.", "es": "Voy a la escuela." },
+        { "ja": "しちじに おきます。", "romaji": "shichiji ni okimasu.", "es": "Me levanto a las siete." },
+        { "ja": "きょうに いきます。", "romaji": "kyou ni ikimasu.", "es": "(incorrecto)", "correct": false, "note": "Con きょう no se usa に: きょう いきます。" }
+      ],
+      "check": [
+        {
+          "type": "choice",
+          "question": "Completa: がっこう__ いきます。",
+          "options": ["に", "を", "で"],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "question": "¿Cuál es correcta para 'Me levanto a las siete'?",
+          "options": ["しちじを おきます。", "しちじで おきます。", "しちじに おきます。"],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "title": "で: dónde ocurre y con qué",
+      "purpose": "で marca el lugar donde se realiza una acción y también el medio o la herramienta: transporte, utensilio o idioma.",
+      "pattern": "lugar / medio + で + verbo",
+      "uses": [
+        "Dónde haces algo: カフェで コーヒーを のみます。",
+        "Transporte: バスで いきます。",
+        "Herramienta o utensilio: はしで たべます。"
+      ],
+      "avoid": [
+        "No la uses para el destino de ir o venir: eso lleva に o へ.",
+        "No la uses para decir dónde está alguien con います o あります: ahí se usa に."
+      ],
+      "mistakes": [
+        "Decir がっこうで いきます para 'voy a la escuela'. Aquí falta に o へ.",
+        "Confundir に y で: に es llegada, で es el escenario de la acción."
+      ],
+      "compareEs": "En español 'en la cafetería' (lugar) y 'en autobús' (medio) se dicen con la misma palabra 'en'. En japonés ambos usos comparten で, así que se aprende como un solo patrón.",
+      "tip": "Si puedes añadir 'allí hago...' o 'usando...', es で.",
+      "examples": [
+        { "ja": "カフェで コーヒーを のみます。", "romaji": "kafe de koohii o nomimasu.", "es": "Tomo café en la cafetería." },
+        { "ja": "バスで いきます。", "romaji": "basu de ikimasu.", "es": "Voy en autobús." },
+        { "ja": "がっこうで いきます。", "romaji": "gakkou de ikimasu.", "es": "(incorrecto)", "correct": false, "note": "Para decir 'voy a la escuela' usa に: がっこうに いきます。" }
+      ],
+      "check": [
+        {
+          "type": "choice",
+          "question": "Completa: カフェ__ コーヒーを のみます。",
+          "options": ["を", "で", "に"],
+          "answer": 1
+        },
+        {
+          "type": "choice",
+          "question": "Completa: バス__ いきます。",
+          "options": ["に", "を", "で"],
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "title": "へ: hacia dónde",
+      "purpose": "へ se escribe へ pero suena 'e'. Marca la dirección del movimiento. Con ir, venir y volver puede reemplazar a に sin cambiar el sentido.",
+      "pattern": "lugar + へ + いきます / きます / かえります",
+      "uses": [
+        "Dirección general: にほんへ いきます。",
+        "Cuando quieres subrayar el rumbo y no el punto exacto: うちへ かえります。"
+      ],
+      "avoid": [
+        "No la uses con horas ni existencia: しちじへ o ここへ います son incorrectos.",
+        "No la uses para el lugar de una acción: eso lleva で."
+      ],
+      "mistakes": [
+        "Leerla 'he'. Como partícula siempre suena 'e'.",
+        "Pensar que へ sirve para todo lo que usa に. Solo reemplaza a に en movimiento."
+      ],
+      "compareEs": "En español 'a' cubre el destino y 'hacia' la dirección. En japonés に y へ se reparten esto, y con ir y venir son casi intercambiables.",
+      "tip": "Con 'ir' y 'volver', へ y に valen. En la duda, usa に.",
+      "examples": [
+        { "ja": "にほんへ いきます。", "romaji": "nihon e ikimasu.", "es": "Voy a Japón." },
+        { "ja": "うちへ かえります。", "romaji": "uchi e kaerimasu.", "es": "Vuelvo a casa." },
+        { "ja": "しちじへ おきます。", "romaji": "shichiji e okimasu.", "es": "(incorrecto)", "correct": false, "note": "Las horas llevan に: しちじに おきます。" }
+      ],
+      "check": [
+        {
+          "type": "choice",
+          "question": "¿Cómo suena la partícula へ en にほんへ いきます?",
+          "options": ["e", "he", "we"],
+          "answer": 0
+        },
+        {
+          "type": "choice",
+          "question": "Completa (dirección): にほん__ いきます。",
+          "options": ["へ", "を", "で"],
+          "answer": 0
+        }
+      ]
+    }
+  ]
+}
